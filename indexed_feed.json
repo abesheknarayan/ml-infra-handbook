@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-11-28T17:56:06.564Z",
+  "lastSyncedAt": "2026-11-28T23:24:09.908Z",
   "totalItems": 126,
   "sources": [
     {
@@ -282,6 +282,31 @@
   ],
   "items": [
     {
+      "title": "viable/strict/1795900833",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795900833",
+      "publishedAt": "2026-11-28T17:11:31.000Z",
+      "summary": "Removing the redundant exempted items from test_linter_allowlist.json…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1795895416",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795895416",
+      "publishedAt": "2026-11-28T15:29:22.000Z",
+      "summary": "[AI Codemod][Test Fixer] Override GEMM SM threshold in FP8 test_main_…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels",
+        "topic-quantization"
+      ]
+    },
+    {
       "title": "viable/strict/1795888211",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795888211",
       "publishedAt": "2026-11-28T13:35:55.000Z",
@@ -335,30 +360,6 @@
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795854141",
       "publishedAt": "2026-11-28T04:18:04.000Z",
       "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #206934 Approved by: https://github.com/pytorchbot",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1795852239: [docs] Clarify recommended wrap_triton usage (#152870) (#204238)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795852239",
-      "publishedAt": "2026-11-28T03:26:23.000Z",
-      "summary": "Linked issue or supporting maintainer Fixes #152870 BC-breaking? No. Summary (human written only) Problem In the current wrap_triton docs it can be unclear how wrap_triton should be used as a standalone module. Change You added clarificatio",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1795850466: [MPS][Inductor] Add `_print_FloatPow` to MetalExprPrinter (#206922)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795850466",
-      "publishedAt": "2026-11-28T03:04:14.000Z",
-      "summary": "Under dynamic shapes, expressions such as 0.95 ** x.shape[0] are lowered to ops.index_expr(FloatPow(0.95, ToFloat(s77))) . MetalExprPrinter had no _print_FloatPow , so codegen fell through to the base printer and raised NotImplementedError ",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
