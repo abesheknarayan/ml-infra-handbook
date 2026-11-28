@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-11-28T09:46:36.009Z",
+  "lastSyncedAt": "2026-11-28T17:56:06.564Z",
   "totalItems": 126,
   "sources": [
     {
@@ -282,10 +282,47 @@
   ],
   "items": [
     {
-      "title": "trunk/9816ecc3ff8c422378d5d9d0f6201b837bd2c4dd: [stable] Add Layout conversion to/from Python objects (#205952)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9816ecc3ff8c422378d5d9d0f6201b837bd2c4dd",
-      "publishedAt": "2026-11-28T07:36:54.000Z",
-      "summary": "Summary (human written only) We want to add more pyobject converters! (This would enable people to use stable APIs even when registering through nanobind vs being forced to go through the dispatcher.) This stack does that, the files they up",
+      "title": "viable/strict/1795888211",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795888211",
+      "publishedAt": "2026-11-28T13:35:55.000Z",
+      "summary": "[stable] Add string conversion to/from Python objects + add docs ( #20 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1795877423",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795877423",
+      "publishedAt": "2026-11-28T10:42:05.000Z",
+      "summary": "[Testcase Refactoring]Add regression test for descriptor preservation…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1795875659: [xpu] Fix from_blob on pinned host memory (#206921)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795875659",
+      "publishedAt": "2026-11-28T10:04:58.000Z",
+      "summary": "Motivation Align with CUDA, support device/host/shared memory in https://github.com/pytorch/pytorch/blob/20c4942dfd8366b60a256d7151542e9d5eb850be/aten/src/ATen/cuda/CUDADevice.h#L16 , get_device_idx_from_pointer supports device/host/shared ",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus",
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1795872014",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795872014",
+      "publishedAt": "2026-11-28T09:23:40.000Z",
+      "summary": "Revert \"[stable] Add string conversion to/from Python objects + add d…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -322,42 +359,6 @@
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795850466",
       "publishedAt": "2026-11-28T03:04:14.000Z",
       "summary": "Under dynamic shapes, expressions such as 0.95 ** x.shape[0] are lowered to ops.index_expr(FloatPow(0.95, ToFloat(s77))) . MetalExprPrinter had no _print_FloatPow , so codegen fell through to the base printer and raised NotImplementedError ",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1795848626",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795848626",
-      "publishedAt": "2026-11-28T02:16:49.000Z",
-      "summary": "[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/964dd18460ae49dff9e942d6ec9ba4e3323c40fd: Add normal docs to clamp_min and clamp_max (#206846)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F964dd18460ae49dff9e942d6ec9ba4e3323c40fd",
-      "publishedAt": "2026-11-28T02:14:55.000Z",
-      "summary": "Add normal docs to clamp_min and clamp_max Agent details AI-assisted implementation and validation with Metamate; reviewed by the PR author. The coverage allowlist is unchanged: its clamp_min and clamp_max entries belong to torch.onnx.symbo",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "trunk/8262a9bfd0e6359ec73533be494949920117dc6e",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8262a9bfd0e6359ec73533be494949920117dc6e",
-      "publishedAt": "2026-11-28T01:41:15.000Z",
-      "summary": "Revert \"Add PrivateUse1 hook to customize DLPack device metadata ( #20 …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
