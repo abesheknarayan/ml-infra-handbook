@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-11-28T23:24:09.908Z",
-  "totalItems": 126,
+  "lastSyncedAt": "2026-11-29T05:31:38.384Z",
+  "totalItems": 119,
   "sources": [
     {
       "id": "deepmind",
@@ -206,8 +206,9 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "This operation was aborted",
+      "count": 0
     }
   ],
   "emergingParadigms": [
@@ -282,10 +283,10 @@
   ],
   "items": [
     {
-      "title": "viable/strict/1795900833",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795900833",
-      "publishedAt": "2026-11-28T17:11:31.000Z",
-      "summary": "Removing the redundant exempted items from test_linter_allowlist.json…",
+      "title": "trunk/11236182cd7616a61c0208888f750518656b1507: [xpu] Register histogramdd ops for XPU (#205645)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F11236182cd7616a61c0208888f750518656b1507",
+      "publishedAt": "2026-11-29T05:10:09.000Z",
+      "summary": "Fixes part of intel/torch-xpu-ops#2253 Summary Register _histogramdd_bin_edges , _histogramdd_from_bin_cts , _histogramdd_from_bin_tensors for XPU. Remove related UT skip configs. Problem torch.histogramdd gives a NotImplementedError on XPU",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -294,23 +295,10 @@
       ]
     },
     {
-      "title": "viable/strict/1795895416",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795895416",
-      "publishedAt": "2026-11-28T15:29:22.000Z",
-      "summary": "[AI Codemod][Test Fixer] Override GEMM SM threshold in FP8 test_main_…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels",
-        "topic-quantization"
-      ]
-    },
-    {
-      "title": "viable/strict/1795888211",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795888211",
-      "publishedAt": "2026-11-28T13:35:55.000Z",
-      "summary": "[stable] Add string conversion to/from Python objects + add docs ( #20 …",
+      "title": "trunk/6a6950215eb4e9a5875d073300142d6b9fa0bed4: [torchtitan hash update] update the pinned torchtitan hash (#207012)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6a6950215eb4e9a5875d073300142d6b9fa0bed4",
+      "publishedAt": "2026-11-29T04:24:29.000Z",
+      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #207012 Approved by: https://github.com/pytorchbot",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -319,10 +307,10 @@
       ]
     },
     {
-      "title": "viable/strict/1795877423",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795877423",
-      "publishedAt": "2026-11-28T10:42:05.000Z",
-      "summary": "[Testcase Refactoring]Add regression test for descriptor preservation…",
+      "title": "ciflow/trunk/205958: Publish owner-reviewed focused interop fixes in original PRs",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F205958",
+      "publishedAt": "2026-11-29T01:13:04.000Z",
+      "summary": "[ghstack-poisoned]",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -331,23 +319,10 @@
       ]
     },
     {
-      "title": "viable/strict/1795875659: [xpu] Fix from_blob on pinned host memory (#206921)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795875659",
-      "publishedAt": "2026-11-28T10:04:58.000Z",
-      "summary": "Motivation Align with CUDA, support device/host/shared memory in https://github.com/pytorch/pytorch/blob/20c4942dfd8366b60a256d7151542e9d5eb850be/aten/src/ATen/cuda/CUDADevice.h#L16 , get_device_idx_from_pointer supports device/host/shared ",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus",
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1795872014",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795872014",
-      "publishedAt": "2026-11-28T09:23:40.000Z",
-      "summary": "Revert \"[stable] Add string conversion to/from Python objects + add d…",
+      "title": "ciflow/tsan/205951: Publish owner-reviewed focused interop fixes in original PRs",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftsan%2F205951",
+      "publishedAt": "2026-11-29T01:13:03.000Z",
+      "summary": "[ghstack-poisoned]",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -356,10 +331,34 @@
       ]
     },
     {
-      "title": "viable/strict/1795854141: [torchtitan hash update] update the pinned torchtitan hash (#206934)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795854141",
-      "publishedAt": "2026-11-28T04:18:04.000Z",
-      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #206934 Approved by: https://github.com/pytorchbot",
+      "title": "ciflow/trunk/205951: Publish owner-reviewed focused interop fixes in original PRs",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F205951",
+      "publishedAt": "2026-11-29T01:13:03.000Z",
+      "summary": "[ghstack-poisoned]",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1795927844",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795927844",
+      "publishedAt": "2026-11-29T00:34:46.000Z",
+      "summary": "Revert \"[Inductor] Autotune TMA against pointer loads for pointwise a…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/49749443067ab9d6bc17e00d102e271dc3378e61",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F49749443067ab9d6bc17e00d102e271dc3378e61",
+      "publishedAt": "2026-11-29T00:34:46.000Z",
+      "summary": "Revert \"[Inductor] Autotune TMA against pointer loads for pointwise a…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -442,19 +441,6 @@
       ]
     },
     {
-      "title": "LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE",
-      "url": "https://arxiv.org/abs/2611.34912v1",
-      "publishedAt": "2026-11-25T18:57:14.000Z",
-      "summary": "While video diffusion models have grown faster and increasingly streamable, the video VAE remains a primary latency bottleneck across interactive generation and editing pipelines. Existing VAEs and their acceleration methods rely mainly on ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-orchestration"
-      ]
-    },
-    {
       "title": "Where scientists draw the line on AI agents",
       "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
       "publishedAt": "2026-11-25T18:52:55.000Z",
@@ -464,82 +450,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
-      "url": "https://arxiv.org/abs/2611.34821v1",
-      "publishedAt": "2026-11-25T18:04:31.000Z",
-      "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budge",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
-      "url": "https://arxiv.org/abs/2611.34776v1",
-      "publishedAt": "2026-11-25T17:37:49.000Z",
-      "summary": "To avoid the quadratic cost of dense attention over long contexts, models such as DeepSeek-V4 and Hy4 have turned natively sparse, and speculative decoding, which matters most where decoding is slowest, increasingly runs on them. Their draf",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving",
-      "url": "https://arxiv.org/abs/2611.34615v1",
-      "publishedAt": "2026-11-25T16:03:12.000Z",
-      "summary": "Pipeline parallelism can serve long-context language models on PCIe servers and across heterogeneous GPU clusters. Existing engines split prefill into token chunks to limit decode stalls. The chunk size also sets the GPU batch width and the",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-distributed",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries",
-      "url": "https://arxiv.org/abs/2611.34612v1",
-      "publishedAt": "2026-11-25T16:01:05.000Z",
-      "summary": "Recent work on Weight-Space Programming uses LLMs to edit neural weights with forward passes only, conflating LLM scripting with the underlying algebra of forward-only editing. We show that for core structured editing regimes, an LLM optimi",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-kernels"
-      ]
-    },
-    {
-      "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-      "url": "https://arxiv.org/abs/2611.34584v1",
-      "publishedAt": "2026-11-25T15:45:44.000Z",
-      "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache retention jointly g",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference",
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "FlyingStart: Learned Cross-Token Warm Starts for Fixed-Point Decoding in Recurrent-Depth Language Models",
-      "url": "https://arxiv.org/abs/2611.34492v1",
-      "publishedAt": "2026-11-25T14:51:50.000Z",
-      "summary": "Recurrent-depth language models generate each token by iterating a shared block of layers until its hidden state converges. Inference methods for these models decide when to stop the iteration, yet every token still starts from random noise",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
       ]
     },
     {
