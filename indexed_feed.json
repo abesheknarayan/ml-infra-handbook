@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-11-29T15:00:40.090Z",
+  "lastSyncedAt": "2026-11-29T22:27:28.941Z",
   "totalItems": 126,
   "sources": [
     {
@@ -282,6 +282,30 @@
   ],
   "items": [
     {
+      "title": "viable/strict/1795983604",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795983604",
+      "publishedAt": "2026-11-29T15:26:04.000Z",
+      "summary": "[Testcase Refactoring] Classify test/test_bmm_outer_product.py for th…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1795965628",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795965628",
+      "publishedAt": "2026-11-29T10:54:15.000Z",
+      "summary": "[Testcase Refactoring] Classify test/test_sort_and_select.py for the …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "viable/strict/1795962046: Restore submodule training modes in swa_utils.update_bn (#205939)",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795962046",
       "publishedAt": "2026-11-29T09:43:53.000Z",
@@ -330,32 +354,8 @@
       ]
     },
     {
-      "title": "trunk/11236182cd7616a61c0208888f750518656b1507: [xpu] Register histogramdd ops for XPU (#205645)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F11236182cd7616a61c0208888f750518656b1507",
-      "publishedAt": "2026-11-29T05:10:09.000Z",
-      "summary": "Fixes part of intel/torch-xpu-ops#2253 Summary Register _histogramdd_bin_edges , _histogramdd_from_bin_cts , _histogramdd_from_bin_tensors for XPU. Remove related UT skip configs. Problem torch.histogramdd gives a NotImplementedError on XPU",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "viable/strict/1795927844",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795927844",
-      "publishedAt": "2026-11-29T00:34:46.000Z",
-      "summary": "Revert \"[Inductor] Autotune TMA against pointer loads for pointwise a…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/49749443067ab9d6bc17e00d102e271dc3378e61",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F49749443067ab9d6bc17e00d102e271dc3378e61",
       "publishedAt": "2026-11-29T00:34:46.000Z",
       "summary": "Revert \"[Inductor] Autotune TMA against pointer loads for pointwise a…",
       "sourceId": "gh-pytorch",
