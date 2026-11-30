@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-11-30T06:03:02.268Z",
-  "totalItems": 119,
+  "lastSyncedAt": "2026-11-30T20:48:09.062Z",
+  "totalItems": 126,
   "sources": [
     {
       "id": "deepmind",
@@ -206,9 +206,8 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "error",
-      "error": "This operation was aborted",
-      "count": 0
+      "status": "ok",
+      "count": 7
     }
   ],
   "emergingParadigms": [
@@ -283,10 +282,70 @@
   ],
   "items": [
     {
-      "title": "trunk/26b9b973b2a2dcde7c56036e7d8143eb0f0d8e9d: [torchtitan hash update] update the pinned torchtitan hash (#207075)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F26b9b973b2a2dcde7c56036e7d8143eb0f0d8e9d",
-      "publishedAt": "2026-11-30T04:27:10.000Z",
-      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #207075 Approved by: https://github.com/pytorchbot",
+      "title": "How CoreWeave Builds Security Into the Architecture That Powers Modern AI",
+      "url": "https://wf.coreweave.com/blog/how-coreweave-builds-security-into-the-architecture-that-powers-modern-ai",
+      "publishedAt": "2026-11-30T20:45:10.000Z",
+      "summary": "Security is engineered by design at CoreWeave. It underpins the systems, hardware, and architecture that keep AI infrastructure reliable, transparent, and resilient.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Run Forking Is Now Generally Available in Weights & Biases Models",
+      "url": "https://wf.coreweave.com/blog/run-forking-is-now-generally-available-in-weights-biases-models-builder-resource-center",
+      "publishedAt": "2026-11-30T16:36:19.000Z",
+      "summary": "Training doesn’t always go according to plan. Fork a run in Weights & Biases Model to branch an experiment from any selected step while keeping the original run and its history.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "publishedAt": "2026-11-30T16:17:39.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "publishedAt": "2026-11-30T15:10:01.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796064619",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796064619",
+      "publishedAt": "2026-11-30T14:42:21.000Z",
+      "summary": "[Testcase Refactoring] Fix test/test_autograd.py for the test-case li…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -295,36 +354,34 @@
       ]
     },
     {
-      "title": "viable/strict/1796017855",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796017855",
-      "publishedAt": "2026-11-30T01:45:24.000Z",
-      "summary": "[inductor] fix CppCompileError for fp16/bf16 reductions stored to two…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "My recent talks on the state of post-training & open models",
+      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "publishedAt": "2026-11-30T14:15:28.000Z",
+      "summary": "Some things I&#8217;ve spent a lot of time on in the last few months.",
+      "sourceId": "interconnects",
+      "sourceName": "Nathan Lambert",
+      "kind": "engineer",
       "topics": [
-        "topic-frameworks",
-        "topic-quantization"
+        "topic-rl"
       ]
     },
     {
-      "title": "trunk/b092b64cfdac8860cb1979526c38b3e61e0cc797",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fb092b64cfdac8860cb1979526c38b3e61e0cc797",
-      "publishedAt": "2026-11-30T01:45:24.000Z",
-      "summary": "[inductor] fix CppCompileError for fp16/bf16 reductions stored to two…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "publishedAt": "2026-11-30T13:56:10.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
       "topics": [
-        "topic-frameworks",
-        "topic-quantization"
+        "topic-frameworks"
       ]
     },
     {
-      "title": "trunk/dc48e94ea427b3686bcc15bef5055d3007852da4",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fdc48e94ea427b3686bcc15bef5055d3007852da4",
-      "publishedAt": "2026-11-30T01:44:24.000Z",
-      "summary": "[dynamic shapes] fix PythonArgParser to accept SymBool for bool arg…",
+      "title": "viable/strict/1796059241: [MPS] Keep wide contiguous softmax rows in registers (#206248)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796059241",
+      "publishedAt": "2026-11-30T13:13:26.000Z",
+      "summary": "Linked issue or supporting maintainer Supported by @malfet The regression was found by malfet's pytorch_metal_perf sweep ( https://github.com/malfet/pytorch_metal_perf ). BC-breaking? No Summary Since 2.15 ( #196071 moved softmax from MPSGr",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -333,40 +390,200 @@
       ]
     },
     {
-      "title": "trunk/0b08da1bdeeac6f92208cf9b0c3e2f3697926e0c: [Inductor] Round Python scalar constants on the host (#207031)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F0b08da1bdeeac6f92208cf9b0c3e2f3697926e0c",
-      "publishedAt": "2026-11-30T01:33:00.000Z",
-      "summary": "BC-breaking? No Summary (human written only) If there is an operation like (x + 1) where x is a FP16 on GPU device and 1 is a Python scalar, Inductor creates a temporary tensor to round 1 into a FP16, like _round_scalar = lambda v: torch.te",
+      "title": "viable/strict/1796057454: Handle undefined gradients in compiled autograd accumulation. (#201427)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796057454",
+      "publishedAt": "2026-11-30T12:14:28.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes intel/torch-xpu-ops#4381 BC-breaking? No Summary (human written only) Gradients without contribution are in some cases returned as None, not zero-tensors, which is troublesome for gradient accumul",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "viable/strict/1796055827: [Inductor] Preserve Triton JIT options only for helpers (#190885)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796055827",
+      "publishedAt": "2026-11-30T11:58:53.000Z",
+      "summary": "User-defined Triton kernel serialization rebuilt transitive dependency decorators as plain @triton.jit. This dropped options such as noinline, changing the compilation of JIT helper functions. Preserve the original @triton.jit decorator fro",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels",
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "publishedAt": "2026-11-30T11:16:32.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796052083: [XPUPTI] Limit scope of XPU_DRIVER Activity type. (#204080)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796052083",
+      "publishedAt": "2026-11-30T11:13:02.000Z",
+      "summary": "Linked issue or supporting maintainer Supported by @gujinghui BC-breaking? No. Summary (human written only) Limit scope of XPU_DRIVER Activity type by removing noisy events and Synchronization events covered by XPU_SYNC. The only events fro",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796048615",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796048615",
+      "publishedAt": "2026-11-30T10:12:12.000Z",
+      "summary": "[Testcase Refactoring] Decouple test_config.py from CUDA-specific ( #1 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "viable/strict/1796041666: Preserve strides for correctly shaped empty geqrf outputs (#206909)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796041666",
+      "publishedAt": "2026-11-30T08:15:32.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes # intel/torch-xpu-ops#1951 BC-breaking? No Summary (human written only) Avoid restriding empty QR outputs when their shape already matches the input. Add regression coverage and enable the geqrf o",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+      "url": "https://arxiv.org/abs/2611.37857v1",
+      "publishedAt": "2026-11-27T18:12:13.000Z",
+      "summary": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM star",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "DMTP: A Better First Token for Block Drafting via MTP",
+      "url": "https://arxiv.org/abs/2611.37561v1",
+      "publishedAt": "2026-11-27T14:53:23.000Z",
+      "summary": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verif",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation",
+      "url": "https://arxiv.org/abs/2611.37541v1",
+      "publishedAt": "2026-11-27T14:38:11.000Z",
+      "summary": "Collaborative Forcing is a training-free framework that coordinates a smaller Draft and a larger Target for autoregressive video generation. RankPulse detects relative drops in the effective rank of Draft features and schedules later Target",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services",
+      "url": "https://arxiv.org/abs/2611.37527v1",
+      "publishedAt": "2026-11-27T14:29:12.000Z",
+      "summary": "Modern Large Language Models (LLMs) support ever-larger context windows and output budgets. Under autoregressive decoding, the cost of generating a response grows faster than its length, yet the cost that ultra-long responses impose on LLM ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "Parallel-Parallel Speculative Decoding",
+      "url": "https://arxiv.org/abs/2611.37439v1",
+      "publishedAt": "2026-11-27T13:28:11.000Z",
+      "summary": "Speculative decoding accelerates memory-bandwidth-bound inference of large autoregressive (AR) target models using a small, fast drafter model. Target-latent-conditioned parallel drafters, such as DFlash, currently offer the best accuracy-l",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning",
+      "url": "https://arxiv.org/abs/2611.37419v1",
+      "publishedAt": "2026-11-27T13:14:50.000Z",
+      "summary": "Visual tokens dominate the KV cache of Video-LLMs, making their pruning a common efficiency strategy whose validity is typically established by showing that task accuracy is preserved. A flat accuracy curve does not imply preserved behaviou",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B",
+      "url": "https://arxiv.org/abs/2611.37273v1",
+      "publishedAt": "2026-11-27T11:12:39.000Z",
+      "summary": "Three widely used 7B-class language models, original LLaMA 7B, Mistral 7B v0.1, and Qwen2.5-7B, differ in three design choices that decide what fits on a small GPU: how many key-value (KV) heads the attention layers keep (32, 8, and 4), whe",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
         "topic-gpus",
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796016250",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796016250",
-      "publishedAt": "2026-11-30T00:57:18.000Z",
-      "summary": "Fix run_and_save_rng_state's ProxyTorchDispatchMode impl to respect b…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/ba3d2941e3aae35528f2ee251b123b9f1ebe0180",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fba3d2941e3aae35528f2ee251b123b9f1ebe0180",
-      "publishedAt": "2026-11-30T00:57:18.000Z",
-      "summary": "Fix run_and_save_rng_state's ProxyTorchDispatchMode impl to respect b…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
+        "topic-attention"
       ]
     },
     {
@@ -391,18 +608,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "publishedAt": "2026-11-26T05:05:36.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-inference"
       ]
     },
     {
@@ -441,42 +646,6 @@
         "topic-gpus",
         "topic-attention",
         "topic-quantization"
-      ]
-    },
-    {
-      "title": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "publishedAt": "2026-11-25T18:52:55.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "publishedAt": "2026-11-25T10:22:09.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-inference"
       ]
     },
     {
@@ -590,18 +759,6 @@
       ]
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "publishedAt": "2026-11-24T00:00:00.000Z",
@@ -611,18 +768,6 @@
       "kind": "lab",
       "topics": [
         "topic-rl"
-      ]
-    },
-    {
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "publishedAt": "2026-11-23T21:20:00.000Z",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -638,18 +783,6 @@
       ]
     },
     {
-      "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
-      "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/",
-      "publishedAt": "2026-11-23T17:09:28.000Z",
-      "summary": "As datasets grow, analytical queries can take longer to run, slowing down data exploration, pipelines, and applications. For developers using DuckDB, reducing...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "publishedAt": "2026-11-23T16:59:40.000Z",
@@ -659,18 +792,6 @@
       "kind": "lab",
       "topics": [
         "topic-rl"
-      ]
-    },
-    {
-      "title": "Connected intelligence for in-house legal",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -715,30 +836,6 @@
       "url": "https://wf.coreweave.com/blog/introducing-automated-user-provisioning-and-sunk-user-provisioning",
       "publishedAt": "2026-11-19T22:51:31.000Z",
       "summary": "Accelerate cluster access with AUP and SUP. Automated, secure user provisioning for SUNK (Slurm on Kubernetes) that syncs identities from your IdP or CW IAM in minutes.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Why General-Purpose Cloud Platforms Throttle AI Innovation",
-      "url": "https://wf.coreweave.com/blog/why-general-purpose-cloud-platforms-throttle-ai-innovation",
-      "publishedAt": "2026-11-19T18:51:38.000Z",
-      "summary": "General purpose cloud platforms weren’t built for AI. Discover why AI teams need purpose-built infrastructure to move faster and innovate without compromise.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "CoreWeave Data Center Operations: Built for AI",
-      "url": "https://wf.coreweave.com/blog/coreweave-data-center-operations-built-for-ai",
-      "publishedAt": "2026-11-19T18:51:38.000Z",
-      "summary": "Our AI-optimized data centers feature purpose-built infrastructure, including NVIDIA Quantum-2 InfiniBand networking and liquid cooling for high-density, low-latency AI workloads.",
       "sourceId": "coreweave",
       "sourceName": "CoreWeave Blog",
       "kind": "lab",
@@ -1154,18 +1251,6 @@
       "sourceId": "gh-sglang",
       "sourceName": "SGLang Releases",
       "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Meta shakes up the frontiers, open and closed",
-      "url": "https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open",
-      "publishedAt": "2026-10-17T14:06:54.000Z",
-      "summary": "US open weights are back!",
-      "sourceId": "interconnects",
-      "sourceName": "Nathan Lambert",
-      "kind": "engineer",
       "topics": [
         "topic-frameworks"
       ]
