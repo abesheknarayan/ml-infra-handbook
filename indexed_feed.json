@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-11-30T20:48:09.062Z",
+  "lastSyncedAt": "2026-12-01T10:23:35.659Z",
   "totalItems": 126,
   "sources": [
     {
@@ -238,6 +238,20 @@
       ]
     },
     {
+      "id": "paradigm-rl-factories",
+      "name": "Async RLVR & Sandboxed Agent Compute",
+      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
+      "signalCount": 1,
+      "items": [
+        {
+          "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+          "url": "https://arxiv.org/abs/2611.41862v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-11-30T18:45:22.000Z"
+        }
+      ]
+    },
+    {
       "id": "paradigm-sub4bit",
       "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
       "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
@@ -266,13 +280,6 @@
       "items": []
     },
     {
-      "id": "paradigm-rl-factories",
-      "name": "Async RLVR & Sandboxed Agent Compute",
-      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
-      "signalCount": 0,
-      "items": []
-    },
-    {
       "id": "paradigm-non-ar",
       "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
       "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
@@ -282,15 +289,212 @@
   ],
   "items": [
     {
+      "title": "viable/strict/1796118869: [Feature Refactoring]Remove the dead init_gpu_context warm-up (#196338)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796118869",
+      "publishedAt": "2026-12-01T05:38:03.000Z",
+      "summary": "Why init_gpu_context allocated one real tensor on the accelerator a FakeTensor stands in for, working around a backward failure ( #92627 ) that no longer reproduces. Since #176409 its guard compared torch.accelerator.current_accelerator(Tru",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796117385",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796117385",
+      "publishedAt": "2026-12-01T04:50:25.000Z",
+      "summary": "[CachingHostAllocator] Add python allocator API for HostMempool ( #206 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796113943: [PyObject dispatch] Record ops for the profiler again (#202567)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796113943",
+      "publishedAt": "2026-12-01T03:53:26.000Z",
+      "summary": "Ops dispatched through the PyObject fast path, which includes every torch.library.custom_op since #187949 , are missing from torch.profiler traces. The fast path calls Python kernels directly and never reaches Dispatcher::callBoxed, which i",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796111641",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796111641",
+      "publishedAt": "2026-12-01T03:30:06.000Z",
+      "summary": "[inductor] Decide modular indexing per backend with a measured GPU he…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus",
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796110383",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796110383",
+      "publishedAt": "2026-12-01T02:59:52.000Z",
+      "summary": "[CUDA] Support supplemental locality SMs in green-context splits ( #20 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "viable/strict/1796108740: [compile] fix dtype conversion for subclass views (#203366)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796108740",
+      "publishedAt": "2026-12-01T02:36:28.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes #202725 Supported by @Isalia20 Summary (human written only) moved dtype conversion into the as_strided() path, leaving the view replay path to compute on itself. Pull Request resolved: #203366 App",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796107266",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796107266",
+      "publishedAt": "2026-12-01T02:20:40.000Z",
+      "summary": "[invoke_subgraph] Include autocast state in region reuse and identifi…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "v1.0.0",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-01T00:44:14.000Z",
+      "summary": "Bump v1.0",
+      "sourceId": "gh-sglang",
+      "sourceName": "SGLang Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "publishedAt": "2026-11-30T22:15:02.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "How CoreWeave Builds Security Into the Architecture That Powers Modern AI",
       "url": "https://wf.coreweave.com/blog/how-coreweave-builds-security-into-the-architecture-that-powers-modern-ai",
-      "publishedAt": "2026-11-30T20:45:10.000Z",
+      "publishedAt": "2026-11-30T21:03:00.000Z",
       "summary": "Security is engineered by design at CoreWeave. It underpins the systems, hardware, and architecture that keep AI infrastructure reliable, transparent, and resilient.",
       "sourceId": "coreweave",
       "sourceName": "CoreWeave Blog",
       "kind": "lab",
       "topics": [
         "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+      "url": "https://arxiv.org/abs/2611.41862v1",
+      "publishedAt": "2026-11-30T18:45:22.000Z",
+      "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itse",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+      "url": "https://arxiv.org/abs/2611.41820v1",
+      "publishedAt": "2026-11-30T18:27:01.000Z",
+      "summary": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and it",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
+      "url": "https://arxiv.org/abs/2611.41819v1",
+      "publishedAt": "2026-11-30T18:26:55.000Z",
+      "summary": "LLMs require a significant amount of resources during autoregressive generation, but not all tokens are equal. Token prediction is a task of varying difficulty, but monolithic architectures allocate the same compute regardless of the diffic",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+      "url": "https://arxiv.org/abs/2611.41807v1",
+      "publishedAt": "2026-11-30T18:24:02.000Z",
+      "summary": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-a",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs",
+      "url": "https://arxiv.org/abs/2611.41777v1",
+      "publishedAt": "2026-11-30T18:12:27.000Z",
+      "summary": "Streaming video Large Language Models (LLMs) attend to growing visual histories, increasing Key--Value (KV) cache and per-frame attention cost with video length and threatening real-time processing. Recent video LLMs introduce textual times",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
+      "url": "https://arxiv.org/abs/2611.41722v1",
+      "publishedAt": "2026-11-30T17:42:46.000Z",
+      "summary": "Streaming 3D reconstruction has become a critical component for real-time applications. While recent advances have adapted large-scale offline feedforward models into streaming architectures via causal attention and KV-caching, we found the",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models",
+      "url": "https://arxiv.org/abs/2611.41720v1",
+      "publishedAt": "2026-11-30T17:42:25.000Z",
+      "summary": "Prefix caching rarely hits when prompts share text chunks in varying orders. Position-independent caching (PIC) instead prefills each chunk separately offline, reuses these compiled KV caches at any position, and recomputes a small share of",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-rl"
       ]
     },
     {
@@ -308,7 +512,7 @@
     {
       "title": "Run Forking Is Now Generally Available in Weights & Biases Models",
       "url": "https://wf.coreweave.com/blog/run-forking-is-now-generally-available-in-weights-biases-models-builder-resource-center",
-      "publishedAt": "2026-11-30T16:36:19.000Z",
+      "publishedAt": "2026-11-30T16:36:18.000Z",
       "summary": "Training doesn’t always go according to plan. Fork a run in Weights & Biases Model to branch an experiment from any selected step while keeping the original run and its history.",
       "sourceId": "coreweave",
       "sourceName": "CoreWeave Blog",
@@ -342,18 +546,6 @@
       ]
     },
     {
-      "title": "viable/strict/1796064619",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796064619",
-      "publishedAt": "2026-11-30T14:42:21.000Z",
-      "summary": "[Testcase Refactoring] Fix test/test_autograd.py for the test-case li…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "My recent talks on the state of post-training & open models",
       "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
       "publishedAt": "2026-11-30T14:15:28.000Z",
@@ -378,44 +570,6 @@
       ]
     },
     {
-      "title": "viable/strict/1796059241: [MPS] Keep wide contiguous softmax rows in registers (#206248)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796059241",
-      "publishedAt": "2026-11-30T13:13:26.000Z",
-      "summary": "Linked issue or supporting maintainer Supported by @malfet The regression was found by malfet's pytorch_metal_perf sweep ( https://github.com/malfet/pytorch_metal_perf ). BC-breaking? No Summary Since 2.15 ( #196071 moved softmax from MPSGr",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796057454: Handle undefined gradients in compiled autograd accumulation. (#201427)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796057454",
-      "publishedAt": "2026-11-30T12:14:28.000Z",
-      "summary": "Linked issue or supporting maintainer Fixes intel/torch-xpu-ops#4381 BC-breaking? No Summary (human written only) Gradients without contribution are in some cases returned as None, not zero-tensors, which is troublesome for gradient accumul",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "viable/strict/1796055827: [Inductor] Preserve Triton JIT options only for helpers (#190885)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796055827",
-      "publishedAt": "2026-11-30T11:58:53.000Z",
-      "summary": "User-defined Triton kernel serialization rebuilt transitive dependency decorators as plain @triton.jit. This dropped options such as noinline, changing the compilation of JIT helper functions. Preserve the original @triton.jit decorator fro",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels",
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Edge AI in wonderland",
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
       "publishedAt": "2026-11-30T11:16:32.000Z",
@@ -423,42 +577,6 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face Blog",
       "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796052083: [XPUPTI] Limit scope of XPU_DRIVER Activity type. (#204080)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796052083",
-      "publishedAt": "2026-11-30T11:13:02.000Z",
-      "summary": "Linked issue or supporting maintainer Supported by @gujinghui BC-breaking? No. Summary (human written only) Limit scope of XPU_DRIVER Activity type by removing noisy events and Synchronization events covered by XPU_SYNC. The only events fro",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796048615",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796048615",
-      "publishedAt": "2026-11-30T10:12:12.000Z",
-      "summary": "[Testcase Refactoring] Decouple test_config.py from CUDA-specific ( #1 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "viable/strict/1796041666: Preserve strides for correctly shaped empty geqrf outputs (#206909)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796041666",
-      "publishedAt": "2026-11-30T08:15:32.000Z",
-      "summary": "Linked issue or supporting maintainer Fixes # intel/torch-xpu-ops#1951 BC-breaking? No Summary (human written only) Avoid restriding empty QR outputs when their shape already matches the input. Add regression coverage and enable the geqrf o",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
@@ -500,93 +618,6 @@
       ]
     },
     {
-      "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
-      "url": "https://arxiv.org/abs/2611.37857v1",
-      "publishedAt": "2026-11-27T18:12:13.000Z",
-      "summary": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM star",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "DMTP: A Better First Token for Block Drafting via MTP",
-      "url": "https://arxiv.org/abs/2611.37561v1",
-      "publishedAt": "2026-11-27T14:53:23.000Z",
-      "summary": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verif",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation",
-      "url": "https://arxiv.org/abs/2611.37541v1",
-      "publishedAt": "2026-11-27T14:38:11.000Z",
-      "summary": "Collaborative Forcing is a training-free framework that coordinates a smaller Draft and a larger Target for autoregressive video generation. RankPulse detects relative drops in the effective rank of Draft features and schedules later Target",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services",
-      "url": "https://arxiv.org/abs/2611.37527v1",
-      "publishedAt": "2026-11-27T14:29:12.000Z",
-      "summary": "Modern Large Language Models (LLMs) support ever-larger context windows and output budgets. Under autoregressive decoding, the cost of generating a response grows faster than its length, yet the cost that ultra-long responses impose on LLM ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Parallel-Parallel Speculative Decoding",
-      "url": "https://arxiv.org/abs/2611.37439v1",
-      "publishedAt": "2026-11-27T13:28:11.000Z",
-      "summary": "Speculative decoding accelerates memory-bandwidth-bound inference of large autoregressive (AR) target models using a small, fast drafter model. Target-latent-conditioned parallel drafters, such as DFlash, currently offer the best accuracy-l",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning",
-      "url": "https://arxiv.org/abs/2611.37419v1",
-      "publishedAt": "2026-11-27T13:14:50.000Z",
-      "summary": "Visual tokens dominate the KV cache of Video-LLMs, making their pruning a common efficiency strategy whose validity is typically established by showing that task accuracy is preserved. A flat accuracy curve does not imply preserved behaviou",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B",
-      "url": "https://arxiv.org/abs/2611.37273v1",
-      "publishedAt": "2026-11-27T11:12:39.000Z",
-      "summary": "Three widely used 7B-class language models, original LLaMA 7B, Mistral 7B v0.1, and Qwen2.5-7B, differ in three design choices that decide what fits on a small GPU: how many key-value (KV) heads the attention layers keep (32, 8, and 4), whe",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-attention"
-      ]
-    },
-    {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "url": "https://huggingface.co/blog/video-trainium3",
       "publishedAt": "2026-11-27T00:00:00.000Z",
@@ -608,18 +639,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "publishedAt": "2026-11-26T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-rl"
       ]
     },
     {
@@ -1373,18 +1392,6 @@
       "kind": "release",
       "topics": [
         "topic-kernels",
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.5.18",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.18",
-      "publishedAt": "2026-08-24T23:08:04.000Z",
-      "summary": "Highlights 710 PRs from 212 contributors. New models in this release (see the cookbook for all supported models): Model Type PRs Cookbook Muse Glimmer Autoregressive (Multimodal) #34262 link Intern-S2-Mobius Autoregressive #33691 link SANA-",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
         "topic-frameworks"
       ]
     },
