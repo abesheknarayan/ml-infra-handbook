@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-01T10:23:35.659Z",
-  "totalItems": 126,
+  "lastSyncedAt": "2026-12-02T10:04:04.760Z",
+  "totalItems": 119,
   "sources": [
     {
       "id": "deepmind",
@@ -206,8 +206,9 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "HTTP 403",
+      "count": 0
     }
   ],
   "emergingParadigms": [
@@ -234,20 +235,6 @@
           "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-08-20T04:56:35.000Z"
-        }
-      ]
-    },
-    {
-      "id": "paradigm-rl-factories",
-      "name": "Async RLVR & Sandboxed Agent Compute",
-      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-          "url": "https://arxiv.org/abs/2611.41862v1",
-          "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-11-30T18:45:22.000Z"
         }
       ]
     },
@@ -280,6 +267,13 @@
       "items": []
     },
     {
+      "id": "paradigm-rl-factories",
+      "name": "Async RLVR & Sandboxed Agent Compute",
+      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
+      "signalCount": 0,
+      "items": []
+    },
+    {
       "id": "paradigm-non-ar",
       "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
       "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
@@ -289,10 +283,22 @@
   ],
   "items": [
     {
-      "title": "viable/strict/1796118869: [Feature Refactoring]Remove the dead init_gpu_context warm-up (#196338)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796118869",
-      "publishedAt": "2026-12-01T05:38:03.000Z",
-      "summary": "Why init_gpu_context allocated one real tensor on the accelerator a FakeTensor stands in for, working around a backward failure ( #92627 ) that no longer reproduces. Since #176409 its guard compared torch.accelerator.current_accelerator(Tru",
+      "title": "viable/strict/1796205219: [CI] windows arm64 build matrix follows windows x64 (#205257)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796205219",
+      "publishedAt": "2026-12-02T05:45:36.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes #195033 Part of # Supported by @ BC-breaking? No Summary (human written only) Update windows arm64 build code to match windows x64 so 3.14, 3.14t and 3.15, 3.15t python whls are built Agent detail",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "viable/strict/1796203760: [HOP] Handle Tensor[] arguments when detecting input mutations (#206020)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796203760",
+      "publishedAt": "2026-12-02T05:35:21.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes #205813 BC-breaking? No. Graphs that failed with the AssertionError now compile; nothing that compiled before changes. Summary (human written only) Fixes a torch.compile crash in nested functions.",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -301,10 +307,10 @@
       ]
     },
     {
-      "title": "viable/strict/1796117385",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796117385",
-      "publishedAt": "2026-12-01T04:50:25.000Z",
-      "summary": "[CachingHostAllocator] Add python allocator API for HostMempool ( #206 …",
+      "title": "viable/strict/1796200320: [ROCm] Retry miopenCreate after emptying the caching allocator (#207082)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796200320",
+      "publishedAt": "2026-12-02T04:28:56.000Z",
+      "summary": "Fixes #207111 miopenCreate allocates device memory for MIOpen's rocBLAS/hipBLASLt handles with plain hipMalloc , outside the caching allocator. PyTorch creates MIOpen handles lazily, on the first MIOpen op of a thread. In long pipelines tha",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -313,10 +319,35 @@
       ]
     },
     {
-      "title": "viable/strict/1796113943: [PyObject dispatch] Record ops for the profiler again (#202567)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796113943",
-      "publishedAt": "2026-12-01T03:53:26.000Z",
-      "summary": "Ops dispatched through the PyObject fast path, which includes every torch.library.custom_op since #187949 , are missing from torch.profiler traces. The fast path calls Python kernels directly and never reaches Dispatcher::callBoxed, which i",
+      "title": "trunk/15931186bb7b402441d48eb2a2920dd97e9ba84e: Wait for the ghstack orig push before checking mergeability (#204890)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F15931186bb7b402441d48eb2a2920dd97e9ba84e",
+      "publishedAt": "2026-12-02T04:09:01.000Z",
+      "summary": "Linked issue or supporting maintainer Supported by aorenste BC-breaking? No Summary (human written only) This fixes the false failed mergability check that keeps happening. Agent details ghstack-mergeability-check fails spuriously right aft",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "viable/strict/1796198099: Fix CUTLASS cache symlink validation on Windows (#205837)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796198099",
+      "publishedAt": "2026-12-02T03:42:52.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes # Part of #204197 Supported by @ BC-breaking? No Summary (human written only) Windows could report the same directory with a \\\\?\\ prefix and the string comparison would reject it. Agent details (i",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "viable/strict/1796196785",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796196785",
+      "publishedAt": "2026-12-02T03:05:13.000Z",
+      "summary": "[ROCm] Use the MI200 fp16 grad tolerance in test_sdpa_rewriter_31 ( #2 …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -325,52 +356,160 @@
       ]
     },
     {
-      "title": "viable/strict/1796111641",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796111641",
-      "publishedAt": "2026-12-01T03:30:06.000Z",
-      "summary": "[inductor] Decide modular indexing per backend with a measured GPU he…",
+      "title": "trunk/61036822b4f42f41d8c7da9ef5c127c4bb3ab581: Update Gloo submodule (#207364)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F61036822b4f42f41d8c7da9ef5c127c4bb3ab581",
+      "publishedAt": "2026-12-02T00:26:01.000Z",
+      "summary": "Bumps third_party/gloo 74cc005 -> 7cca261 ( pytorch/gloo@ 74cc005...7cca261 ). Main change: submodule pointer +1/-1; no test changes. Memory-safety fixes: pytorch/gloo#539 (ring allreduce scratch init), pytorch/gloo#540 (validate TCP rendez",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-gpus",
+        "topic-frameworks",
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+      "publishedAt": "2026-12-01T19:58:05.000Z",
+      "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+      "publishedAt": "2026-12-01T19:40:00.000Z",
+      "summary": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "viable/strict/1796110383",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796110383",
-      "publishedAt": "2026-12-01T02:59:52.000Z",
-      "summary": "[CUDA] Support supplemental locality SMs in green-context splits ( #20 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "viable/strict/1796108740: [compile] fix dtype conversion for subclass views (#203366)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796108740",
-      "publishedAt": "2026-12-01T02:36:28.000Z",
-      "summary": "Linked issue or supporting maintainer Fixes #202725 Supported by @Isalia20 Summary (human written only) moved dtype conversion into the as_strided() path, leaving the view replay path to compute on itself. Pull Request resolved: #203366 App",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+      "publishedAt": "2026-12-01T19:00:00.000Z",
+      "summary": "Cellular networks continuously exchange radio signals with devices. Those signals also reflect off vehicles, buildings, and moving objects. Integrated sensing...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "viable/strict/1796107266",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796107266",
-      "publishedAt": "2026-12-01T02:20:40.000Z",
-      "summary": "[invoke_subgraph] Include autocast state in region reuse and identifi…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "publishedAt": "2026-12-01T19:00:00.000Z",
+      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "v0.35.0rc0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
+      "publishedAt": "2026-12-01T18:27:20.000Z",
+      "summary": "[KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
       "kind": "release",
       "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "publishedAt": "2026-12-01T17:01:46.000Z",
+      "summary": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "kind": "lab",
+      "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "publishedAt": "2026-12-01T16:58:29.000Z",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "publishedAt": "2026-12-01T16:30:00.000Z",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "publishedAt": "2026-12-01T15:56:55.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "publishedAt": "2026-12-01T15:50:26.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Introducing SUNK: A Slurm on Kubernetes Implementation for HPC and Large Scale AI",
+      "url": "https://wf.coreweave.com/blog/sunk-slurm-on-kubernetes-implementations",
+      "publishedAt": "2026-12-01T15:46:03.000Z",
+      "summary": "CoreWeave's SUNK, a Slurm on Kubernetes implementation, simplifies running HPC and large-scale AI workloads by combining the orchestration power of Kubernetes with Slurm’s scheduling efficiency.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Wayve, Decart, NEURA Robotics, Nissan: All Running Physical AI on CoreWeave",
+      "url": "https://wf.coreweave.com/blog/wayve-decart-neura-robotics-nissan-all-running-physical-ai-on-coreweave",
+      "publishedAt": "2026-12-01T15:20:32.000Z",
+      "summary": "CoreWeave's physical AI stack combines compute, orchestration, tooling, and domain experts, built for robotics, autonomous vehicles, and industrial AI teams",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-orchestration"
       ]
     },
     {
@@ -410,94 +549,6 @@
       ]
     },
     {
-      "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-      "url": "https://arxiv.org/abs/2611.41862v1",
-      "publishedAt": "2026-11-30T18:45:22.000Z",
-      "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itse",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
-      "url": "https://arxiv.org/abs/2611.41820v1",
-      "publishedAt": "2026-11-30T18:27:01.000Z",
-      "summary": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and it",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
-      "url": "https://arxiv.org/abs/2611.41819v1",
-      "publishedAt": "2026-11-30T18:26:55.000Z",
-      "summary": "LLMs require a significant amount of resources during autoregressive generation, but not all tokens are equal. Token prediction is a task of varying difficulty, but monolithic architectures allocate the same compute regardless of the diffic",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
-      "url": "https://arxiv.org/abs/2611.41807v1",
-      "publishedAt": "2026-11-30T18:24:02.000Z",
-      "summary": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-a",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs",
-      "url": "https://arxiv.org/abs/2611.41777v1",
-      "publishedAt": "2026-11-30T18:12:27.000Z",
-      "summary": "Streaming video Large Language Models (LLMs) attend to growing visual histories, increasing Key--Value (KV) cache and per-frame attention cost with video length and threatening real-time processing. Recent video LLMs introduce textual times",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
-      "url": "https://arxiv.org/abs/2611.41722v1",
-      "publishedAt": "2026-11-30T17:42:46.000Z",
-      "summary": "Streaming 3D reconstruction has become a critical component for real-time applications. While recent advances have adapted large-scale offline feedforward models into streaming architectures via causal attention and KV-caching, we found the",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models",
-      "url": "https://arxiv.org/abs/2611.41720v1",
-      "publishedAt": "2026-11-30T17:42:25.000Z",
-      "summary": "Prefix caching rarely hits when prompts share text chunks in varying orders. Position-independent caching (PIC) instead prefills each chunk separately offline, reuses these compiled KV caches at any position, and recomputes a small share of",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
       "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
       "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
       "publishedAt": "2026-11-30T17:00:00.000Z",
@@ -516,18 +567,6 @@
       "summary": "Training doesn’t always go according to plan. Fork a run in Weights & Biases Model to branch an experiment from any selected step while keeping the original run and its history.",
       "sourceId": "coreweave",
       "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "publishedAt": "2026-11-30T16:17:39.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
       "kind": "lab",
       "topics": [
         "topic-frameworks"
@@ -630,18 +669,6 @@
       ]
     },
     {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "publishedAt": "2026-11-26T11:37:17.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Your Slurm Workflow Shouldn’t Change When Your Cluster Does",
       "url": "https://wf.coreweave.com/blog/your-slurm-workflow-shouldnt-change-when-your-cluster-does",
       "publishedAt": "2026-11-25T21:29:04.000Z",
@@ -677,42 +704,6 @@
       "kind": "lab",
       "topics": [
         "topic-gpus"
-      ]
-    },
-    {
-      "title": "Prepare Market Data for Forecasting with NVIDIA Megatron Core",
-      "url": "https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core/",
-      "publishedAt": "2026-11-24T17:00:00.000Z",
-      "summary": "Market data arrives as a stream of trades and quotes: every execution, bid, and ask, timestamped to the microsecond. Preparing this data for AI-based market...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "What’s New for Game Developers: AI Animation and RTX Tools",
-      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/",
-      "publishedAt": "2026-11-24T17:00:00.000Z",
-      "summary": "This month’s NVIDIA game development updates help teams bring new graphics, animation, and local AI capabilities into their engines while balancing image...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Q&A: How Everstone Brings Where Winds Meet to Life with NVIDIA DLSS 5",
-      "url": "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5/",
-      "publishedAt": "2026-11-24T14:00:00.000Z",
-      "summary": "Where Winds Meet moves between distant mountain landscapes, bustling streets, and quiet moments with its characters. For Everstone Studio, bringing more...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -778,30 +769,6 @@
       ]
     },
     {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "Accelerating Direct Sparse Solvers for Computational Engineering with NVIDIA cuDSS 1.0",
-      "url": "https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0/",
-      "publishedAt": "2026-11-23T19:59:40.000Z",
-      "summary": "Sparse linear systems are at the core of nearly every engineering and scientific simulation, from structural mechanics and computational fluid dynamics to...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "publishedAt": "2026-11-23T16:59:40.000Z",
@@ -831,30 +798,6 @@
       "url": "https://wf.coreweave.com/blog/engineered-for-agentic-ai-nvidia-hgx-b300-on-coreweave-cloud",
       "publishedAt": "2026-11-19T22:51:31.000Z",
       "summary": "Unlock the performance of NVIDIA HGX B300 at scale on CoreWeave.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Why Leading AI Teams Rely on CoreWeave Mission Control™",
-      "url": "https://wf.coreweave.com/blog/why-leading-ai-teams-rely-on-coreweave-mission-control",
-      "publishedAt": "2026-11-19T22:51:31.000Z",
-      "summary": "CoreWeave Mission Control defines the new operating standard for the AI Cloud—delivering reliability, transparency, and insight so large-scale AI workloads stay fast, secure, and resilient at scale.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "CoreWeave delivers another industry first: End-to-end automated user provisioning for Slurm clusters",
-      "url": "https://wf.coreweave.com/blog/introducing-automated-user-provisioning-and-sunk-user-provisioning",
-      "publishedAt": "2026-11-19T22:51:31.000Z",
-      "summary": "Accelerate cluster access with AUP and SUP. Automated, secure user provisioning for SUNK (Slurm on Kubernetes) that syncs identities from your IdP or CW IAM in minutes.",
       "sourceId": "coreweave",
       "sourceName": "CoreWeave Blog",
       "kind": "lab",
@@ -1068,18 +1011,6 @@
       ]
     },
     {
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "publishedAt": "2026-11-11T15:00:15.000Z",
-      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
       "url": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/",
       "publishedAt": "2026-11-10T17:00:49.000Z",
@@ -1106,18 +1037,6 @@
       ]
     },
     {
-      "title": "Gemini 4 Carbon is now available",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "publishedAt": "2026-11-10T16:03:47.000Z",
-      "summary": "",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Inference Performance Index: changing the way we measure inference capacity",
       "url": "https://epoch.ai/publications/inference-performance-index",
       "publishedAt": "2026-11-09T00:00:00.000Z",
@@ -1127,18 +1046,6 @@
       "kind": "lab",
       "topics": [
         "topic-inference"
-      ]
-    },
-    {
-      "title": "v0.34.0rc0: [Transformers backend] Migrate Gemma and StableLM (#66393)",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc0",
-      "publishedAt": "2026-11-08T18:38:57.000Z",
-      "summary": "Signed-off-by: Harry Mellor 19981378+hmellor@users.noreply.github.com Co-authored-by: Claude Opus 5.5 noreply@anthropic.com",
-      "sourceId": "gh-vllm",
-      "sourceName": "vLLM Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
