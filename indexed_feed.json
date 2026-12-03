@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-02T10:04:04.760Z",
+  "lastSyncedAt": "2026-12-03T14:27:12.140Z",
   "totalItems": 119,
   "sources": [
     {
@@ -117,8 +117,9 @@
       "name": "SemiAnalysis",
       "kind": "lab",
       "url": "https://www.semianalysis.com/feed",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "HTTP 403",
+      "count": 0
     },
     {
       "id": "lilian-weng",
@@ -206,52 +207,11 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "error",
-      "error": "HTTP 403",
-      "count": 0
+      "status": "ok",
+      "count": 7
     }
   ],
   "emergingParadigms": [
-    {
-      "id": "paradigm-disagg-moe",
-      "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
-      "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 3,
-      "items": [
-        {
-          "title": "NVIDIA Vera Rubin NVL72 on CoreWeave: 10x More Tokens Per Megawatt Than Blackwell",
-          "url": "https://wf.coreweave.com/blog/nvidia-vera-rubin-nvl72-on-coreweave-10x-more-tokens-per-megawatt-than-blackwell",
-          "sourceName": "CoreWeave Blog",
-          "publishedAt": "2026-11-19T22:51:31.000Z"
-        },
-        {
-          "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
-          "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-09-16T17:38:01.000Z"
-        },
-        {
-          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
-          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-08-20T04:56:35.000Z"
-        }
-      ]
-    },
-    {
-      "id": "paradigm-sub4bit",
-      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
-      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
-          "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
-          "sourceName": "NVIDIA Tech Blog",
-          "publishedAt": "2026-11-25T19:30:00.000Z"
-        }
-      ]
-    },
     {
       "id": "paradigm-kernel-ai",
       "name": "Autonomous Kernel Synthesis & Discovery",
@@ -274,6 +234,20 @@
       "items": []
     },
     {
+      "id": "paradigm-disagg-moe",
+      "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
+      "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
+      "signalCount": 0,
+      "items": []
+    },
+    {
+      "id": "paradigm-sub4bit",
+      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
+      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
+      "signalCount": 0,
+      "items": []
+    },
+    {
       "id": "paradigm-non-ar",
       "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
       "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
@@ -283,34 +257,22 @@
   ],
   "items": [
     {
-      "title": "viable/strict/1796205219: [CI] windows arm64 build matrix follows windows x64 (#205257)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796205219",
-      "publishedAt": "2026-12-02T05:45:36.000Z",
-      "summary": "Linked issue or supporting maintainer Fixes #195033 Part of # Supported by @ BC-breaking? No Summary (human written only) Update windows arm64 build code to match windows x64 so 3.14, 3.14t and 3.15, 3.15t python whls are built Agent detail",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "How Radical AI Simulated 2.7 Million Atoms on CoreWeave for Materials Discovery",
+      "url": "https://wf.coreweave.com/blog/how-radical-ai-simulated-2-7-million-atoms-on-coreweave",
+      "publishedAt": "2026-12-03T14:00:02.000Z",
+      "summary": "Radical AI simulated 2.7 million atoms on CoreWeave to see how tiny flaws shape the way alloys bend and break, helping its lab choose which structural alloys to make next.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
       "topics": [
-        "topic-rl"
+        "topic-orchestration"
       ]
     },
     {
-      "title": "viable/strict/1796203760: [HOP] Handle Tensor[] arguments when detecting input mutations (#206020)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796203760",
-      "publishedAt": "2026-12-02T05:35:21.000Z",
-      "summary": "Linked issue or supporting maintainer Fixes #205813 BC-breaking? No. Graphs that failed with the AssertionError now compile; nothing that compiled before changes. Summary (human written only) Fixes a torch.compile crash in nested functions.",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796200320: [ROCm] Retry miopenCreate after emptying the caching allocator (#207082)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796200320",
-      "publishedAt": "2026-12-02T04:28:56.000Z",
-      "summary": "Fixes #207111 miopenCreate allocates device memory for MIOpen's rocBLAS/hipBLASLt handles with plain hipMalloc , outside the caching allocator. PyTorch creates MIOpen handles lazily, on the first MIOpen op of a thread. In long pipelines tha",
+      "title": "viable/strict/1796304458: Make testFXCUDA into device agnostic TestFXProfilerDevice (#205847)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796304458",
+      "publishedAt": "2026-12-03T09:14:09.000Z",
+      "summary": "Linked issue or supporting maintainer Part of #185590 Fixes intel/torch-xpu-ops#6076 BC-breaking? No Summary (human written only) Adjust testFXCUDA to also support a XPU path with _normalize_xpu_profiler_traces helper function and events ba",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -319,53 +281,381 @@
       ]
     },
     {
-      "title": "trunk/15931186bb7b402441d48eb2a2920dd97e9ba84e: Wait for the ghstack orig push before checking mergeability (#204890)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F15931186bb7b402441d48eb2a2920dd97e9ba84e",
-      "publishedAt": "2026-12-02T04:09:01.000Z",
-      "summary": "Linked issue or supporting maintainer Supported by aorenste BC-breaking? No Summary (human written only) This fixes the false failed mergability check that keeps happening. Agent details ghstack-mergeability-check fails spuriously right aft",
+      "title": "viable/strict/1796302778",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796302778",
+      "publishedAt": "2026-12-03T09:02:35.000Z",
+      "summary": "[Testcase Refactoring] Move RoCm-scratch unit tests into a CUDA-class…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-rl"
+        "topic-gpus"
       ]
     },
     {
-      "title": "viable/strict/1796198099: Fix CUTLASS cache symlink validation on Windows (#205837)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796198099",
-      "publishedAt": "2026-12-02T03:42:52.000Z",
-      "summary": "Linked issue or supporting maintainer Fixes # Part of #204197 Supported by @ BC-breaking? No Summary (human written only) Windows could report the same directory with a \\\\?\\ prefix and the string comparison would reject it. Agent details (i",
+      "title": "viable/strict/1796301341: [inductor][xpu] Enable inline-asm tests on XPU with vISA (#206797)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796301341",
+      "publishedAt": "2026-12-03T08:41:34.000Z",
+      "summary": "Linked issue or supporting maintainer Related downstream issue: intel/torch-xpu-ops#6050 . BC-breaking? No. Summary (human written only) Add inline assembly for XPU as vISA code. Enable related inline asm UTs. Description Four Inductor inli",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796293641",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796293641",
+      "publishedAt": "2026-12-03T05:48:48.000Z",
+      "summary": "[triton][beta] [Cherry-pick][RESOLVED] '[AMD] Expose AMD LDS allocati…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "viable/strict/1796291626",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796291626",
+      "publishedAt": "2026-12-03T05:23:36.000Z",
+      "summary": "[Inductor] Drop subgraph choices whose benchmark module fails to comp…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796290147: [ROCm] Add a shared cached gfx1250 host check for ATen kernels (#207649)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796290147",
+      "publishedAt": "2026-12-03T05:11:27.000Z",
+      "summary": "Summary: CONTEXT: several ROCm kernel files need a host-side check that matches device code guarded by __gfx1250__ || __gfx1250_strict__ . A per-device cached helper avoids repeating that check in each file and in each template instantiatio",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "publishedAt": "2026-12-03T05:01:31.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796286782",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796286782",
+      "publishedAt": "2026-12-03T02:15:48.000Z",
+      "summary": "[Inductor][PDL] Do not let a possibly empty kernel clear the PDL runn…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
         "topic-kernels",
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
         "topic-rl"
       ]
     },
     {
-      "title": "viable/strict/1796196785",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796196785",
-      "publishedAt": "2026-12-02T03:05:13.000Z",
-      "summary": "[ROCm] Use the MI200 fp16 grad tolerance in test_sdpa_rewriter_31 ( #2 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "trunk/61036822b4f42f41d8c7da9ef5c127c4bb3ab581: Update Gloo submodule (#207364)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F61036822b4f42f41d8c7da9ef5c127c4bb3ab581",
-      "publishedAt": "2026-12-02T00:26:01.000Z",
-      "summary": "Bumps third_party/gloo 74cc005 -> 7cca261 ( pytorch/gloo@ 74cc005...7cca261 ). Main change: submodule pointer +1/-1; no test changes. Memory-safety fixes: pytorch/gloo#539 (ring allreduce scratch init), pytorch/gloo#540 (validate TCP rendez",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "publishedAt": "2026-12-02T19:56:47.000Z",
+      "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+      "sourceId": "interconnects",
+      "sourceName": "Nathan Lambert",
+      "kind": "engineer",
       "topics": [
-        "topic-frameworks",
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "4 MLOps Best Practices for Efficiently Building AI Training Clusters",
+      "url": "https://wf.coreweave.com/blog/mlops-best-practices-for-ai-training-clusters",
+      "publishedAt": "2026-12-02T19:53:07.000Z",
+      "summary": "Check out 4 MLOps best practices for AI clusters: regular node health checks, continuous monitoring, fast data loading, and better orchestration to boost reliability, speed, and efficiency.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "PureWeb Releases On Demand Streaming Platform for Unreal Engine and Unity on CoreWeave",
+      "url": "https://wf.coreweave.com/blog/pureweb-releases-on-demand-streaming-platform-for-unreal-engine-and-unity-on-coreweave",
+      "publishedAt": "2026-12-02T19:53:07.000Z",
+      "summary": "PureWeb Reality offers On Demand deployments for Unreal Engine and Unity on CoreWeave, giving 3D creators scalable GPU compute, up to 4x faster launch times, and pay-for-streaming-time pricing.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus",
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "GPU Cloud Rendering: 5 Tips to Keep VFX Studio Production on Track and on Budget",
+      "url": "https://wf.coreweave.com/blog/gpu-cloud-rendering-5-tips-to-keep-vfx-studio-production-on-track-and-on-budget",
+      "publishedAt": "2026-12-02T19:53:07.000Z",
+      "summary": "Discover five key tips for using GPU cloud rendering to keep VFX studio production on schedule and within budget, while maximizing efficiency, flexibility, and creative output.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "Lightning Context Parallel",
+      "url": "https://arxiv.org/abs/2612.04363v1",
+      "publishedAt": "2026-12-02T18:59:56.000Z",
+      "summary": "Context parallelism (CP) scales attention to long sequences by sharding the sequence across GPUs and exchanging queries, keys, values, or partial outputs between them. Existing implementations keep the attention kernel unchanged and exchang",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-kernels",
+        "topic-attention",
         "topic-distributed"
+      ]
+    },
+    {
+      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "url": "https://arxiv.org/abs/2612.04328v1",
+      "publishedAt": "2026-12-02T18:50:23.000Z",
+      "summary": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+      "url": "https://arxiv.org/abs/2612.04294v1",
+      "publishedAt": "2026-12-02T18:31:39.000Z",
+      "summary": "Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization",
+      "url": "https://arxiv.org/abs/2612.04275v1",
+      "publishedAt": "2026-12-02T18:15:21.000Z",
+      "summary": "Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. In block-wise quantization of cached keys, the tokens in a block share a scale, so a single token can enlarge the quantiza",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+      "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
+      "publishedAt": "2026-12-02T18:00:00.000Z",
+      "summary": "Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge for therapeutic RNA design. The...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+      "url": "https://arxiv.org/abs/2612.04169v1",
+      "publishedAt": "2026-12-02T17:01:22.000Z",
+      "summary": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts. Existing driving generators condition only on traffi",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+      "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "summary": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "publishedAt": "2026-12-02T15:59:23.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+      "publishedAt": "2026-12-02T15:10:00.000Z",
+      "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "publishedAt": "2026-12-02T15:06:47.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon",
+      "url": "https://arxiv.org/abs/2612.03959v1",
+      "publishedAt": "2026-12-02T14:58:26.000Z",
+      "summary": "Visual token pruning reduces the prefill computation and KV-cache cost of multimodal language models, but selecting a compact subset alone does not account for changes in visual coverage and attention aggregation. We propose VP-OBS, which m",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "url": "https://arxiv.org/abs/2612.03907v1",
+      "publishedAt": "2026-12-02T14:25:40.000Z",
+      "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "publishedAt": "2026-12-02T01:05:00.000Z",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
       ]
     },
     {
@@ -453,30 +743,6 @@
       ]
     },
     {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "publishedAt": "2026-12-01T16:30:00.000Z",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "publishedAt": "2026-12-01T15:56:55.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
       "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
       "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
       "publishedAt": "2026-12-01T15:50:26.000Z",
@@ -549,30 +815,6 @@
       ]
     },
     {
-      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Run Forking Is Now Generally Available in Weights & Biases Models",
-      "url": "https://wf.coreweave.com/blog/run-forking-is-now-generally-available-in-weights-biases-models-builder-resource-center",
-      "publishedAt": "2026-11-30T16:36:18.000Z",
-      "summary": "Training doesn’t always go according to plan. Fork a run in Weights & Biases Model to branch an experiment from any selected step while keeping the original run and its history.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "publishedAt": "2026-11-30T15:10:01.000Z",
@@ -597,146 +839,12 @@
       ]
     },
     {
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "publishedAt": "2026-11-30T13:56:10.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "publishedAt": "2026-11-30T11:16:32.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Your Slurm Workflow Shouldn’t Change When Your Cluster Does",
-      "url": "https://wf.coreweave.com/blog/your-slurm-workflow-shouldnt-change-when-your-cluster-does",
-      "publishedAt": "2026-11-25T21:29:04.000Z",
-      "summary": "SUNK Anywhere brings CoreWeave's unified training system to GKE. See how to deploy it, connect SkyPilot, and launch the same job on GKE or CoreWeave.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
-      "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
-      "publishedAt": "2026-11-25T19:30:00.000Z",
-      "summary": "Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-attention",
-        "topic-quantization"
-      ]
-    },
-    {
-      "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
-      "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/",
-      "publishedAt": "2026-11-24T18:44:05.000Z",
-      "summary": "Running video generation models locally can be challenging when model weights and intermediate data exceed available GPU memory. NVIDIA Cosmos 3 Nano is a world...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "publishedAt": "2026-11-24T13:07:53.000Z",
       "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
       "sourceId": "deepmind",
       "sourceName": "Google DeepMind",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "publishedAt": "2026-11-24T13:00:00.000Z",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "publishedAt": "2026-11-24T11:00:00.000Z",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
       "kind": "lab",
       "topics": [
         "topic-frameworks"
@@ -757,18 +865,6 @@
       ]
     },
     {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "publishedAt": "2026-11-23T16:59:40.000Z",
@@ -781,33 +877,20 @@
       ]
     },
     {
-      "title": "NVIDIA Vera Rubin NVL72 on CoreWeave: 10x More Tokens Per Megawatt Than Blackwell",
-      "url": "https://wf.coreweave.com/blog/nvidia-vera-rubin-nvl72-on-coreweave-10x-more-tokens-per-megawatt-than-blackwell",
-      "publishedAt": "2026-11-19T22:51:31.000Z",
-      "summary": "CoreWeave publishes first-ever measured silicon performance of NVIDIA Vera Rubin NVL72, marking a new milestone in AI infrastructure.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Engineered for Agentic AI: NVIDIA HGX B300 on CoreWeave Cloud",
-      "url": "https://wf.coreweave.com/blog/engineered-for-agentic-ai-nvidia-hgx-b300-on-coreweave-cloud",
-      "publishedAt": "2026-11-19T22:51:31.000Z",
-      "summary": "Unlock the performance of NVIDIA HGX B300 at scale on CoreWeave.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
       "title": "Introducing Gemini 4 Neon",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "publishedAt": "2026-11-18T21:35:43.000Z",
+      "summary": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
       "publishedAt": "2026-11-18T21:35:43.000Z",
       "summary": "",
       "sourceId": "deepmind",
@@ -957,18 +1040,6 @@
       "summary": "Three October 2026 events involving Trajectory Labs, PBC, in which agents probed our site and impersonated staff. No private data was accessed.",
       "sourceId": "epoch-ai",
       "sourceName": "Epoch AI Institute",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Introducing Gemini 4 Hydrogen",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "publishedAt": "2026-11-12T18:00:50.000Z",
-      "summary": "",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
       "kind": "lab",
       "topics": [
         "topic-frameworks"
@@ -1150,18 +1221,6 @@
       "url": "https://www.interconnects.ai/p/podcast-kimi-k31-pro-the-new-cyber",
       "publishedAt": "2026-10-25T11:49:00.000Z",
       "summary": "#20",
-      "sourceId": "interconnects",
-      "sourceName": "Nathan Lambert",
-      "kind": "engineer",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China",
-      "url": "https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek",
-      "publishedAt": "2026-10-20T17:04:21.000Z",
-      "summary": "Western open models strike back",
       "sourceId": "interconnects",
       "sourceName": "Nathan Lambert",
       "kind": "engineer",
@@ -1372,94 +1431,6 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
-      "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
-      "publishedAt": "2025-09-16T17:38:01.000Z",
-      "summary": "Much has been written about xAI’s Colossus 1. The Memphis build belongs in the history books: the largest AI training cluster, erected from scratch in 122 days. With roughly 200,000 H100/H200s and ~30,000 GB200 NVL72, it remains, today, the",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Another Giant Leap: The Rubin CPX Specialized Accelerator &#038; Rack",
-      "url": "https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/",
-      "publishedAt": "2025-09-10T19:57:18.000Z",
-      "summary": "Nvidia announced the Rubin CPX, a solution that is specifically designed to be optimized for the prefill phase, with the single-die Rubin CPX heavily emphasizing compute FLOPS over memory bandwidth. This is a game changer for inference, and",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-inference",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",
-      "url": "https://semianalysis.com/2025/09/08/huawei-ascend-production-ramp/",
-      "publishedAt": "2025-09-08T09:54:57.000Z",
-      "summary": "Compute is the lifeblood of AI. He who controls the spice controls the universe the compute will control the production of tokens and reap the benefits of AI. Without compute you do not have a seat at the table. The United States technology",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "Amazon’s AI Resurgence: AWS &#038; Anthropic&#8217;s Multi-Gigawatt Trainium Expansion",
-      "url": "https://semianalysis.com/2025/09/03/amazons-ai-resurgence-aws-anthropics-multi-gigawatt-trainium-expansion/",
-      "publishedAt": "2025-09-03T20:55:46.000Z",
-      "summary": "Two-and-a-half years ago, we flagged a looming “cloud crisis” at AWS. Today, the evidence has mounted. AWS is the crown jewel of the Amazon empire, generating ~60% of group profits, and dominating the lucrative Cloud Computing market. But i",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
-      "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
-      "publishedAt": "2025-08-20T04:56:35.000Z",
-      "summary": "Frontier model training has pushed GPUs and AI systems to their absolute limits, making cost, efficiency, power, performance per TCO, and reliability central to the discussion on effective training. The Hopper vs Blackwell comparisons are n",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "GPT-5 Set the Stage for Ad Monetization and the SuperApp",
-      "url": "https://semianalysis.com/2025/08/13/gpt-5-ad-monetization-and-the-superapp/",
-      "publishedAt": "2025-08-13T00:27:14.000Z",
-      "summary": "To many power users (Pro and Plus), GPT5 was a disappointing release. But with closer inspection, the real release is focused on the vast majority of ChatGPT’s users, which is the 700m+ free userbase that is growing rapidly. Power users sho",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Scaling the Memory Wall: The Rise and Roadmap of HBM",
-      "url": "https://semianalysis.com/2025/08/12/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm/",
-      "publishedAt": "2025-08-12T01:16:06.000Z",
-      "summary": "The first portion of this report will explain HBM, the manufacturing process, dynamics between vendors, KVCache offload, disaggregated prefill decode, and wide / high-rank EP. The rest of the report will dive deeply into the future of HBM. ",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-disagg"
       ]
     },
     {
