@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-03T14:27:12.140Z",
-  "totalItems": 119,
+  "lastSyncedAt": "2026-12-04T08:51:54.933Z",
+  "totalItems": 126,
   "sources": [
     {
       "id": "deepmind",
@@ -117,9 +117,8 @@
       "name": "SemiAnalysis",
       "kind": "lab",
       "url": "https://www.semianalysis.com/feed",
-      "status": "error",
-      "error": "HTTP 403",
-      "count": 0
+      "status": "ok",
+      "count": 7
     },
     {
       "id": "lilian-weng",
@@ -213,11 +212,52 @@
   ],
   "emergingParadigms": [
     {
+      "id": "paradigm-disagg-moe",
+      "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
+      "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
+      "signalCount": 2,
+      "items": [
+        {
+          "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
+          "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-09-16T17:38:01.000Z"
+        },
+        {
+          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
+          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-08-20T04:56:35.000Z"
+        }
+      ]
+    },
+    {
       "id": "paradigm-kernel-ai",
       "name": "Autonomous Kernel Synthesis & Discovery",
       "description": "RL-guided and evolutionary agents (AlphaEvolve, KernelBench) automatically writing, verifying, and optimizing CUDA, Triton, and PTX kernels.",
-      "signalCount": 0,
-      "items": []
+      "signalCount": 1,
+      "items": [
+        {
+          "title": "Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs",
+          "url": "https://arxiv.org/abs/2612.06132v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-12-03T17:35:11.000Z"
+        }
+      ]
+    },
+    {
+      "id": "paradigm-non-ar",
+      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
+      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
+      "signalCount": 1,
+      "items": [
+        {
+          "title": "Not Every Token Deserves Softmax",
+          "url": "https://arxiv.org/abs/2612.06276v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-12-03T18:52:12.000Z"
+        }
+      ]
     },
     {
       "id": "paradigm-decentralized",
@@ -234,32 +274,227 @@
       "items": []
     },
     {
-      "id": "paradigm-disagg-moe",
-      "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
-      "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 0,
-      "items": []
-    },
-    {
       "id": "paradigm-sub4bit",
       "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
       "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
-      "signalCount": 0,
-      "items": []
-    },
-    {
-      "id": "paradigm-non-ar",
-      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
-      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
       "signalCount": 0,
       "items": []
     }
   ],
   "items": [
     {
+      "title": "viable/strict/1796374222",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796374222",
+      "publishedAt": "2026-12-04T04:38:43.000Z",
+      "summary": "[Testcase Refactoring][quantization][fx] Decouple CUDA tests in test_…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "viable/strict/1796368975: torch.load: reject weights_only=True for the legacy format (#204437)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796368975",
+      "publishedAt": "2026-12-04T03:05:04.000Z",
+      "summary": "BC-breaking? Yes. Loading a checkpoint saved in the legacy (pre-1.6, non-zipfile) format with weights_only=True (the default since PyTorch 2.6) now raises pickle.UnpicklingError instead of loading. To migrate a trusted checkpoint, load it o",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "trunk/4719967be3a12563b622baede37d9f3d85efa531",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F4719967be3a12563b622baede37d9f3d85efa531",
+      "publishedAt": "2026-12-04T02:53:35.000Z",
+      "summary": "Reland \"[6/6][inductor][XPU] Enable batch_linear_lhs by default on XP…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796367162",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796367162",
+      "publishedAt": "2026-12-04T02:43:28.000Z",
+      "summary": "[Inductor] Fix coordinate-descent negative timings, inline-asm clobbe…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796365889",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796365889",
+      "publishedAt": "2026-12-04T02:28:01.000Z",
+      "summary": "[XPU] Add caching_allocator_alloc/delete and port explicit-stream gra…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796363445",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796363445",
+      "publishedAt": "2026-12-04T01:30:39.000Z",
+      "summary": "[c10d] Skip the nccl2 key-encryption tests when NCCL refuses keys ( #2 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "viable/strict/1796358077",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796358077",
+      "publishedAt": "2026-12-04T00:07:57.000Z",
+      "summary": "[ROCm] Two 16-byte vectors per thread in vectorized_elementwise_kerne…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Not Every Token Deserves Softmax",
+      "url": "https://arxiv.org/abs/2612.06276v1",
+      "publishedAt": "2026-12-03T18:52:12.000Z",
+      "summary": "Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-kernels",
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.06227v1",
+      "publishedAt": "2026-12-03T18:31:56.000Z",
+      "summary": "Parallel drafters such as DFlash and DSpark generate token blocks efficiently, yet speculative decoding still serializes drafting and verification: the next block cannot be drafted until the current one is verified. In this paper, we introd",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-disagg",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "summary": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result....",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus",
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+      "publishedAt": "2026-12-03T17:56:44.000Z",
+      "summary": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
+      "url": "https://arxiv.org/abs/2612.06141v1",
+      "publishedAt": "2026-12-03T17:39:34.000Z",
+      "summary": "Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, LiteLLM, Ollam",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs",
+      "url": "https://arxiv.org/abs/2612.06132v1",
+      "publishedAt": "2026-12-03T17:35:11.000Z",
+      "summary": "GPUs have emerged as the preferred platform for FHE acceleration. However, modern GPU architectures differ in memory bandwidth, arithmetic throughput, and native instruction support. Consequently, optimizations tuned for one GPU are often s",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "CoreWeave AI data centers: Responsible by Design",
+      "url": "https://wf.coreweave.com/blog/coreweave-ai-data-centers-responsible-by-design",
+      "publishedAt": "2026-12-03T16:24:23.000Z",
+      "summary": "Discover CoreWeave’s commitment to responsible AI data center development, from protecting local resources and funding grid upgrades to creating jobs and supporting communities.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.06007v1",
+      "publishedAt": "2026-12-03T16:20:39.000Z",
+      "summary": "High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving. Reducing these costs through visual token compression requires preserving planning-r",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "publishedAt": "2026-12-03T15:55:32.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "How Radical AI Simulated 2.7 Million Atoms on CoreWeave for Materials Discovery",
       "url": "https://wf.coreweave.com/blog/how-radical-ai-simulated-2-7-million-atoms-on-coreweave",
-      "publishedAt": "2026-12-03T14:00:02.000Z",
+      "publishedAt": "2026-12-03T15:42:08.000Z",
       "summary": "Radical AI simulated 2.7 million atoms on CoreWeave to see how tiny flaws shape the way alloys bend and break, helping its lab choose which structural alloys to make next.",
       "sourceId": "coreweave",
       "sourceName": "CoreWeave Blog",
@@ -269,75 +504,79 @@
       ]
     },
     {
-      "title": "viable/strict/1796304458: Make testFXCUDA into device agnostic TestFXProfilerDevice (#205847)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796304458",
-      "publishedAt": "2026-12-03T09:14:09.000Z",
-      "summary": "Linked issue or supporting maintainer Part of #185590 Fixes intel/torch-xpu-ops#6076 BC-breaking? No Summary (human written only) Adjust testFXCUDA to also support a XPU path with _normalize_xpu_profiler_traces helper function and events ba",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
+      "url": "https://arxiv.org/abs/2612.05921v1",
+      "publishedAt": "2026-12-03T15:31:39.000Z",
+      "summary": "Native sparse attention reduces per-step computation and KV reads, yet still retains the full KV history, exhausting GPU HBM before long-context decoding saturates compute. Existing offloaders adopt a host-backed multi-tier KV cache (GPU-as",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-attention",
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "summary": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.05815v1",
+      "publishedAt": "2026-12-03T14:33:49.000Z",
+      "summary": "In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Existing engines (vLLM, SGLang, DeepInfer) bind mu",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-inference",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "viable/strict/1796302778",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796302778",
-      "publishedAt": "2026-12-03T09:02:35.000Z",
-      "summary": "[Testcase Refactoring] Move RoCm-scratch unit tests into a CUDA-class…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "viable/strict/1796301341: [inductor][xpu] Enable inline-asm tests on XPU with vISA (#206797)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796301341",
-      "publishedAt": "2026-12-03T08:41:34.000Z",
-      "summary": "Linked issue or supporting maintainer Related downstream issue: intel/torch-xpu-ops#6050 . BC-breaking? No. Summary (human written only) Add inline assembly for XPU as vISA code. Enable related inline asm UTs. Description Four Inductor inli",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "viable/strict/1796293641",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796293641",
-      "publishedAt": "2026-12-03T05:48:48.000Z",
-      "summary": "[triton][beta] [Cherry-pick][RESOLVED] '[AMD] Expose AMD LDS allocati…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels"
-      ]
-    },
-    {
-      "title": "viable/strict/1796291626",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796291626",
-      "publishedAt": "2026-12-03T05:23:36.000Z",
-      "summary": "[Inductor] Drop subgraph choices whose benchmark module fails to comp…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796290147: [ROCm] Add a shared cached gfx1250 host check for ATen kernels (#207649)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796290147",
-      "publishedAt": "2026-12-03T05:11:27.000Z",
-      "summary": "Summary: CONTEXT: several ROCm kernel files need a host-side check that matches device code guarded by __gfx1250__ || __gfx1250_strict__ . A per-device cached helper avoids repeating that check in each file and in each template instantiatio",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels"
       ]
     },
     {
@@ -353,15 +592,14 @@
       ]
     },
     {
-      "title": "viable/strict/1796286782",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796286782",
-      "publishedAt": "2026-12-03T02:15:48.000Z",
-      "summary": "[Inductor][PDL] Do not let a possibly empty kernel clear the PDL runn…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "People spot AI-generated images from recent models 54% of the time, close to chance",
+      "url": "https://epoch.ai/data-insights/ai-image-detection-accuracy",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "US adults identify AI-generated images from early Midjourney models about 71% of the time, but only 54% of the time for models released since 2025.",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI Institute",
+      "kind": "lab",
       "topics": [
-        "topic-kernels",
         "topic-frameworks"
       ]
     },
@@ -439,54 +677,15 @@
       ]
     },
     {
-      "title": "Lightning Context Parallel",
-      "url": "https://arxiv.org/abs/2612.04363v1",
-      "publishedAt": "2026-12-02T18:59:56.000Z",
-      "summary": "Context parallelism (CP) scales attention to long sequences by sharding the sequence across GPUs and exchanging queries, keys, values, or partial outputs between them. Existing implementations keep the attention kernel unchanged and exchang",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-kernels",
-        "topic-attention",
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
-      "url": "https://arxiv.org/abs/2612.04328v1",
-      "publishedAt": "2026-12-02T18:50:23.000Z",
-      "summary": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
+      "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+      "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+      "publishedAt": "2026-12-02T18:00:15.000Z",
+      "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier publish",
+      "sourceId": "meta-eng",
+      "sourceName": "Engineering at Meta",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
-      "url": "https://arxiv.org/abs/2612.04294v1",
-      "publishedAt": "2026-12-02T18:31:39.000Z",
-      "summary": "Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization",
-      "url": "https://arxiv.org/abs/2612.04275v1",
-      "publishedAt": "2026-12-02T18:15:21.000Z",
-      "summary": "Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. In block-wise quantization of cached keys, the tokens in a block share a scale, so a single token can enlarge the quantiza",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
       ]
     },
     {
@@ -502,18 +701,6 @@
       ]
     },
     {
-      "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
-      "url": "https://arxiv.org/abs/2612.04169v1",
-      "publishedAt": "2026-12-02T17:01:22.000Z",
-      "summary": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts. Existing driving generators condition only on traffi",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
       "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
       "publishedAt": "2026-12-02T17:00:00.000Z",
@@ -523,18 +710,6 @@
       "kind": "lab",
       "topics": [
         "topic-rl"
-      ]
-    },
-    {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "publishedAt": "2026-12-02T15:59:23.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -557,31 +732,6 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face Blog",
       "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon",
-      "url": "https://arxiv.org/abs/2612.03959v1",
-      "publishedAt": "2026-12-02T14:58:26.000Z",
-      "summary": "Visual token pruning reduces the prefill computation and KV-cache cost of multimodal language models, but selecting a compact subset alone does not account for changes in visual coverage and attention aggregation. We propose VP-OBS, which m",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
-      "url": "https://arxiv.org/abs/2612.03907v1",
-      "publishedAt": "2026-12-02T14:25:40.000Z",
-      "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
       "topics": [
         "topic-frameworks"
       ]
@@ -611,42 +761,6 @@
       ]
     },
     {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "url": "https://huggingface.co/blog/voice-code-bench",
       "publishedAt": "2026-12-02T00:00:00.000Z",
@@ -668,42 +782,6 @@
       "kind": "lab",
       "topics": [
         "topic-rl"
-      ]
-    },
-    {
-      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
-      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
-      "publishedAt": "2026-12-01T19:40:00.000Z",
-      "summary": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
-      "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
-      "publishedAt": "2026-12-01T19:00:00.000Z",
-      "summary": "Cellular networks continuously exchange radio signals with devices. Those signals also reflect off vehicles, buildings, and moving objects. Integrated sensing...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
-      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
-      "publishedAt": "2026-12-01T19:00:00.000Z",
-      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-distributed"
       ]
     },
     {
@@ -794,30 +872,6 @@
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "publishedAt": "2026-11-30T22:15:02.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "How CoreWeave Builds Security Into the Architecture That Powers Modern AI",
-      "url": "https://wf.coreweave.com/blog/how-coreweave-builds-security-into-the-architecture-that-powers-modern-ai",
-      "publishedAt": "2026-11-30T21:03:00.000Z",
-      "summary": "Security is engineered by design at CoreWeave. It underpins the systems, hardware, and architecture that keep AI infrastructure reliable, transparent, and resilient.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "publishedAt": "2026-11-30T15:10:01.000Z",
       "summary": "",
       "sourceId": "huggingface",
       "sourceName": "Hugging Face Blog",
@@ -1120,18 +1174,6 @@
       ]
     },
     {
-      "title": "What Huawei’s Horinger data center reveals about China’s compute gap",
-      "url": "https://epoch.ai/publications/huawei-horinger-china-compute-gap",
-      "publishedAt": "2026-11-06T00:00:00.000Z",
-      "summary": "Huawei’s AI data center in Horinger, Inner Mongolia, uses Ascend chips and has an estimated AI computing capacity that is just 7% that of the world’s largest AI data center, SpaceX’s Colossus 2 in Tennessee.",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI Institute",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "How big is the open model economy today?",
       "url": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
       "publishedAt": "2026-11-04T16:35:44.000Z",
@@ -1175,18 +1217,6 @@
       "sourceId": "interconnects",
       "sourceName": "Nathan Lambert",
       "kind": "engineer",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Catching Bugs Before They Land: JiTTesting’s Human-on-the-Loop Approach at Full Scale",
-      "url": "https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale/",
-      "publishedAt": "2026-10-29T16:00:12.000Z",
-      "summary": "Over the last year we&#8217;ve been sharing our work leveraging large language models to catch bugs on the fly — a novel approach we call Catching Just-in-Time Tests (JiTTests). Now, we&#8217;re sharing the results and positive impact we&#8",
-      "sourceId": "meta-eng",
-      "sourceName": "Engineering at Meta",
-      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
@@ -1431,6 +1461,94 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
+      "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
+      "publishedAt": "2025-09-16T17:38:01.000Z",
+      "summary": "Much has been written about xAI’s Colossus 1. The Memphis build belongs in the history books: the largest AI training cluster, erected from scratch in 122 days. With roughly 200,000 H100/H200s and ~30,000 GB200 NVL72, it remains, today, the",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus",
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Another Giant Leap: The Rubin CPX Specialized Accelerator &#038; Rack",
+      "url": "https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/",
+      "publishedAt": "2025-09-10T19:57:18.000Z",
+      "summary": "Nvidia announced the Rubin CPX, a solution that is specifically designed to be optimized for the prefill phase, with the single-die Rubin CPX heavily emphasizing compute FLOPS over memory bandwidth. This is a game changer for inference, and",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus",
+        "topic-inference",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",
+      "url": "https://semianalysis.com/2025/09/08/huawei-ascend-production-ramp/",
+      "publishedAt": "2025-09-08T09:54:57.000Z",
+      "summary": "Compute is the lifeblood of AI. He who controls the spice controls the universe the compute will control the production of tokens and reap the benefits of AI. Without compute you do not have a seat at the table. The United States technology",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "Amazon’s AI Resurgence: AWS &#038; Anthropic&#8217;s Multi-Gigawatt Trainium Expansion",
+      "url": "https://semianalysis.com/2025/09/03/amazons-ai-resurgence-aws-anthropics-multi-gigawatt-trainium-expansion/",
+      "publishedAt": "2025-09-03T20:55:46.000Z",
+      "summary": "Two-and-a-half years ago, we flagged a looming “cloud crisis” at AWS. Today, the evidence has mounted. AWS is the crown jewel of the Amazon empire, generating ~60% of group profits, and dominating the lucrative Cloud Computing market. But i",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
+      "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
+      "publishedAt": "2025-08-20T04:56:35.000Z",
+      "summary": "Frontier model training has pushed GPUs and AI systems to their absolute limits, making cost, efficiency, power, performance per TCO, and reliability central to the discussion on effective training. The Hopper vs Blackwell comparisons are n",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "GPT-5 Set the Stage for Ad Monetization and the SuperApp",
+      "url": "https://semianalysis.com/2025/08/13/gpt-5-ad-monetization-and-the-superapp/",
+      "publishedAt": "2025-08-13T00:27:14.000Z",
+      "summary": "To many power users (Pro and Plus), GPT5 was a disappointing release. But with closer inspection, the real release is focused on the vast majority of ChatGPT’s users, which is the 700m+ free userbase that is growing rapidly. Power users sho",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Scaling the Memory Wall: The Rise and Roadmap of HBM",
+      "url": "https://semianalysis.com/2025/08/12/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm/",
+      "publishedAt": "2025-08-12T01:16:06.000Z",
+      "summary": "The first portion of this report will explain HBM, the manufacturing process, dynamics between vendors, KVCache offload, disaggregated prefill decode, and wide / high-rank EP. The rest of the report will dive deeply into the future of HBM. ",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus",
+        "topic-disagg"
       ]
     },
     {
