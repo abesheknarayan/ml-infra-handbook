@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-04T08:51:54.933Z",
+  "lastSyncedAt": "2026-12-04T18:41:59.532Z",
   "totalItems": 126,
   "sources": [
     {
@@ -283,35 +283,107 @@
   ],
   "items": [
     {
-      "title": "viable/strict/1796374222",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796374222",
-      "publishedAt": "2026-12-04T04:38:43.000Z",
-      "summary": "[Testcase Refactoring][quantization][fx] Decouple CUDA tests in test_…",
+      "title": "ciflow/xpu/207749: [UPDATE] Update",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F207749",
+      "publishedAt": "2026-12-05T00:41:49.000Z",
+      "summary": "[ghstack-poisoned]",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/207749: [UPDATE] Update",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F207749",
+      "publishedAt": "2026-12-05T00:41:49.000Z",
+      "summary": "[ghstack-poisoned]",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/191717: [UPDATE] Update",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F191717",
+      "publishedAt": "2026-12-05T00:37:56.000Z",
+      "summary": "[ghstack-poisoned]",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "publishedAt": "2026-12-04T17:49:23.000Z",
+      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-inference",
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "v0.35.0rc1",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
+      "publishedAt": "2026-12-04T17:25:36.000Z",
+      "summary": "[Dependency] Bump flashinfer-python to 0.7.6.post1 to restore SM90 AO…",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
       "topics": [
         "topic-gpus"
       ]
     },
     {
-      "title": "viable/strict/1796368975: torch.load: reject weights_only=True for the legacy format (#204437)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796368975",
-      "publishedAt": "2026-12-04T03:05:04.000Z",
-      "summary": "BC-breaking? Yes. Loading a checkpoint saved in the legacy (pre-1.6, non-zipfile) format with weights_only=True (the default since PyTorch 2.6) now raises pickle.UnpicklingError instead of loading. To migrate a trusted checkpoint, load it o",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "publishedAt": "2026-12-04T15:30:06.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
       "topics": [
-        "topic-frameworks",
-        "topic-orchestration"
+        "topic-frameworks"
       ]
     },
     {
-      "title": "trunk/4719967be3a12563b622baede37d9f3d85efa531",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F4719967be3a12563b622baede37d9f3d85efa531",
-      "publishedAt": "2026-12-04T02:53:35.000Z",
-      "summary": "Reland \"[6/6][inductor][XPU] Enable batch_linear_lhs by default on XP…",
+      "title": "viable/strict/1796406597: [xpupti] Name the HOST_DEVICE synchronization type (#207266)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796406597",
+      "publishedAt": "2026-12-04T13:09:02.000Z",
+      "summary": "Passes lint ( spin fixlint ) Added/updated tests Updated documentation (if applicable) Included benchmark results (for PRs impacting perf) Linked issue or supporting maintainer Supported by @gujinghui BC-breaking? No Summary (human written ",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -320,10 +392,10 @@
       ]
     },
     {
-      "title": "viable/strict/1796367162",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796367162",
-      "publishedAt": "2026-12-04T02:43:28.000Z",
-      "summary": "[Inductor] Fix coordinate-descent negative timings, inline-asm clobbe…",
+      "title": "viable/strict/1796404830",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796404830",
+      "publishedAt": "2026-12-04T12:56:29.000Z",
+      "summary": "[Testcase Refactoring] Classify test/test_tensor_creation_ops.py for …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -332,34 +404,22 @@
       ]
     },
     {
-      "title": "viable/strict/1796365889",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796365889",
-      "publishedAt": "2026-12-04T02:28:01.000Z",
-      "summary": "[XPU] Add caching_allocator_alloc/delete and port explicit-stream gra…",
+      "title": "viable/strict/1796403093: [ONNX] Bump vendored ONNX to v1.21.0 (#207825)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796403093",
+      "publishedAt": "2026-12-04T11:54:27.000Z",
+      "summary": "Linked issue or supporting maintainer BC-breaking? Summary (human written only) ONNX CVEs with 1.18.0 CVE-2026-28500 CVE-2026-27489 CVE-2026-34445 Agent details (AI-generated; pending human review) Reland the vendored ONNX v1.18.0 → v1.21.0",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-frameworks"
+        "topic-rl"
       ]
     },
     {
-      "title": "viable/strict/1796363445",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796363445",
-      "publishedAt": "2026-12-04T01:30:39.000Z",
-      "summary": "[c10d] Skip the nccl2 key-encryption tests when NCCL refuses keys ( #2 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "viable/strict/1796358077",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796358077",
-      "publishedAt": "2026-12-04T00:07:57.000Z",
-      "summary": "[ROCm] Two 16-byte vectors per thread in vectorized_elementwise_kerne…",
+      "title": "viable/strict/1796399410",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796399410",
+      "publishedAt": "2026-12-04T10:31:33.000Z",
+      "summary": "[Test][XPU] Move test_reused_subgraph_square_backward to TestInvokeSu…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -713,36 +773,12 @@
       ]
     },
     {
-      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
-      "publishedAt": "2026-12-02T15:10:00.000Z",
-      "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
       "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "publishedAt": "2026-12-02T15:06:47.000Z",
       "summary": "",
       "sourceId": "huggingface",
       "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
       "kind": "lab",
       "topics": [
         "topic-frameworks"
@@ -770,18 +806,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
-      "publishedAt": "2026-12-01T19:58:05.000Z",
-      "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-rl"
       ]
     },
     {
@@ -864,18 +888,6 @@
       "sourceId": "gh-sglang",
       "sourceName": "SGLang Releases",
       "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "publishedAt": "2026-11-30T22:15:02.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
@@ -1109,18 +1121,6 @@
       "kind": "release",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.34.0rc1",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc1",
-      "publishedAt": "2026-11-11T19:37:13.000Z",
-      "summary": "[Bugfix][Spec Decode][XPU] greedy_argmax: treat NaN as -inf on the to…",
-      "sourceId": "gh-vllm",
-      "sourceName": "vLLM Releases",
-      "kind": "release",
-      "topics": [
-        "topic-disagg"
       ]
     },
     {
