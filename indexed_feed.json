@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-05T02:14:34.425Z",
+  "lastSyncedAt": "2026-12-05T12:54:54.194Z",
   "totalItems": 126,
   "sources": [
     {
@@ -215,14 +215,8 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 3,
+      "signalCount": 2,
       "items": [
-        {
-          "title": "trunk/4800ebd40936f9d81401abcd3b6290813869c3cc",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F4800ebd40936f9d81401abcd3b6290813869c3cc",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-05T01:15:13.000Z"
-        },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -289,10 +283,10 @@
   ],
   "items": [
     {
-      "title": "trunk/e095ada4637b007e56d958bf864d56ed47bb0c60",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fe095ada4637b007e56d958bf864d56ed47bb0c60",
-      "publishedAt": "2026-12-05T01:39:28.000Z",
-      "summary": "[jit] Cache type-string parsing across Unpickler instances ( #199709 ) …",
+      "title": "viable/strict/1796475031",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796475031",
+      "publishedAt": "2026-12-05T08:35:53.000Z",
+      "summary": "[inductor] Fix mix-order outer reductions that read the outer side (#…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -301,10 +295,10 @@
       ]
     },
     {
-      "title": "trunk/d49efc136c515435336a8173b82bd9f447f6fa7f",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fd49efc136c515435336a8173b82bd9f447f6fa7f",
-      "publishedAt": "2026-12-05T01:34:59.000Z",
-      "summary": "[CPP FakeTensor] Add is_python_fake_tensor / is_python_fake_tensor_mo…",
+      "title": "viable/strict/1796469613",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796469613",
+      "publishedAt": "2026-12-05T07:05:58.000Z",
+      "summary": "[DTensor] Keep use_strided_shard_as_shard_order=False through __tenso…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -313,47 +307,10 @@
       ]
     },
     {
-      "title": "trunk/20070ed9dec2ee840f3049be83d59e1095beef8c: [cuDNN] Skip the varlen backward Q copy on cuDNN 9.29+ (#207627)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F20070ed9dec2ee840f3049be83d59e1095beef8c",
-      "publishedAt": "2026-12-05T01:17:43.000Z",
-      "summary": "Linked issue or supporting maintainer Part of #205493 BC-breaking? No. Summary (human written only) Disable a certain workaround for a bug in cuDNN, that was fixed in cuDNN backend 9.29, when the cuDNN backend version is in fact >= 9.29. Ag",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels"
-      ]
-    },
-    {
-      "title": "trunk/eec15f899944fefe20505ffbb1cc28008242bcee: [cuDNN SDPA] Build graphs before caching them (#207314)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Feec15f899944fefe20505ffbb1cc28008242bcee",
-      "publishedAt": "2026-12-05T01:15:57.000Z",
-      "summary": "Human note This stack of PRs improves the coverage of use_ragged_in_dense cuDNN SDPA to minimize the need for recompilation in use cases with constantly changing input shapes, as a possible resolution for #202607 . The first seven PRs are v",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels"
-      ]
-    },
-    {
-      "title": "trunk/4800ebd40936f9d81401abcd3b6290813869c3cc",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F4800ebd40936f9d81401abcd3b6290813869c3cc",
-      "publishedAt": "2026-12-05T01:15:13.000Z",
-      "summary": "[dynamo] Record each inlined code object once in a precompile package…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "ciflow/xpu/207749: [UPDATE] Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F207749",
-      "publishedAt": "2026-12-05T00:41:49.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "viable/strict/1796466078",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796466078",
+      "publishedAt": "2026-12-05T06:07:57.000Z",
+      "summary": "[ROCm] Use HIP include paths in libtorch_agnostic version-compatibili…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -362,10 +319,46 @@
       ]
     },
     {
-      "title": "trunk/c2d633c0551e4f8c2dfe3a5fb0ca8a43986f1f31: [mkldnn][21/N] Port ideep::tensor, engine and stream into ATen (#206276)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fc2d633c0551e4f8c2dfe3a5fb0ca8a43986f1f31",
-      "publishedAt": "2026-12-05T00:26:37.000Z",
-      "summary": "Linked issue or supporting maintainer Part of #154444 BC-breaking? No Summary (human written only) Ports tensor , engine , and stream from ideep to ATen, as well as replacing aliases. After this PR, ATen no longer calls any ideep code. Agen",
+      "title": "viable/strict/1796462472",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796462472",
+      "publishedAt": "2026-12-05T04:55:51.000Z",
+      "summary": "[DTensor] Make redistribute plans independent of earlier planner sear…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796460617: Revert \"[CUDA] Compute sigmoid and tanh backward in opmath (#207780)\"",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796460617",
+      "publishedAt": "2026-12-05T04:36:36.000Z",
+      "summary": "This reverts commit 654ce19 . Reverted #207780 on behalf of https://github.com/meta-codesync due to Diff reverted internally ( comment )",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "viable/strict/1796457017",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796457017",
+      "publishedAt": "2026-12-05T03:40:56.000Z",
+      "summary": "[5/N][c10d][xccl2] Port the XCCL engine: gather, scatter and all-to-a…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796455257",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796455257",
+      "publishedAt": "2026-12-05T03:14:00.000Z",
+      "summary": "[ROCm] Statically typed converting copies, and vectorized-store strid…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
