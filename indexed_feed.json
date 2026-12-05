@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-04T18:41:59.532Z",
+  "lastSyncedAt": "2026-12-05T02:14:34.425Z",
   "totalItems": 126,
   "sources": [
     {
@@ -215,8 +215,14 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 2,
+      "signalCount": 3,
       "items": [
+        {
+          "title": "trunk/4800ebd40936f9d81401abcd3b6290813869c3cc",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F4800ebd40936f9d81401abcd3b6290813869c3cc",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-05T01:15:13.000Z"
+        },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -283,6 +289,67 @@
   ],
   "items": [
     {
+      "title": "trunk/e095ada4637b007e56d958bf864d56ed47bb0c60",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fe095ada4637b007e56d958bf864d56ed47bb0c60",
+      "publishedAt": "2026-12-05T01:39:28.000Z",
+      "summary": "[jit] Cache type-string parsing across Unpickler instances ( #199709 ) …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/d49efc136c515435336a8173b82bd9f447f6fa7f",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fd49efc136c515435336a8173b82bd9f447f6fa7f",
+      "publishedAt": "2026-12-05T01:34:59.000Z",
+      "summary": "[CPP FakeTensor] Add is_python_fake_tensor / is_python_fake_tensor_mo…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/20070ed9dec2ee840f3049be83d59e1095beef8c: [cuDNN] Skip the varlen backward Q copy on cuDNN 9.29+ (#207627)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F20070ed9dec2ee840f3049be83d59e1095beef8c",
+      "publishedAt": "2026-12-05T01:17:43.000Z",
+      "summary": "Linked issue or supporting maintainer Part of #205493 BC-breaking? No. Summary (human written only) Disable a certain workaround for a bug in cuDNN, that was fixed in cuDNN backend 9.29, when the cuDNN backend version is in fact >= 9.29. Ag",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "trunk/eec15f899944fefe20505ffbb1cc28008242bcee: [cuDNN SDPA] Build graphs before caching them (#207314)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Feec15f899944fefe20505ffbb1cc28008242bcee",
+      "publishedAt": "2026-12-05T01:15:57.000Z",
+      "summary": "Human note This stack of PRs improves the coverage of use_ragged_in_dense cuDNN SDPA to minimize the need for recompilation in use cases with constantly changing input shapes, as a possible resolution for #202607 . The first seven PRs are v",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "trunk/4800ebd40936f9d81401abcd3b6290813869c3cc",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F4800ebd40936f9d81401abcd3b6290813869c3cc",
+      "publishedAt": "2026-12-05T01:15:13.000Z",
+      "summary": "[dynamo] Record each inlined code object once in a precompile package…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
       "title": "ciflow/xpu/207749: [UPDATE] Update",
       "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F207749",
       "publishedAt": "2026-12-05T00:41:49.000Z",
@@ -295,10 +362,10 @@
       ]
     },
     {
-      "title": "ciflow/trunk/207749: [UPDATE] Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F207749",
-      "publishedAt": "2026-12-05T00:41:49.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "trunk/c2d633c0551e4f8c2dfe3a5fb0ca8a43986f1f31: [mkldnn][21/N] Port ideep::tensor, engine and stream into ATen (#206276)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fc2d633c0551e4f8c2dfe3a5fb0ca8a43986f1f31",
+      "publishedAt": "2026-12-05T00:26:37.000Z",
+      "summary": "Linked issue or supporting maintainer Part of #154444 BC-breaking? No Summary (human written only) Ports tensor , engine , and stream from ideep to ATen, as well as replacing aliases. After this PR, ATen no longer calls any ideep code. Agen",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -307,13 +374,37 @@
       ]
     },
     {
-      "title": "ciflow/trunk/191717: [UPDATE] Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F191717",
-      "publishedAt": "2026-12-05T00:37:56.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
+      "title": "v1.0.0",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-04T23:33:38.000Z",
+      "summary": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings tha",
+      "sourceId": "gh-sglang",
+      "sourceName": "SGLang Releases",
       "kind": "release",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "How to Choose Open Models for Coding Agents",
+      "url": "https://wf.coreweave.com/blog/how-to-choose-open-models-for-coding-agents",
+      "publishedAt": "2026-12-04T21:43:29.000Z",
+      "summary": "Learn how to compare open models against your current coding model. Follow a practical evaluation framework to assess task success, tool-call accuracy, speed, and cost per successful task.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "publishedAt": "2026-12-04T18:56:54.000Z",
+      "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieva",
+      "sourceId": "meta-eng",
+      "sourceName": "Engineering at Meta",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
@@ -380,49 +471,13 @@
       ]
     },
     {
-      "title": "viable/strict/1796406597: [xpupti] Name the HOST_DEVICE synchronization type (#207266)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796406597",
-      "publishedAt": "2026-12-04T13:09:02.000Z",
-      "summary": "Passes lint ( spin fixlint ) Added/updated tests Updated documentation (if applicable) Included benchmark results (for PRs impacting perf) Linked issue or supporting maintainer Supported by @gujinghui BC-breaking? No Summary (human written ",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796404830",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796404830",
-      "publishedAt": "2026-12-04T12:56:29.000Z",
-      "summary": "[Testcase Refactoring] Classify test/test_tensor_creation_ops.py for …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796403093: [ONNX] Bump vendored ONNX to v1.21.0 (#207825)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796403093",
-      "publishedAt": "2026-12-04T11:54:27.000Z",
-      "summary": "Linked issue or supporting maintainer BC-breaking? Summary (human written only) ONNX CVEs with 1.18.0 CVE-2026-28500 CVE-2026-27489 CVE-2026-34445 Agent details (AI-generated; pending human review) Reland the vendored ONNX v1.18.0 → v1.21.0",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "viable/strict/1796399410",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796399410",
-      "publishedAt": "2026-12-04T10:31:33.000Z",
-      "summary": "[Test][XPU] Move test_reused_subgraph_square_backward to TestInvokeSu…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
@@ -785,18 +840,6 @@
       ]
     },
     {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "publishedAt": "2026-12-02T01:05:00.000Z",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "url": "https://huggingface.co/blog/voice-code-bench",
       "publishedAt": "2026-12-02T00:00:00.000Z",
@@ -866,30 +909,6 @@
       "kind": "lab",
       "topics": [
         "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Wayve, Decart, NEURA Robotics, Nissan: All Running Physical AI on CoreWeave",
-      "url": "https://wf.coreweave.com/blog/wayve-decart-neura-robotics-nissan-all-running-physical-ai-on-coreweave",
-      "publishedAt": "2026-12-01T15:20:32.000Z",
-      "summary": "CoreWeave's physical AI stack combines compute, orchestration, tooling, and domain experts, built for robotics, autonomous vehicles, and industrial AI teams",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "v1.0.0",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-      "publishedAt": "2026-12-01T00:44:14.000Z",
-      "summary": "Bump v1.0",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -1183,18 +1202,6 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale",
-      "url": "https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production/",
-      "publishedAt": "2026-11-03T17:00:35.000Z",
-      "summary": "Facebook Feature Framework (F3) is Meta&#8217;s framework for authoring, compiling, and serving the machine learning features underlying ads ranking models, where a single request can require more than 20,000 features. We first presented F3",
-      "sourceId": "meta-eng",
-      "sourceName": "Engineering at Meta",
-      "kind": "lab",
-      "topics": [
-        "topic-inference"
       ]
     },
     {
