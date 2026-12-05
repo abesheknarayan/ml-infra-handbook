@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-05T12:54:54.194Z",
+  "lastSyncedAt": "2026-12-05T21:42:11.297Z",
   "totalItems": 126,
   "sources": [
     {
@@ -283,6 +283,42 @@
   ],
   "items": [
     {
+      "title": "viable/strict/1796489419",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796489419",
+      "publishedAt": "2026-12-05T12:41:20.000Z",
+      "summary": "[XPU] Make ZET_ENABLE_METRICS=1 not necessary for scope profiler ( #20 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796482218",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796482218",
+      "publishedAt": "2026-12-05T10:31:58.000Z",
+      "summary": "[CUDA] Keep pinned host allocation rounding within the cache limit (#…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "viable/strict/1796475031",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796475031",
       "publishedAt": "2026-12-05T08:35:53.000Z",
@@ -340,30 +376,6 @@
       "kind": "release",
       "topics": [
         "topic-gpus"
-      ]
-    },
-    {
-      "title": "viable/strict/1796457017",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796457017",
-      "publishedAt": "2026-12-05T03:40:56.000Z",
-      "summary": "[5/N][c10d][xccl2] Port the XCCL engine: gather, scatter and all-to-a…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796455257",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796455257",
-      "publishedAt": "2026-12-05T03:14:00.000Z",
-      "summary": "[ROCm] Statically typed converting copies, and vectorized-store strid…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -721,18 +733,6 @@
       "kind": "lab",
       "topics": [
         "topic-rl"
-      ]
-    },
-    {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "publishedAt": "2026-12-02T20:00:00.000Z",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
