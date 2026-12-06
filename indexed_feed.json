@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-06T02:58:17.855Z",
+  "lastSyncedAt": "2026-12-06T12:51:58.746Z",
   "totalItems": 126,
   "sources": [
     {
@@ -218,6 +218,12 @@
       "signalCount": 5,
       "items": [
         {
+          "title": "viable/strict/1796539813",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796539813",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-06T02:49:13.000Z"
+        },
+        {
           "title": "trunk/91f06d7a5086cb17510d7f2d9ccab68771c9bc3e",
           "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F91f06d7a5086cb17510d7f2d9ccab68771c9bc3e",
           "sourceName": "PyTorch Releases",
@@ -236,16 +242,10 @@
           "publishedAt": "2026-12-06T02:49:13.000Z"
         },
         {
-          "title": "trunk/1e1d27e5ec96b9bf50b0f136089e1d68a8949904",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F1e1d27e5ec96b9bf50b0f136089e1d68a8949904",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-06T02:49:13.000Z"
-        },
-        {
-          "title": "trunk/eba841977dd466c43f2d92c4703cb10636f733cc",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Feba841977dd466c43f2d92c4703cb10636f733cc",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-06T02:49:13.000Z"
+          "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
+          "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-09-16T17:38:01.000Z"
         }
       ]
     },
@@ -301,6 +301,55 @@
   ],
   "items": [
     {
+      "title": "viable/strict/1796547030: [torchtitan hash update] update the pinned torchtitan hash (#208326)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796547030",
+      "publishedAt": "2026-12-06T04:35:48.000Z",
+      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #208326 Approved by: https://github.com/pytorchbot",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/815f7902dcb796702cbcdc3aa115353aaee3eb98: [torchtitan hash update] update the pinned torchtitan hash (#208326)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F815f7902dcb796702cbcdc3aa115353aaee3eb98",
+      "publishedAt": "2026-12-06T04:35:48.000Z",
+      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #208326 Approved by: https://github.com/pytorchbot",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/7accf9f14b5cf88265f9cfc87af63137882db289: Update Metamates merge rule (#208203)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F7accf9f14b5cf88265f9cfc87af63137882db289",
+      "publishedAt": "2026-12-06T04:31:29.000Z",
+      "summary": "This PR is auto-generated nightly by this action . Updates the Metamates merge rule with active team members. Pull Request resolved: #208203 Approved by: https://github.com/pytorchbot",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796539813",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796539813",
+      "publishedAt": "2026-12-06T02:49:13.000Z",
+      "summary": "[dynamo] Move convert_frame.py's preserve_global_state into _preserve…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
       "title": "trunk/91f06d7a5086cb17510d7f2d9ccab68771c9bc3e",
       "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F91f06d7a5086cb17510d7f2d9ccab68771c9bc3e",
       "publishedAt": "2026-12-06T02:49:13.000Z",
@@ -337,56 +386,6 @@
       "topics": [
         "topic-frameworks",
         "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/1e1d27e5ec96b9bf50b0f136089e1d68a8949904",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F1e1d27e5ec96b9bf50b0f136089e1d68a8949904",
-      "publishedAt": "2026-12-06T02:49:13.000Z",
-      "summary": "[dynamo] Move eval_frame.py's TorchPatcher into _torch_patcher.py ( #2 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/eba841977dd466c43f2d92c4703cb10636f733cc",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Feba841977dd466c43f2d92c4703cb10636f733cc",
-      "publishedAt": "2026-12-06T02:49:13.000Z",
-      "summary": "[dynamo] Move convert_frame.py's preserve_global_state into _preserve…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/05d8232b602f11fc963a767faec8893b7de9b351",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F05d8232b602f11fc963a767faec8893b7de9b351",
-      "publishedAt": "2026-12-06T01:52:39.000Z",
-      "summary": "[c10d] Fix rank range and return description in get_rank docstring (#…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/208326",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F208326",
-      "publishedAt": "2026-12-06T00:24:23.000Z",
-      "summary": "update torchtitan commit hash",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
