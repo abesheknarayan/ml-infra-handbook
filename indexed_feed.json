@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-05T21:42:11.297Z",
+  "lastSyncedAt": "2026-12-06T02:58:17.855Z",
   "totalItems": 126,
   "sources": [
     {
@@ -215,19 +215,37 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 2,
+      "signalCount": 5,
       "items": [
         {
-          "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
-          "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-09-16T17:38:01.000Z"
+          "title": "trunk/91f06d7a5086cb17510d7f2d9ccab68771c9bc3e",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F91f06d7a5086cb17510d7f2d9ccab68771c9bc3e",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-06T02:49:13.000Z"
         },
         {
-          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
-          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-08-20T04:56:35.000Z"
+          "title": "trunk/7a59371fb043000c0a4848dad0a883ecc5f2fe7a",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F7a59371fb043000c0a4848dad0a883ecc5f2fe7a",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-06T02:49:13.000Z"
+        },
+        {
+          "title": "trunk/5f0a993a76854a7a5448f342034aaaf4ef731eae",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5f0a993a76854a7a5448f342034aaaf4ef731eae",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-06T02:49:13.000Z"
+        },
+        {
+          "title": "trunk/1e1d27e5ec96b9bf50b0f136089e1d68a8949904",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F1e1d27e5ec96b9bf50b0f136089e1d68a8949904",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-06T02:49:13.000Z"
+        },
+        {
+          "title": "trunk/eba841977dd466c43f2d92c4703cb10636f733cc",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Feba841977dd466c43f2d92c4703cb10636f733cc",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-06T02:49:13.000Z"
         }
       ]
     },
@@ -283,10 +301,75 @@
   ],
   "items": [
     {
-      "title": "viable/strict/1796489419",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796489419",
-      "publishedAt": "2026-12-05T12:41:20.000Z",
-      "summary": "[XPU] Make ZET_ENABLE_METRICS=1 not necessary for scope profiler ( #20 …",
+      "title": "trunk/91f06d7a5086cb17510d7f2d9ccab68771c9bc3e",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F91f06d7a5086cb17510d7f2d9ccab68771c9bc3e",
+      "publishedAt": "2026-12-06T02:49:13.000Z",
+      "summary": "[dynamo] Move eval_frame.py's export signature helpers into _export_s…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/7a59371fb043000c0a4848dad0a883ecc5f2fe7a",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F7a59371fb043000c0a4848dad0a883ecc5f2fe7a",
+      "publishedAt": "2026-12-06T02:49:13.000Z",
+      "summary": "[dynamo] Move guards.py's guard function codegen into _guard_codegen.…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/5f0a993a76854a7a5448f342034aaaf4ef731eae",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5f0a993a76854a7a5448f342034aaaf4ef731eae",
+      "publishedAt": "2026-12-06T02:49:13.000Z",
+      "summary": "[dynamo] Move guards.py's GuardManagerWrapper into _guard_manager_wra…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/1e1d27e5ec96b9bf50b0f136089e1d68a8949904",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F1e1d27e5ec96b9bf50b0f136089e1d68a8949904",
+      "publishedAt": "2026-12-06T02:49:13.000Z",
+      "summary": "[dynamo] Move eval_frame.py's TorchPatcher into _torch_patcher.py ( #2 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/eba841977dd466c43f2d92c4703cb10636f733cc",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Feba841977dd466c43f2d92c4703cb10636f733cc",
+      "publishedAt": "2026-12-06T02:49:13.000Z",
+      "summary": "[dynamo] Move convert_frame.py's preserve_global_state into _preserve…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/05d8232b602f11fc963a767faec8893b7de9b351",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F05d8232b602f11fc963a767faec8893b7de9b351",
+      "publishedAt": "2026-12-06T01:52:39.000Z",
+      "summary": "[c10d] Fix rank range and return description in get_rank docstring (#…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -295,15 +378,15 @@
       ]
     },
     {
-      "title": "viable/strict/1796482218",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796482218",
-      "publishedAt": "2026-12-05T10:31:58.000Z",
-      "summary": "[CUDA] Keep pinned host allocation rounding within the cache limit (#…",
+      "title": "ciflow/trunk/208326",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F208326",
+      "publishedAt": "2026-12-06T00:24:23.000Z",
+      "summary": "update torchtitan commit hash",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-gpus"
+        "topic-frameworks"
       ]
     },
     {
@@ -316,66 +399,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796475031",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796475031",
-      "publishedAt": "2026-12-05T08:35:53.000Z",
-      "summary": "[inductor] Fix mix-order outer reductions that read the outer side (#…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796469613",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796469613",
-      "publishedAt": "2026-12-05T07:05:58.000Z",
-      "summary": "[DTensor] Keep use_strided_shard_as_shard_order=False through __tenso…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796466078",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796466078",
-      "publishedAt": "2026-12-05T06:07:57.000Z",
-      "summary": "[ROCm] Use HIP include paths in libtorch_agnostic version-compatibili…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796462472",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796462472",
-      "publishedAt": "2026-12-05T04:55:51.000Z",
-      "summary": "[DTensor] Make redistribute plans independent of earlier planner sear…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796460617: Revert \"[CUDA] Compute sigmoid and tanh backward in opmath (#207780)\"",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796460617",
-      "publishedAt": "2026-12-05T04:36:36.000Z",
-      "summary": "This reverts commit 654ce19 . Reverted #207780 on behalf of https://github.com/meta-codesync due to Diff reverted internally ( comment )",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
       ]
     },
     {
