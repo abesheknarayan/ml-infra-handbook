@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-06T12:51:58.746Z",
+  "lastSyncedAt": "2026-12-06T21:36:58.852Z",
   "totalItems": 126,
   "sources": [
     {
@@ -218,6 +218,12 @@
       "signalCount": 5,
       "items": [
         {
+          "title": "trunk/09590744b9021b1a97b3f549a4951b185b19a2c1: [dynamo] Add object.__format__ to VariableTracker.tp_methods (#205695)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F09590744b9021b1a97b3f549a4951b185b19a2c1",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-06T20:36:53.000Z"
+        },
+        {
           "title": "viable/strict/1796539813",
           "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796539813",
           "sourceName": "PyTorch Releases",
@@ -230,22 +236,16 @@
           "publishedAt": "2026-12-06T02:49:13.000Z"
         },
         {
-          "title": "trunk/7a59371fb043000c0a4848dad0a883ecc5f2fe7a",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F7a59371fb043000c0a4848dad0a883ecc5f2fe7a",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-06T02:49:13.000Z"
-        },
-        {
-          "title": "trunk/5f0a993a76854a7a5448f342034aaaf4ef731eae",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5f0a993a76854a7a5448f342034aaaf4ef731eae",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-06T02:49:13.000Z"
-        },
-        {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-09-16T17:38:01.000Z"
+        },
+        {
+          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
+          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -301,6 +301,44 @@
   ],
   "items": [
     {
+      "title": "trunk/09590744b9021b1a97b3f549a4951b185b19a2c1: [dynamo] Add object.__format__ to VariableTracker.tp_methods (#205695)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F09590744b9021b1a97b3f549a4951b185b19a2c1",
+      "publishedAt": "2026-12-06T20:36:53.000Z",
+      "summary": "Port of CPython's object___format___impl: str(obj) for an empty spec, TypeError otherwise. Known issue: test_user_override fails. A plain object subclass with its own format is shadowed by the base tp_methods entry, because UserDefinedObjec",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+      "publishedAt": "2026-12-06T19:43:58.000Z",
+      "summary": "Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-inference",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "viable/strict/1796563251: [MPS] Add device in torch.equal for MPS before early returns (#208165)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796563251",
+      "publishedAt": "2026-12-06T08:20:23.000Z",
+      "summary": "Fixes #208103 Unlike CUDA/XPU, codegen does not emit check_and_update_common_device for MPS kernels ( device_guard is only enabled for CUDA/XPU in torchgen), so mps_equal silently returned False / True for mixed mps/cpu inputs with mismatch",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
       "title": "viable/strict/1796547030: [torchtitan hash update] update the pinned torchtitan hash (#208326)",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796547030",
       "publishedAt": "2026-12-06T04:35:48.000Z",
@@ -354,32 +392,6 @@
       "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F91f06d7a5086cb17510d7f2d9ccab68771c9bc3e",
       "publishedAt": "2026-12-06T02:49:13.000Z",
       "summary": "[dynamo] Move eval_frame.py's export signature helpers into _export_s…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/7a59371fb043000c0a4848dad0a883ecc5f2fe7a",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F7a59371fb043000c0a4848dad0a883ecc5f2fe7a",
-      "publishedAt": "2026-12-06T02:49:13.000Z",
-      "summary": "[dynamo] Move guards.py's guard function codegen into _guard_codegen.…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/5f0a993a76854a7a5448f342034aaaf4ef731eae",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5f0a993a76854a7a5448f342034aaaf4ef731eae",
-      "publishedAt": "2026-12-06T02:49:13.000Z",
-      "summary": "[dynamo] Move guards.py's GuardManagerWrapper into _guard_manager_wra…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -1141,18 +1153,6 @@
       "sourceId": "epoch-ai",
       "sourceName": "Epoch AI Institute",
       "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.34.0rc2",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc2",
-      "publishedAt": "2026-11-12T06:21:02.000Z",
-      "summary": "[Doc][Tests] Stop setting gpu_memory_utilization in most extensible…",
-      "sourceId": "gh-vllm",
-      "sourceName": "vLLM Releases",
-      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
