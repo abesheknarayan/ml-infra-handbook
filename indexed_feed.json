@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-06T21:36:58.852Z",
+  "lastSyncedAt": "2026-12-07T02:59:05.217Z",
   "totalItems": 126,
   "sources": [
     {
@@ -215,26 +215,8 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 5,
+      "signalCount": 2,
       "items": [
-        {
-          "title": "trunk/09590744b9021b1a97b3f549a4951b185b19a2c1: [dynamo] Add object.__format__ to VariableTracker.tp_methods (#205695)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F09590744b9021b1a97b3f549a4951b185b19a2c1",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-06T20:36:53.000Z"
-        },
-        {
-          "title": "viable/strict/1796539813",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796539813",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-06T02:49:13.000Z"
-        },
-        {
-          "title": "trunk/91f06d7a5086cb17510d7f2d9ccab68771c9bc3e",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F91f06d7a5086cb17510d7f2d9ccab68771c9bc3e",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-06T02:49:13.000Z"
-        },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -250,16 +232,16 @@
       ]
     },
     {
-      "id": "paradigm-kernel-ai",
-      "name": "Autonomous Kernel Synthesis & Discovery",
-      "description": "RL-guided and evolutionary agents (AlphaEvolve, KernelBench) automatically writing, verifying, and optimizing CUDA, Triton, and PTX kernels.",
+      "id": "paradigm-rl-factories",
+      "name": "Async RLVR & Sandboxed Agent Compute",
+      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
       "signalCount": 1,
       "items": [
         {
-          "title": "Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs",
-          "url": "https://arxiv.org/abs/2612.06132v1",
+          "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
+          "url": "https://arxiv.org/abs/2612.06559v1",
           "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-12-03T17:35:11.000Z"
+          "publishedAt": "2026-12-03T21:39:02.000Z"
         }
       ]
     },
@@ -278,16 +260,16 @@
       ]
     },
     {
-      "id": "paradigm-decentralized",
-      "name": "Low-Communication & Decentralized Training (DiLoCo)",
-      "description": "Training frontier models across geographically distributed clusters over standard internet links by synchronizing gradients infrequently.",
+      "id": "paradigm-kernel-ai",
+      "name": "Autonomous Kernel Synthesis & Discovery",
+      "description": "RL-guided and evolutionary agents (AlphaEvolve, KernelBench) automatically writing, verifying, and optimizing CUDA, Triton, and PTX kernels.",
       "signalCount": 0,
       "items": []
     },
     {
-      "id": "paradigm-rl-factories",
-      "name": "Async RLVR & Sandboxed Agent Compute",
-      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
+      "id": "paradigm-decentralized",
+      "name": "Low-Communication & Decentralized Training (DiLoCo)",
+      "description": "Training frontier models across geographically distributed clusters over standard internet links by synchronizing gradients infrequently.",
       "signalCount": 0,
       "items": []
     },
@@ -301,16 +283,88 @@
   ],
   "items": [
     {
-      "title": "trunk/09590744b9021b1a97b3f549a4951b185b19a2c1: [dynamo] Add object.__format__ to VariableTracker.tp_methods (#205695)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F09590744b9021b1a97b3f549a4951b185b19a2c1",
-      "publishedAt": "2026-12-06T20:36:53.000Z",
-      "summary": "Port of CPython's object___format___impl: str(obj) for an empty spec, TypeError otherwise. Known issue: test_user_override fails. A plain object subclass with its own format is shadowed by the base tp_methods entry, because UserDefinedObjec",
+      "title": "trunk/65e475fc09eac035af05cce4cfb2d4f3b0770342: Revert \"[ONNX] Bump vendored ONNX to v1.21.0 (#207825)\"",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F65e475fc09eac035af05cce4cfb2d4f3b0770342",
+      "publishedAt": "2026-12-07T02:46:52.000Z",
+      "summary": "This reverts commit 27bf3a6 . Reverted #207825 on behalf of https://github.com/nWEIdia due to causing #208354 ( comment )",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-frameworks",
-        "topic-disagg"
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/xpu/201815",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F201815",
+      "publishedAt": "2026-12-07T02:44:39.000Z",
+      "summary": "recover files",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/83c9582eaad5d36b13f2ba48e38e586c22278e12: [Test][XPU]Port 2 tests under test/distributed folder to XPU (#183620)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F83c9582eaad5d36b13f2ba48e38e586c22278e12",
+      "publishedAt": "2026-12-07T02:44:33.000Z",
+      "summary": "For #114850 , we will port distributed tests to Intel GPU. We will enable Intel GPU with following methods and keep the original code styles: Example: \"torch.accelerator.current_accelerator()\" to determine the accelerator backend enabled XP",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus",
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "ciflow/xpu/208376",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208376",
+      "publishedAt": "2026-12-07T02:11:15.000Z",
+      "summary": "Use guard_or_false for attn_bias broadcast check in SDPA overrideable…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/xpu/207714",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F207714",
+      "publishedAt": "2026-12-07T01:52:34.000Z",
+      "summary": "reopen skipped UTs",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/383a4f2e0be813fe7d386be88386045d40b8a806: [MPS] Delete _copy_from/_copy_from_and_resize overrides (#208322)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F383a4f2e0be813fe7d386be88386045d40b8a806",
+      "publishedAt": "2026-12-07T01:33:32.000Z",
+      "summary": "_copy_from and _copy_from_and_resize are hooks for backends whose copies copy_ can not handle (e.g. XLA). MPS registered kernels for both, but copy_ handles MPS CPU copies natively, so _copy_from_mps was only reachable via an explicit torch",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/208369",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F208369",
+      "publishedAt": "2026-12-07T00:24:16.000Z",
+      "summary": "update torchtitan commit hash",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
       ]
     },
     {
@@ -324,80 +378,6 @@
       "topics": [
         "topic-inference",
         "topic-rl"
-      ]
-    },
-    {
-      "title": "viable/strict/1796563251: [MPS] Add device in torch.equal for MPS before early returns (#208165)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796563251",
-      "publishedAt": "2026-12-06T08:20:23.000Z",
-      "summary": "Fixes #208103 Unlike CUDA/XPU, codegen does not emit check_and_update_common_device for MPS kernels ( device_guard is only enabled for CUDA/XPU in torchgen), so mps_equal silently returned False / True for mixed mps/cpu inputs with mismatch",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "viable/strict/1796547030: [torchtitan hash update] update the pinned torchtitan hash (#208326)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796547030",
-      "publishedAt": "2026-12-06T04:35:48.000Z",
-      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #208326 Approved by: https://github.com/pytorchbot",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/815f7902dcb796702cbcdc3aa115353aaee3eb98: [torchtitan hash update] update the pinned torchtitan hash (#208326)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F815f7902dcb796702cbcdc3aa115353aaee3eb98",
-      "publishedAt": "2026-12-06T04:35:48.000Z",
-      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #208326 Approved by: https://github.com/pytorchbot",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/7accf9f14b5cf88265f9cfc87af63137882db289: Update Metamates merge rule (#208203)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F7accf9f14b5cf88265f9cfc87af63137882db289",
-      "publishedAt": "2026-12-06T04:31:29.000Z",
-      "summary": "This PR is auto-generated nightly by this action . Updates the Metamates merge rule with active team members. Pull Request resolved: #208203 Approved by: https://github.com/pytorchbot",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796539813",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796539813",
-      "publishedAt": "2026-12-06T02:49:13.000Z",
-      "summary": "[dynamo] Move convert_frame.py's preserve_global_state into _preserve…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/91f06d7a5086cb17510d7f2d9ccab68771c9bc3e",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F91f06d7a5086cb17510d7f2d9ccab68771c9bc3e",
-      "publishedAt": "2026-12-06T02:49:13.000Z",
-      "summary": "[dynamo] Move eval_frame.py's export signature helpers into _export_s…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
       ]
     },
     {
@@ -510,6 +490,30 @@
       ]
     },
     {
+      "title": "Keeping the Image in Focus: Mitigating Visual Forgetting in LVLMs with Floating Visual Position Embeddings",
+      "url": "https://arxiv.org/abs/2612.06761v1",
+      "publishedAt": "2026-12-04T03:08:07.000Z",
+      "summary": "Chain-of-Thought reasoning has become a ubiquitous strategy for improving the performance of Large Language Models (LLMs) on complex tasks. However, its influence on Vision-Language Models (VLMs) is inconsistent across tasks, as long lingui",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "Learning PDE evolution laws from few trajectories with a decoupled neural operator",
+      "url": "https://arxiv.org/abs/2612.06754v1",
+      "publishedAt": "2026-12-04T03:01:00.000Z",
+      "summary": "Neural operators provide fast surrogates for partial differential equation (PDE) simulations, but they typically need large amounts of simulation data and degrade sharply when the initial state departs from the training distribution, sugges",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "publishedAt": "2026-12-04T00:00:00.000Z",
@@ -534,6 +538,56 @@
       ]
     },
     {
+      "title": "Impact of nuclear cluster emission on the hadronic final state in charged-current quasi-elastic neutrino-argon interactions",
+      "url": "https://arxiv.org/abs/2612.06601v1",
+      "publishedAt": "2026-12-03T22:40:22.000Z",
+      "summary": "We study Final-State Interactions (FSI) in charged-current quasi-elastic $ν_μ$ interactions with argon nuclei by interfacing the INCL intranuclear cascade and ABLA de-excitation models with the NuWro neutrino event generator, and compare th",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Pair-Decoupled Rotary Position Embeddings: Resolving Cross-Image Phase Collisions and 2D Collapse in Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.06572v1",
+      "publishedAt": "2026-12-03T21:57:53.000Z",
+      "summary": "Multimodal Rotary Position Embeddings assign one static coordinate vector to each token before self-attention. On integer patch grids, this per-token map cannot jointly preserve shift-invariant planar intra-image offsets, prevent cross-imag",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "Phase-Aware Orchestration for Generative AI Serving at the Wireless Edge",
+      "url": "https://arxiv.org/abs/2612.06571v1",
+      "publishedAt": "2026-12-03T21:56:05.000Z",
+      "summary": "Interactive generative artificial intelligence at the wireless edge must simultaneously control time to first token (TTFT), time per output token (TPOT), finite key-value (KV) cache, heterogeneous compute, and user mobility. Treating reques",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
+      "url": "https://arxiv.org/abs/2612.06559v1",
+      "publishedAt": "2026-12-03T21:39:02.000Z",
+      "summary": "Open-source infrastructure for model serving (vLLM, SGLang) and distributed reinforcement learning (verl, OpenRLHF, AReaL, slime) has matured rapidly, yet the layer that executes interactive agent environments at scale - scheduling trials a",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-distributed",
+        "topic-inference",
+        "topic-rl"
+      ]
+    },
+    {
       "title": "Not Every Token Deserves Softmax",
       "url": "https://arxiv.org/abs/2612.06276v1",
       "publishedAt": "2026-12-03T18:52:12.000Z",
@@ -544,19 +598,6 @@
       "topics": [
         "topic-kernels",
         "topic-attention"
-      ]
-    },
-    {
-      "title": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.06227v1",
-      "publishedAt": "2026-12-03T18:31:56.000Z",
-      "summary": "Parallel drafters such as DFlash and DSpark generate token blocks efficiently, yet speculative decoding still serializes drafting and verification: the next block cannot be drafted until the current one is verified. In this paper, we introd",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-disagg",
-        "topic-rl"
       ]
     },
     {
@@ -585,31 +626,6 @@
       ]
     },
     {
-      "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
-      "url": "https://arxiv.org/abs/2612.06141v1",
-      "publishedAt": "2026-12-03T17:39:34.000Z",
-      "summary": "Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, LiteLLM, Ollam",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs",
-      "url": "https://arxiv.org/abs/2612.06132v1",
-      "publishedAt": "2026-12-03T17:35:11.000Z",
-      "summary": "GPUs have emerged as the preferred platform for FHE acceleration. However, modern GPU architectures differ in memory bandwidth, arithmetic throughput, and native instruction support. Consequently, optimizations tuned for one GPU are often s",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-kernels"
-      ]
-    },
-    {
       "title": "CoreWeave AI data centers: Responsible by Design",
       "url": "https://wf.coreweave.com/blog/coreweave-ai-data-centers-responsible-by-design",
       "publishedAt": "2026-12-03T16:24:23.000Z",
@@ -619,18 +635,6 @@
       "kind": "lab",
       "topics": [
         "topic-orchestration"
-      ]
-    },
-    {
-      "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
-      "url": "https://arxiv.org/abs/2612.06007v1",
-      "publishedAt": "2026-12-03T16:20:39.000Z",
-      "summary": "High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving. Reducing these costs through visual token compression requires preserving planning-r",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
       ]
     },
     {
@@ -658,20 +662,6 @@
       ]
     },
     {
-      "title": "XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
-      "url": "https://arxiv.org/abs/2612.05921v1",
-      "publishedAt": "2026-12-03T15:31:39.000Z",
-      "summary": "Native sparse attention reduces per-step computation and KV reads, yet still retains the full KV history, exhausting GPU HBM before long-context decoding saturates compute. Existing offloaders adopt a host-backed multi-tier KV cache (GPU-as",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-attention",
-        "topic-distributed"
-      ]
-    },
-    {
       "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
       "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
       "publishedAt": "2026-12-03T15:00:00.000Z",
@@ -680,20 +670,6 @@
       "sourceName": "NVIDIA Tech Blog",
       "kind": "lab",
       "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
-      "url": "https://arxiv.org/abs/2612.05815v1",
-      "publishedAt": "2026-12-03T14:33:49.000Z",
-      "summary": "In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Existing engines (vLLM, SGLang, DeepInfer) bind mu",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-inference",
         "topic-rl"
       ]
     },
