@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-07T02:59:05.217Z",
+  "lastSyncedAt": "2026-12-07T14:39:46.284Z",
   "totalItems": 126,
   "sources": [
     {
@@ -215,8 +215,14 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 2,
+      "signalCount": 3,
       "items": [
+        {
+          "title": "viable/strict/1796633409: [CUDAGraph trees] Add XPU backend support (#197866)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796633409",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-07T04:40:28.000Z"
+        },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -228,34 +234,6 @@
           "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-08-20T04:56:35.000Z"
-        }
-      ]
-    },
-    {
-      "id": "paradigm-rl-factories",
-      "name": "Async RLVR & Sandboxed Agent Compute",
-      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
-          "url": "https://arxiv.org/abs/2612.06559v1",
-          "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-12-03T21:39:02.000Z"
-        }
-      ]
-    },
-    {
-      "id": "paradigm-non-ar",
-      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
-      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "Not Every Token Deserves Softmax",
-          "url": "https://arxiv.org/abs/2612.06276v1",
-          "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-12-03T18:52:12.000Z"
         }
       ]
     },
@@ -274,19 +252,33 @@
       "items": []
     },
     {
+      "id": "paradigm-rl-factories",
+      "name": "Async RLVR & Sandboxed Agent Compute",
+      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
+      "signalCount": 0,
+      "items": []
+    },
+    {
       "id": "paradigm-sub4bit",
       "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
       "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
+      "signalCount": 0,
+      "items": []
+    },
+    {
+      "id": "paradigm-non-ar",
+      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
+      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
       "signalCount": 0,
       "items": []
     }
   ],
   "items": [
     {
-      "title": "trunk/65e475fc09eac035af05cce4cfb2d4f3b0770342: Revert \"[ONNX] Bump vendored ONNX to v1.21.0 (#207825)\"",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F65e475fc09eac035af05cce4cfb2d4f3b0770342",
-      "publishedAt": "2026-12-07T02:46:52.000Z",
-      "summary": "This reverts commit 27bf3a6 . Reverted #207825 on behalf of https://github.com/nWEIdia due to causing #208354 ( comment )",
+      "title": "viable/strict/1796653342",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796653342",
+      "publishedAt": "2026-12-07T10:11:32.000Z",
+      "summary": "[Test][XPU] Remove XPU skip for test_nansum_int_out_dtype_matches_ind…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -295,10 +287,10 @@
       ]
     },
     {
-      "title": "ciflow/xpu/201815",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F201815",
-      "publishedAt": "2026-12-07T02:44:39.000Z",
-      "summary": "recover files",
+      "title": "viable/strict/1796651392: [xpu][inductor] Unskip test_flop_counter_op on XPU (#203218)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796651392",
+      "publishedAt": "2026-12-07T09:18:13.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes #4853 BC-breaking? No Summary (human written only) test_flop_counter_op was skipped on XPU for #4853 : Inductor's flop counter reported 0 FLOPs on XPU. #197328 solved the underlying problem but le",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -307,35 +299,22 @@
       ]
     },
     {
-      "title": "trunk/83c9582eaad5d36b13f2ba48e38e586c22278e12: [Test][XPU]Port 2 tests under test/distributed folder to XPU (#183620)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F83c9582eaad5d36b13f2ba48e38e586c22278e12",
-      "publishedAt": "2026-12-07T02:44:33.000Z",
-      "summary": "For #114850 , we will port distributed tests to Intel GPU. We will enable Intel GPU with following methods and keep the original code styles: Example: \"torch.accelerator.current_accelerator()\" to determine the accelerator backend enabled XP",
+      "title": "viable/strict/1796649786",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796649786",
+      "publishedAt": "2026-12-07T09:06:12.000Z",
+      "summary": "[XPU] Use the deterministic max_pool3d_with_indices decomposition on …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-gpus",
-        "topic-distributed"
+        "topic-kernels"
       ]
     },
     {
-      "title": "ciflow/xpu/208376",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F208376",
-      "publishedAt": "2026-12-07T02:11:15.000Z",
-      "summary": "Use guard_or_false for attn_bias broadcast check in SDPA overrideable…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ciflow/xpu/207714",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F207714",
-      "publishedAt": "2026-12-07T01:52:34.000Z",
-      "summary": "reopen skipped UTs",
+      "title": "viable/strict/1796642493",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796642493",
+      "publishedAt": "2026-12-07T06:56:46.000Z",
+      "summary": "[MPS] Skip bucketize int32 overflow test when maxBufferLength is too …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -344,10 +323,10 @@
       ]
     },
     {
-      "title": "trunk/383a4f2e0be813fe7d386be88386045d40b8a806: [MPS] Delete _copy_from/_copy_from_and_resize overrides (#208322)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F383a4f2e0be813fe7d386be88386045d40b8a806",
-      "publishedAt": "2026-12-07T01:33:32.000Z",
-      "summary": "_copy_from and _copy_from_and_resize are hooks for backends whose copies copy_ can not handle (e.g. XLA). MPS registered kernels for both, but copy_ handles MPS CPU copies natively, so _copy_from_mps was only reachable via an explicit torch",
+      "title": "viable/strict/1796640621: [AOTAutograd] Preserve no_grad when replaying input views (#204595)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796640621",
+      "publishedAt": "2026-12-07T06:22:40.000Z",
+      "summary": "Replay input views created under torch.no_grad() with grad mode disabled. This preserves requires_grad and the alias relationship without introducing a backward edge to the input. The regression test checks that only the regular view contri",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -356,10 +335,23 @@
       ]
     },
     {
-      "title": "ciflow/trunk/208369",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F208369",
-      "publishedAt": "2026-12-07T00:24:16.000Z",
-      "summary": "update torchtitan commit hash",
+      "title": "viable/strict/1796633409: [CUDAGraph trees] Add XPU backend support (#197866)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796633409",
+      "publishedAt": "2026-12-07T04:40:28.000Z",
+      "summary": "Summary This PR adds XPU support to Dynamo/Inductor Graph Trees, building on the accelerator backend interfaces landed in #194598 . The PR adds and register XPU graph and allocator adapters for capture, replay, memory-pool management, check",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "viable/strict/1796632078",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796632078",
+      "publishedAt": "2026-12-07T03:55:05.000Z",
+      "summary": "[torch] Fix F.l1_loss silently dropping weight in torch_function disp…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -429,6 +421,30 @@
       ]
     },
     {
+      "title": "CENT$: Cost-Efficient Token Serving at Scale",
+      "url": "https://arxiv.org/abs/2612.07902v1",
+      "publishedAt": "2026-12-04T18:09:30.000Z",
+      "summary": "KV reuse reduces redundant computation in agentic LLM serving, but shifts the economic burden toward retaining and retrieving large amounts of context. DRAM-backed caches provide fast access at high capacity and power costs, while SSD-backe",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+      "url": "https://arxiv.org/abs/2612.07885v1",
+      "publishedAt": "2026-12-04T17:55:23.000Z",
+      "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agent",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
       "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
       "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
       "publishedAt": "2026-12-04T17:49:23.000Z",
@@ -451,6 +467,30 @@
       "kind": "release",
       "topics": [
         "topic-kernels"
+      ]
+    },
+    {
+      "title": "What a KV-Cache Trace Must Preserve for Replay",
+      "url": "https://arxiv.org/abs/2612.07778v1",
+      "publishedAt": "2026-12-04T16:41:29.000Z",
+      "summary": "One parent reference and one fresh-block count per request reconstruct which complete prompt prefixes share KV-cache identity. Given a fixed touch sequence, corresponding initial state and policy inputs, this relation preserves serial repla",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts",
+      "url": "https://arxiv.org/abs/2612.07748v1",
+      "publishedAt": "2026-12-04T16:21:14.000Z",
+      "summary": "On-policy distillation (OPD) trains a student language model on its own rollouts with teacher supervision, mitigating train-inference mismatch. Standard OPD evaluates full-vocabulary KL at every token and, inheriting the episode loop of rei",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
       ]
     },
     {
@@ -478,6 +518,18 @@
       ]
     },
     {
+      "title": "Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.07680v1",
+      "publishedAt": "2026-12-04T15:44:26.000Z",
+      "summary": "Rollback-capable diffusion language models (DLMs) can retract and correct erroneous tokens. However, rolling back a single token can change hidden states at other positions. These changes make existing key-value (KV) caches difficult to reu",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "Ash: a leading Physical AI model built for the edge",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "publishedAt": "2026-12-04T15:30:06.000Z",
@@ -490,27 +542,28 @@
       ]
     },
     {
-      "title": "Keeping the Image in Focus: Mitigating Visual Forgetting in LVLMs with Floating Visual Position Embeddings",
-      "url": "https://arxiv.org/abs/2612.06761v1",
-      "publishedAt": "2026-12-04T03:08:07.000Z",
-      "summary": "Chain-of-Thought reasoning has become a ubiquitous strategy for improving the performance of Large Language Models (LLMs) on complex tasks. However, its influence on Vision-Language Models (VLMs) is inconsistent across tasks, as long lingui",
+      "title": "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving",
+      "url": "https://arxiv.org/abs/2612.07603v1",
+      "publishedAt": "2026-12-04T14:57:40.000Z",
+      "summary": "Hybrid language models replace most attention layers with linear-attention or state-space layers that carry a fixed-size recurrent state. In serving, this state is the scarce resource: prefix caching needs copies of it, and engines either r",
       "sourceId": "arxiv-mlsys",
       "sourceName": "arXiv ML Systems",
       "kind": "paper",
       "topics": [
-        "topic-rl"
+        "topic-attention",
+        "topic-inference"
       ]
     },
     {
-      "title": "Learning PDE evolution laws from few trajectories with a decoupled neural operator",
-      "url": "https://arxiv.org/abs/2612.06754v1",
-      "publishedAt": "2026-12-04T03:01:00.000Z",
-      "summary": "Neural operators provide fast surrogates for partial differential equation (PDE) simulations, but they typically need large amounts of simulation data and degrade sharply when the initial state departs from the training distribution, sugges",
+      "title": "PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents",
+      "url": "https://arxiv.org/abs/2612.07418v1",
+      "publishedAt": "2026-12-04T12:57:10.000Z",
+      "summary": "Graphical user interface (GUI) agents powered by vision-language models use high-resolution screenshots to operate mobile, desktop, and web interfaces. The resulting long multimodal interaction histories increase key-value (KV) cache storag",
       "sourceId": "arxiv-mlsys",
       "sourceName": "arXiv ML Systems",
       "kind": "paper",
       "topics": [
-        "topic-frameworks"
+        "topic-attention"
       ]
     },
     {
@@ -535,69 +588,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Impact of nuclear cluster emission on the hadronic final state in charged-current quasi-elastic neutrino-argon interactions",
-      "url": "https://arxiv.org/abs/2612.06601v1",
-      "publishedAt": "2026-12-03T22:40:22.000Z",
-      "summary": "We study Final-State Interactions (FSI) in charged-current quasi-elastic $ν_μ$ interactions with argon nuclei by interfacing the INCL intranuclear cascade and ABLA de-excitation models with the NuWro neutrino event generator, and compare th",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Pair-Decoupled Rotary Position Embeddings: Resolving Cross-Image Phase Collisions and 2D Collapse in Vision-Language Models",
-      "url": "https://arxiv.org/abs/2612.06572v1",
-      "publishedAt": "2026-12-03T21:57:53.000Z",
-      "summary": "Multimodal Rotary Position Embeddings assign one static coordinate vector to each token before self-attention. On integer patch grids, this per-token map cannot jointly preserve shift-invariant planar intra-image offsets, prevent cross-imag",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "Phase-Aware Orchestration for Generative AI Serving at the Wireless Edge",
-      "url": "https://arxiv.org/abs/2612.06571v1",
-      "publishedAt": "2026-12-03T21:56:05.000Z",
-      "summary": "Interactive generative artificial intelligence at the wireless edge must simultaneously control time to first token (TTFT), time per output token (TPOT), finite key-value (KV) cache, heterogeneous compute, and user mobility. Treating reques",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
-      "url": "https://arxiv.org/abs/2612.06559v1",
-      "publishedAt": "2026-12-03T21:39:02.000Z",
-      "summary": "Open-source infrastructure for model serving (vLLM, SGLang) and distributed reinforcement learning (verl, OpenRLHF, AReaL, slime) has matured rapidly, yet the layer that executes interactive agent environments at scale - scheduling trials a",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-distributed",
-        "topic-inference",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "Not Every Token Deserves Softmax",
-      "url": "https://arxiv.org/abs/2612.06276v1",
-      "publishedAt": "2026-12-03T18:52:12.000Z",
-      "summary": "Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-kernels",
-        "topic-attention"
       ]
     },
     {
