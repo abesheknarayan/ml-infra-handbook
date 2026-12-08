@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-08T04:47:34.047Z",
-  "totalItems": 126,
+  "lastSyncedAt": "2026-12-08T17:38:11.372Z",
+  "totalItems": 119,
   "sources": [
     {
       "id": "deepmind",
@@ -182,8 +182,9 @@
       "name": "SGLang Releases",
       "kind": "release",
       "url": "https://github.com/sgl-project/sglang/releases.atom",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "This operation was aborted",
+      "count": 0
     },
     {
       "id": "gh-pytorch",
@@ -215,14 +216,8 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 3,
+      "signalCount": 2,
       "items": [
-        {
-          "title": "trunk/51bafeb7044099532ce49ebbd0e8deb6fb15a153: Add benchmarks/dynamo to the Dynamo merge rule (#208462)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F51bafeb7044099532ce49ebbd0e8deb6fb15a153",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-08T00:59:29.000Z"
-        },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -241,29 +236,8 @@
       "id": "paradigm-kernel-ai",
       "name": "Autonomous Kernel Synthesis & Discovery",
       "description": "RL-guided and evolutionary agents (AlphaEvolve, KernelBench) automatically writing, verifying, and optimizing CUDA, Triton, and PTX kernels.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization",
-          "url": "https://arxiv.org/abs/2612.09625v1",
-          "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-12-06T11:10:43.000Z"
-        }
-      ]
-    },
-    {
-      "id": "paradigm-sub4bit",
-      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
-      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator",
-          "url": "https://arxiv.org/abs/2612.09494v1",
-          "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-12-06T08:05:08.000Z"
-        }
-      ]
+      "signalCount": 0,
+      "items": []
     },
     {
       "id": "paradigm-decentralized",
@@ -280,6 +254,13 @@
       "items": []
     },
     {
+      "id": "paradigm-sub4bit",
+      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
+      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
+      "signalCount": 0,
+      "items": []
+    },
+    {
       "id": "paradigm-non-ar",
       "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
       "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
@@ -289,102 +270,247 @@
   ],
   "items": [
     {
-      "title": "trunk/243d6900265b484b46f035545e91697b11f470e9: [xpu] Open skipped xpu attention UTs (#207714)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F243d6900265b484b46f035545e91697b11f470e9",
-      "publishedAt": "2026-12-08T03:39:30.000Z",
-      "summary": "Fix intel/torch-xpu-ops#3140 Pull Request resolved: #207714 Approved by: https://github.com/guangyey , https://github.com/EikanWang",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "trunk/60a3738d73d723b1039eb57410238c39edaea6da: [CI] Bump macOS sccache to 0.16.0 to match Linux (#208492)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F60a3738d73d723b1039eb57410238c39edaea6da",
-      "publishedAt": "2026-12-08T02:45:37.000Z",
-      "summary": "Summary (human written only) Using the new version is generally a good idea, also I want to see if this helps fix the flaky issue when sccache hangs connecting to S3. Agent details (if applicable) Bump macOS sccache from 0.4.1 to 0.16.0 to ",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "trunk/45276a359ed1761b66072335f8a8c75aa6b0a76b: Revert \"[ROCm] Make SM*OrLater NVIDIA-only (#200185)\"",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F45276a359ed1761b66072335f8a8c75aa6b0a76b",
-      "publishedAt": "2026-12-08T01:21:53.000Z",
-      "summary": "This reverts commit 6b690d5 . Reverted #200185 on behalf of https://github.com/pytorch-auto-revert due to Reverted automatically by pytorch's autorevert, to avoid this behaviour add the tag autorevert: disable ( comment )",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/492da09b04645fc67874b7f6a207d9cf6f98e3f9",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F492da09b04645fc67874b7f6a207d9cf6f98e3f9",
-      "publishedAt": "2026-12-08T01:11:29.000Z",
-      "summary": "[Testcase Refactoring] Make test_split_cat_fx_aten_passes device-agno…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v2.16.0-rc3",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0-rc3",
-      "publishedAt": "2026-12-08T01:02:25.000Z",
-      "summary": "[CachingHostAllocator] Register thread route cleanup with a block-sco…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/51bafeb7044099532ce49ebbd0e8deb6fb15a153: Add benchmarks/dynamo to the Dynamo merge rule (#208462)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F51bafeb7044099532ce49ebbd0e8deb6fb15a153",
-      "publishedAt": "2026-12-08T00:59:29.000Z",
-      "summary": "BC-breaking? No Summary (human written only) As title. My approval is not enough to merge some PRs if it touches benchmarks/dynamo . This PR fixes that by adding this path for the Dynamo team. Agent details (if applicable) Dynamo PRs often ",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "trunk/220ed82ef1bad2f8235bf4acf0593299f5c75546",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F220ed82ef1bad2f8235bf4acf0593299f5c75546",
-      "publishedAt": "2026-12-08T00:58:39.000Z",
-      "summary": "[ROCm] Link each ASAN rocSHMEM device bitcode into its own architectu…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "The Essential Cloud for AI: Why Purpose-Built Defines the Future of Intelligence",
-      "url": "https://wf.coreweave.com/blog/the-essential-cloud-for-ai-why-purpose-built-defines-the-future-of-intelligence",
-      "publishedAt": "2026-12-07T22:15:11.000Z",
-      "summary": "From training to inference, CoreWeave is the Essential Cloud for AI—built for pioneers driving the next wave of intelligent innovation.",
+      "title": "Serving LLM Inference with NVIDIA Triton and Eleuther AI",
+      "url": "https://wf.coreweave.com/blog/serving-inference-for-llms-nvidia-triton-inference-server-eleuther-ai",
+      "publishedAt": "2026-12-08T17:36:51.000Z",
+      "summary": "Discover how Eleuther AI leveraged NVIDIA Triton Inference Server and CoreWeave’s infrastructure to efficiently serve LLM inference at scale, optimizing performance, speed, and resource utilization.",
       "sourceId": "coreweave",
       "sourceName": "CoreWeave Blog",
       "kind": "lab",
       "topics": [
+        "topic-kernels",
         "topic-inference",
         "topic-orchestration"
+      ]
+    },
+    {
+      "title": "CoreWeave's European Expansion: Let’s Power Tomorrow's AI Innovations",
+      "url": "https://wf.coreweave.com/blog/coreweaves-european-expansion-lets-power-tomorrows-ai-innovations",
+      "publishedAt": "2026-12-08T17:32:23.000Z",
+      "summary": "CoreWeave expands in Europe with $2.2B investment, 5 new data centers, and a London HQ—bringing AI-optimized cloud to Europe’s growing tech ecosystem.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Why Open Models Can Win on Enterprise Cost and Control",
+      "url": "https://wf.coreweave.com/blog/why-open-models-can-win-on-enterprise-cost-and-control",
+      "publishedAt": "2026-12-08T17:31:11.000Z",
+      "summary": "See how enterprise teams cut inference costs and keep control of fine-tuning, distillation, and guardrails by running open models on their own infrastructure.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "Seven Questions to Consider Before Moving Your VFX Production Pipeline to the Cloud",
+      "url": "https://wf.coreweave.com/blog/seven-questions-to-consider-before-moving-your-vfx-production-pipeline-to-the-cloud",
+      "publishedAt": "2026-12-08T17:27:43.000Z",
+      "summary": "Considering a move to the cloud? Explore seven questions to help your VFX studio evaluate infrastructure, workstation needs, team locations, security, rendering, and pricing.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+      "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
+      "publishedAt": "2026-12-08T17:24:54.000Z",
+      "summary": "Precision medicine is grounded in understanding how unique genetic signatures can change in individuals. These changes can occur throughout the central dogma....",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+      "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "CoreWeave Empowers Real-Time Collaborative Filmmaking with Spire Animation Studios",
+      "url": "https://wf.coreweave.com/blog/coreweave-empowers-real-time-collaborative-filmmaking-with-spire-animation-studios",
+      "publishedAt": "2026-12-08T16:53:29.000Z",
+      "summary": "CoreWeave partners with Spire Animation Studios to enable collaborative filmmaking, providing scalable cloud resources that streamline production workflows and accelerate creative collaboration.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Why Inference Latency and Availability Drift in Production",
+      "url": "https://wf.coreweave.com/blog/why-inference-latency-and-availability-drift-in-production",
+      "publishedAt": "2026-12-08T16:49:55.000Z",
+      "summary": "Latency drift and gradual availability failures are the defining production inference challenge. This blog describes where drift originates and what to measure before it reaches your users.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "How We Win the AI Race: A U.S. Infrastructure Strategy on Our Home Soil",
+      "url": "https://wf.coreweave.com/blog/how-we-win-the-ai-race-a-u-s-infrastructure-strategy-on-our-home-soil",
+      "publishedAt": "2026-12-08T16:45:54.000Z",
+      "summary": "AI leadership starts with infrastructure. CoreWeave CEO Mike Intrator tells the Senate why building AI at home is key to U.S. competitiveness.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "summary": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796750504",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796750504",
+      "publishedAt": "2026-12-08T13:06:10.000Z",
+      "summary": "[DTensor] Hash tensor kwargs in the sharding cache key, keep filters …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "viable/strict/1796748624: Resolve test-side torch lookups through get_file_path (#204791)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796748624",
+      "publishedAt": "2026-12-08T12:18:33.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes #195891 BC-breaking? No Summary (human written only) This PR removes instances of legacy __file__ based lookups in tests in favor of the modern importlib based alternatives that are compatible wit",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796745035",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796745035",
+      "publishedAt": "2026-12-08T11:44:20.000Z",
+      "summary": "[inductor] Add cudagraph_keep_graph to keep CUDA Graph Trees' templat…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus",
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "v0.35.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "publishedAt": "2026-12-08T11:07:57.000Z",
+      "summary": "v0.35.0 Highlights This release features 1709 commits from 571 contributors (193 new)! New models : Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark ",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "viable/strict/1796737816: [XPU] Fix test_event_ipc_handle check order on Windows (#205678)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796737816",
+      "publishedAt": "2026-12-08T09:35:16.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes intel/torch-xpu-ops#5604 BC-breaking? No. Summary (human written only) TestXpu::test_event_ipc_handle (added in #192495 ) checks torch.version.xpu first and expects the message \"XPU IPC events req",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796736119",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796736119",
+      "publishedAt": "2026-12-08T09:08:38.000Z",
+      "summary": "[inductor][aoti] Copy non-contiguous outputs into contiguous buffers …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796730611",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796730611",
+      "publishedAt": "2026-12-08T07:18:40.000Z",
+      "summary": "[ROCm] Faster multi-block topk on gfx1250: lane-private digit counts,…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796728862",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796728862",
+      "publishedAt": "2026-12-08T06:27:21.000Z",
+      "summary": "[TunableOp] Reject cached cuBLASLt solutions that the current reducti…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
       ]
     },
     {
@@ -400,75 +526,67 @@
       ]
     },
     {
-      "title": "Your Slurm Workflow Shouldn’t Change When Your Cluster Does",
-      "url": "https://wf.coreweave.com/blog/your-slurm-workflow-shouldnt-change-when-your-cluster-does",
-      "publishedAt": "2026-12-07T20:23:50.000Z",
-      "summary": "SUNK Anywhere brings CoreWeave's unified training system to GKE. See how to deploy it, connect SkyPilot, and launch the same job on GKE or CoreWeave.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
+      "title": "Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill",
+      "url": "https://arxiv.org/abs/2612.11674v1",
+      "publishedAt": "2026-12-07T18:49:45.000Z",
+      "summary": "In agentic LLM serving, most prefills append new tokens to a long, mostly cached context. Sparse attention bounds the work per query, and an FP8 KV cache holds nearly twice as many tokens as a BF16 cache. To preserve model accuracy, the att",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-orchestration"
+        "topic-attention",
+        "topic-quantization",
+        "topic-inference"
       ]
     },
     {
-      "title": "Why Leading AI Teams Rely on CoreWeave Mission Control™",
-      "url": "https://wf.coreweave.com/blog/why-leading-ai-teams-rely-on-coreweave-mission-control",
-      "publishedAt": "2026-12-07T18:22:51.000Z",
-      "summary": "CoreWeave Mission Control defines the new operating standard for the AI Cloud—delivering reliability, transparency, and insight so large-scale AI workloads stay fast, secure, and resilient at scale.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "How Quant Researchers Are Redefining Mission-Critical Infrastructure for the AI Era",
-      "url": "https://wf.coreweave.com/blog/how-quant-researchers-are-redefining-mission-critical-infrastructure-for-the-ai-era",
-      "publishedAt": "2026-12-07T18:21:11.000Z",
-      "summary": "AI has reshaped data pipelines and compute needs. See how quant teams are evolving their mission-critical infrastructure to stay competitive.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
+      "title": "What Learned KV-Cache Compensation Actually Repairs",
+      "url": "https://arxiv.org/abs/2612.11620v1",
+      "publishedAt": "2026-12-07T18:22:13.000Z",
+      "summary": "Methods that compress the key-value (KV) cache of a pretrained Transformer keep some past tokens and discard the rest, and many add a compact compensation for the discarded tokens, such as their mean key and value. Training-free compensatio",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "CoreWeave ARENA: A Practical Approach to Workload Evaluation",
-      "url": "https://wf.coreweave.com/blog/coreweave-arena-a-practical-approach-to-workload-evaluation",
-      "publishedAt": "2026-12-07T18:11:25.000Z",
-      "summary": "CoreWeave ARENA lets you run your workload at production-like scale so you can understand performance and cost before committing to production.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
+      "title": "MIRAGE: Unlocking Proactive Video Understanding from Image Streams",
+      "url": "https://arxiv.org/abs/2612.11602v1",
+      "publishedAt": "2026-12-07T18:06:52.000Z",
+      "summary": "A streaming video assistant must decide when to speak proactively, and remember what it has seen in the past in a memory-efficient manner. Learning when to speak or remain silent requires dense and fine-grained temporal annotation. To this ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
         "topic-orchestration"
       ]
     },
     {
-      "title": "How CoreWeave Builds Security Into the Architecture That Powers Modern AI",
-      "url": "https://wf.coreweave.com/blog/how-coreweave-builds-security-into-the-architecture-that-powers-modern-ai",
-      "publishedAt": "2026-12-07T17:59:35.000Z",
-      "summary": "Security is engineered by design at CoreWeave. It underpins the systems, hardware, and architecture that keep AI infrastructure reliable, transparent, and resilient.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
+      "title": "SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors",
+      "url": "https://arxiv.org/abs/2612.11575v1",
+      "publishedAt": "2026-12-07T17:53:07.000Z",
+      "summary": "LLM inference is deterministic when the same model checkpoint, prompt, and seed always yield bit-identical tokens and log-probabilities across runs. This property underpins stable on-policy reinforcement learning, reproducible evaluation, a",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-orchestration"
+        "topic-gpus",
+        "topic-kernels",
+        "topic-inference"
       ]
     },
     {
-      "title": "5 Ways Choosing the Wrong AI Cloud Provider Costs You",
-      "url": "https://wf.coreweave.com/blog/5-ways-choosing-the-wrong-ai-cloud-provider-costs-you",
-      "publishedAt": "2026-12-07T17:56:49.000Z",
-      "summary": "The wrong AI cloud doesn’t just slow you down, it compounds cost and risk across your entire business. Here are five ways neoclouds can cost you in the long run.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "url": "https://arxiv.org/abs/2612.11533v1",
+      "publishedAt": "2026-12-07T17:23:36.000Z",
+      "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transform",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks"
+        "topic-disagg"
       ]
     },
     {
@@ -485,15 +603,29 @@
       ]
     },
     {
-      "title": "v0.35.0",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-      "publishedAt": "2026-12-07T07:29:15.000Z",
-      "summary": "[CI] Fix DeepSeek-V2-Lite EPLB and >50GB DeepSeek-V4.1 Xet downloads …",
-      "sourceId": "gh-vllm",
-      "sourceName": "vLLM Releases",
-      "kind": "release",
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "url": "https://arxiv.org/abs/2612.11484v1",
+      "publishedAt": "2026-12-07T16:59:01.000Z",
+      "summary": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligence, we maximize compu",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks"
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover",
+      "url": "https://arxiv.org/abs/2612.11419v1",
+      "publishedAt": "2026-12-07T16:29:31.000Z",
+      "summary": "A serving engine stores a KV cache for each prompt. It reuses the cache of an earlier prompt up to the first token that differs. Agents lose this reuse in two ways. The agent rewrites text it sent earlier, or the engine removes old cache en",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-inference",
+        "topic-rl"
       ]
     },
     {
@@ -534,93 +666,6 @@
       ]
     },
     {
-      "title": "AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization",
-      "url": "https://arxiv.org/abs/2612.09625v1",
-      "publishedAt": "2026-12-06T11:10:43.000Z",
-      "summary": "Generating correct and efficient Ascend C kernels remains challenging for large language models (LLMs). While existing approaches rely on execution feedback for iterative refinement, they rarely capture or reuse the experience accumulated d",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-kernels",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "Making Self-Play Generalize for LLM Recursive Self-Improvement",
-      "url": "https://arxiv.org/abs/2612.09570v1",
-      "publishedAt": "2026-12-06T09:49:00.000Z",
-      "summary": "Autonomous self-play offers a scalable path beyond human-curated data for LLM recursive self-improvement (RSI), yet existing methods reward proposers solely for matching an intermediate solver pass rate (~50%). We show that this difficulty-",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "EAAR: Reliability-Controlled Verification for Visual Autoregressive Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.09566v1",
-      "publishedAt": "2026-12-06T09:43:39.000Z",
-      "summary": "Visual autoregressive image generation requires hundreds or thousands of sequential target-model decisions. Although speculative decoding reduces target-side work through draft-then-verify generation, exact verification can often reject pla",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator",
-      "url": "https://arxiv.org/abs/2612.09494v1",
-      "publishedAt": "2026-12-06T08:05:08.000Z",
-      "summary": "Ternary large language models (LLMs), such as BitNet b1.58, constrain all linear-projection weights to {-1, 0, +1}, which makes them attractive for inference on the user's own machine at batch size one. Unfortunately, decoding a ternary LLM",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-quantization",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Andes: Efficient Dynamic Tasking on GPUs",
-      "url": "https://arxiv.org/abs/2612.09389v1",
-      "publishedAt": "2026-12-06T04:45:20.000Z",
-      "summary": "High-performance computing workloads such as graph traversal, combinatorial search, and state-space exploration generate parallel work dynamically, making efficient GPU scheduling challenging. We present Andes, a GPU task runtime that organ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "Once Generated, Many Times Served: Characterizing and Exploiting Content Recycling in Deep Research Agent Inference",
-      "url": "https://arxiv.org/abs/2612.09298v1",
-      "publishedAt": "2026-12-06T01:37:21.000Z",
-      "summary": "Deep research agents are multi-agent systems that search, read, and write long, citation-grounded reports. One task becomes hundreds of LLM calls, and the bottleneck is inference, not retrieval: the calls take about 78% of end-to-end wall-c",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs",
-      "url": "https://arxiv.org/abs/2612.08874v1",
-      "publishedAt": "2026-12-05T13:20:34.000Z",
-      "summary": "Looped Transformers reduce the memory required for model weights by repeatedly applying the same Transformer blocks, at the cost of increased decoding latency on mobile devices. Existing methods reduce this latency by drafting tokens for pa",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "publishedAt": "2026-12-05T09:00:00.000Z",
@@ -630,18 +675,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v1.0.0",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-      "publishedAt": "2026-12-04T23:33:38.000Z",
-      "summary": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings tha",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
-        "topic-inference"
       ]
     },
     {
@@ -851,18 +884,6 @@
       ]
     },
     {
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "publishedAt": "2026-12-02T20:00:00.000Z",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
       "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
       "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
       "publishedAt": "2026-12-02T19:56:47.000Z",
@@ -887,45 +908,9 @@
       ]
     },
     {
-      "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
-      "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
-      "publishedAt": "2026-12-02T18:00:00.000Z",
-      "summary": "Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge for therapeutic RNA design. The...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
-      "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
-      "publishedAt": "2026-12-02T17:00:00.000Z",
-      "summary": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
       "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "publishedAt": "2026-12-02T15:06:47.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
       "summary": "",
       "sourceId": "huggingface",
       "sourceName": "Hugging Face Blog",
@@ -1058,18 +1043,6 @@
       ]
     },
     {
-      "title": "Genie 4 is now available",
-      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "publishedAt": "2026-11-18T18:13:42.000Z",
-      "summary": "",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
       "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
       "publishedAt": "2026-11-18T17:00:00.000Z",
@@ -1089,18 +1062,6 @@
       "sourceId": "meta-eng",
       "sourceName": "Engineering at Meta",
       "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "router-v0.1.0",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/router-v0.1.0",
-      "publishedAt": "2026-11-18T00:34:15.000Z",
-      "summary": "[CI] sgl-router: Release the router image and PyPI wheel from router-…",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
@@ -1214,18 +1175,6 @@
       ]
     },
     {
-      "title": "v0.5.23",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.23",
-      "publishedAt": "2026-11-02T22:14:10.000Z",
-      "summary": "Highlights 1007 PRs from 257 contributors. New models Model Type Cookbook Muse Spark Open LLM / VLM link Beam-1.0 LLM / VLM link MiniMax-M3.1-Flash LLM / VLM link MiniCPM-V 4.7 LLM / VLM link Kev LLM / VLM link Cosmos3-Nano-Sim (Bimanual, T",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Was I wrong about open models & cyber risks?",
       "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
       "publishedAt": "2026-10-30T17:36:56.000Z",
@@ -1263,18 +1212,6 @@
       ]
     },
     {
-      "title": "v0.5.22",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.22",
-      "publishedAt": "2026-10-19T05:55:53.000Z",
-      "summary": "Highlights 950 PRs from 245 contributors. New models Model Type Cookbook Clef / Clef Flash LLM / VLM link PPLX-Decider v1 / v1.1 LLM / VLM link EmbeddingGemma 2 LLM / VLM link LLaDA2.2 LLM / VLM HunyuanImage-3.0-Instruct Diffusion link Kand",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "gfx950-tutorial-v3.1",
       "url": "https://github.com/triton-lang/triton/releases/tag/gfx950-tutorial-v3.1",
       "publishedAt": "2026-10-11T22:47:19.000Z",
@@ -1293,18 +1230,6 @@
       "summary": "gfx950 tutorial pin v3.0: upstream main at 3b0c7f0 (PR #12209 , the …",
       "sourceId": "gh-triton",
       "sourceName": "Triton Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.5.21",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.21",
-      "publishedAt": "2026-10-02T19:42:55.000Z",
-      "summary": "Highlights 779 PRs from 227 contributors. New models Model Type Cookbook DeepSeek-V4.1 Flash LLM / VLM link GigaChat 3.5 LLM / VLM link IQuest-Q1 LLM / VLM link MiMo-V2.6 / MiMo-V2.6-Pro LLM / VLM link Ling-3.0-flash-VL LLM / VLM link Diffu",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks"
@@ -1342,30 +1267,6 @@
       "sourceId": "tim-dettmers",
       "sourceName": "Tim Dettmers",
       "kind": "engineer",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.5.20",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.20",
-      "publishedAt": "2026-09-18T22:41:33.000Z",
-      "summary": "Highlights 713 PRs from 237 contributors. New models in this release (see the cookbook for all supported models): Model Type PRs Cookbook GLM-5.3-Flash Autoregressive #36507 , #38621 link Hy4-Preview Autoregressive #36805 link Qwen3.8-Flash",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.5.19",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.19",
-      "publishedAt": "2026-09-05T02:27:42.000Z",
-      "summary": "Highlights 786 PRs from 214 contributors. New models in this release (see the cookbook for all supported models): Model Type PRs Cookbook Qwen3.8 (2.4T-A95B) Autoregressive #35758 ⭐ link Qwen3.8-27B Autoregressive #34859 link dots3.note Aut",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
