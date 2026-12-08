@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-07T14:39:46.284Z",
+  "lastSyncedAt": "2026-12-08T04:47:34.047Z",
   "totalItems": 126,
   "sources": [
     {
@@ -218,10 +218,10 @@
       "signalCount": 3,
       "items": [
         {
-          "title": "viable/strict/1796633409: [CUDAGraph trees] Add XPU backend support (#197866)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796633409",
+          "title": "trunk/51bafeb7044099532ce49ebbd0e8deb6fb15a153: Add benchmarks/dynamo to the Dynamo merge rule (#208462)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F51bafeb7044099532ce49ebbd0e8deb6fb15a153",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-07T04:40:28.000Z"
+          "publishedAt": "2026-12-08T00:59:29.000Z"
         },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
@@ -241,8 +241,29 @@
       "id": "paradigm-kernel-ai",
       "name": "Autonomous Kernel Synthesis & Discovery",
       "description": "RL-guided and evolutionary agents (AlphaEvolve, KernelBench) automatically writing, verifying, and optimizing CUDA, Triton, and PTX kernels.",
-      "signalCount": 0,
-      "items": []
+      "signalCount": 1,
+      "items": [
+        {
+          "title": "AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization",
+          "url": "https://arxiv.org/abs/2612.09625v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-12-06T11:10:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "paradigm-sub4bit",
+      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
+      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
+      "signalCount": 1,
+      "items": [
+        {
+          "title": "BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator",
+          "url": "https://arxiv.org/abs/2612.09494v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-12-06T08:05:08.000Z"
+        }
+      ]
     },
     {
       "id": "paradigm-decentralized",
@@ -259,13 +280,6 @@
       "items": []
     },
     {
-      "id": "paradigm-sub4bit",
-      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
-      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
-      "signalCount": 0,
-      "items": []
-    },
-    {
       "id": "paradigm-non-ar",
       "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
       "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
@@ -275,10 +289,34 @@
   ],
   "items": [
     {
-      "title": "viable/strict/1796653342",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796653342",
-      "publishedAt": "2026-12-07T10:11:32.000Z",
-      "summary": "[Test][XPU] Remove XPU skip for test_nansum_int_out_dtype_matches_ind…",
+      "title": "trunk/243d6900265b484b46f035545e91697b11f470e9: [xpu] Open skipped xpu attention UTs (#207714)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F243d6900265b484b46f035545e91697b11f470e9",
+      "publishedAt": "2026-12-08T03:39:30.000Z",
+      "summary": "Fix intel/torch-xpu-ops#3140 Pull Request resolved: #207714 Approved by: https://github.com/guangyey , https://github.com/EikanWang",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "trunk/60a3738d73d723b1039eb57410238c39edaea6da: [CI] Bump macOS sccache to 0.16.0 to match Linux (#208492)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F60a3738d73d723b1039eb57410238c39edaea6da",
+      "publishedAt": "2026-12-08T02:45:37.000Z",
+      "summary": "Summary (human written only) Using the new version is generally a good idea, also I want to see if this helps fix the flaky issue when sccache hangs connecting to S3. Agent details (if applicable) Bump macOS sccache from 0.4.1 to 0.16.0 to ",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "trunk/45276a359ed1761b66072335f8a8c75aa6b0a76b: Revert \"[ROCm] Make SM*OrLater NVIDIA-only (#200185)\"",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F45276a359ed1761b66072335f8a8c75aa6b0a76b",
+      "publishedAt": "2026-12-08T01:21:53.000Z",
+      "summary": "This reverts commit 6b690d5 . Reverted #200185 on behalf of https://github.com/pytorch-auto-revert due to Reverted automatically by pytorch's autorevert, to avoid this behaviour add the tag autorevert: disable ( comment )",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -287,10 +325,10 @@
       ]
     },
     {
-      "title": "viable/strict/1796651392: [xpu][inductor] Unskip test_flop_counter_op on XPU (#203218)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796651392",
-      "publishedAt": "2026-12-07T09:18:13.000Z",
-      "summary": "Linked issue or supporting maintainer Fixes #4853 BC-breaking? No Summary (human written only) test_flop_counter_op was skipped on XPU for #4853 : Inductor's flop counter reported 0 FLOPs on XPU. #197328 solved the underlying problem but le",
+      "title": "trunk/492da09b04645fc67874b7f6a207d9cf6f98e3f9",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F492da09b04645fc67874b7f6a207d9cf6f98e3f9",
+      "publishedAt": "2026-12-08T01:11:29.000Z",
+      "summary": "[Testcase Refactoring] Make test_split_cat_fx_aten_passes device-agno…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -299,22 +337,10 @@
       ]
     },
     {
-      "title": "viable/strict/1796649786",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796649786",
-      "publishedAt": "2026-12-07T09:06:12.000Z",
-      "summary": "[XPU] Use the deterministic max_pool3d_with_indices decomposition on …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels"
-      ]
-    },
-    {
-      "title": "viable/strict/1796642493",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796642493",
-      "publishedAt": "2026-12-07T06:56:46.000Z",
-      "summary": "[MPS] Skip bucketize int32 overflow test when maxBufferLength is too …",
+      "title": "v2.16.0-rc3",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0-rc3",
+      "publishedAt": "2026-12-08T01:02:25.000Z",
+      "summary": "[CachingHostAllocator] Register thread route cleanup with a block-sco…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -323,38 +349,173 @@
       ]
     },
     {
-      "title": "viable/strict/1796640621: [AOTAutograd] Preserve no_grad when replaying input views (#204595)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796640621",
-      "publishedAt": "2026-12-07T06:22:40.000Z",
-      "summary": "Replay input views created under torch.no_grad() with grad mode disabled. This preserves requires_grad and the alias relationship without introducing a backward edge to the input. The regression test checks that only the regular view contri",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796633409: [CUDAGraph trees] Add XPU backend support (#197866)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796633409",
-      "publishedAt": "2026-12-07T04:40:28.000Z",
-      "summary": "Summary This PR adds XPU support to Dynamo/Inductor Graph Trees, building on the accelerator backend interfaces landed in #194598 . The PR adds and register XPU graph and allocator adapters for capture, replay, memory-pool management, check",
+      "title": "trunk/51bafeb7044099532ce49ebbd0e8deb6fb15a153: Add benchmarks/dynamo to the Dynamo merge rule (#208462)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F51bafeb7044099532ce49ebbd0e8deb6fb15a153",
+      "publishedAt": "2026-12-08T00:59:29.000Z",
+      "summary": "BC-breaking? No Summary (human written only) As title. My approval is not enough to merge some PRs if it touches benchmarks/dynamo . This PR fixes that by adding this path for the Dynamo team. Agent details (if applicable) Dynamo PRs often ",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks",
-        "topic-disagg"
+        "topic-disagg",
+        "topic-rl"
       ]
     },
     {
-      "title": "viable/strict/1796632078",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796632078",
-      "publishedAt": "2026-12-07T03:55:05.000Z",
-      "summary": "[torch] Fix F.l1_loss silently dropping weight in torch_function disp…",
+      "title": "trunk/220ed82ef1bad2f8235bf4acf0593299f5c75546",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F220ed82ef1bad2f8235bf4acf0593299f5c75546",
+      "publishedAt": "2026-12-08T00:58:39.000Z",
+      "summary": "[ROCm] Link each ASAN rocSHMEM device bitcode into its own architectu…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "The Essential Cloud for AI: Why Purpose-Built Defines the Future of Intelligence",
+      "url": "https://wf.coreweave.com/blog/the-essential-cloud-for-ai-why-purpose-built-defines-the-future-of-intelligence",
+      "publishedAt": "2026-12-07T22:15:11.000Z",
+      "summary": "From training to inference, CoreWeave is the Essential Cloud for AI—built for pioneers driving the next wave of intelligent innovation.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-inference",
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "RSI's human factors",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "publishedAt": "2026-12-07T22:01:39.000Z",
+      "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+      "sourceId": "interconnects",
+      "sourceName": "Nathan Lambert",
+      "kind": "engineer",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Your Slurm Workflow Shouldn’t Change When Your Cluster Does",
+      "url": "https://wf.coreweave.com/blog/your-slurm-workflow-shouldnt-change-when-your-cluster-does",
+      "publishedAt": "2026-12-07T20:23:50.000Z",
+      "summary": "SUNK Anywhere brings CoreWeave's unified training system to GKE. See how to deploy it, connect SkyPilot, and launch the same job on GKE or CoreWeave.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Why Leading AI Teams Rely on CoreWeave Mission Control™",
+      "url": "https://wf.coreweave.com/blog/why-leading-ai-teams-rely-on-coreweave-mission-control",
+      "publishedAt": "2026-12-07T18:22:51.000Z",
+      "summary": "CoreWeave Mission Control defines the new operating standard for the AI Cloud—delivering reliability, transparency, and insight so large-scale AI workloads stay fast, secure, and resilient at scale.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "How Quant Researchers Are Redefining Mission-Critical Infrastructure for the AI Era",
+      "url": "https://wf.coreweave.com/blog/how-quant-researchers-are-redefining-mission-critical-infrastructure-for-the-ai-era",
+      "publishedAt": "2026-12-07T18:21:11.000Z",
+      "summary": "AI has reshaped data pipelines and compute needs. See how quant teams are evolving their mission-critical infrastructure to stay competitive.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "CoreWeave ARENA: A Practical Approach to Workload Evaluation",
+      "url": "https://wf.coreweave.com/blog/coreweave-arena-a-practical-approach-to-workload-evaluation",
+      "publishedAt": "2026-12-07T18:11:25.000Z",
+      "summary": "CoreWeave ARENA lets you run your workload at production-like scale so you can understand performance and cost before committing to production.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "How CoreWeave Builds Security Into the Architecture That Powers Modern AI",
+      "url": "https://wf.coreweave.com/blog/how-coreweave-builds-security-into-the-architecture-that-powers-modern-ai",
+      "publishedAt": "2026-12-07T17:59:35.000Z",
+      "summary": "Security is engineered by design at CoreWeave. It underpins the systems, hardware, and architecture that keep AI infrastructure reliable, transparent, and resilient.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "5 Ways Choosing the Wrong AI Cloud Provider Costs You",
+      "url": "https://wf.coreweave.com/blog/5-ways-choosing-the-wrong-ai-cloud-provider-costs-you",
+      "publishedAt": "2026-12-07T17:56:49.000Z",
+      "summary": "The wrong AI cloud doesn’t just slow you down, it compounds cost and risk across your entire business. Here are five ways neoclouds can cost you in the long run.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+      "publishedAt": "2026-12-07T17:00:57.000Z",
+      "summary": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficie",
+      "sourceId": "meta-eng",
+      "sourceName": "Engineering at Meta",
+      "kind": "lab",
+      "topics": [
+        "topic-inference",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "v0.35.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "publishedAt": "2026-12-07T07:29:15.000Z",
+      "summary": "[CI] Fix DeepSeek-V2-Lite EPLB and >50GB DeepSeek-V4.1 Xet downloads …",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "AI can now learn from practice almost as much as humans on EBR-bench",
+      "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "summary": "On EBR-bench, Gemini 4 Neon, Gemini 4 Carbon, and Fable 5.2 are the first models to improve substantially over 10 board game playthroughs. Our breakdown of how frontier models learn from practice.",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI Institute",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
@@ -370,6 +531,93 @@
       "topics": [
         "topic-inference",
         "topic-rl"
+      ]
+    },
+    {
+      "title": "AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization",
+      "url": "https://arxiv.org/abs/2612.09625v1",
+      "publishedAt": "2026-12-06T11:10:43.000Z",
+      "summary": "Generating correct and efficient Ascend C kernels remains challenging for large language models (LLMs). While existing approaches rely on execution feedback for iterative refinement, they rarely capture or reuse the experience accumulated d",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-kernels",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "Making Self-Play Generalize for LLM Recursive Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.09570v1",
+      "publishedAt": "2026-12-06T09:49:00.000Z",
+      "summary": "Autonomous self-play offers a scalable path beyond human-curated data for LLM recursive self-improvement (RSI), yet existing methods reward proposers solely for matching an intermediate solver pass rate (~50%). We show that this difficulty-",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "EAAR: Reliability-Controlled Verification for Visual Autoregressive Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.09566v1",
+      "publishedAt": "2026-12-06T09:43:39.000Z",
+      "summary": "Visual autoregressive image generation requires hundreds or thousands of sequential target-model decisions. Although speculative decoding reduces target-side work through draft-then-verify generation, exact verification can often reject pla",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator",
+      "url": "https://arxiv.org/abs/2612.09494v1",
+      "publishedAt": "2026-12-06T08:05:08.000Z",
+      "summary": "Ternary large language models (LLMs), such as BitNet b1.58, constrain all linear-projection weights to {-1, 0, +1}, which makes them attractive for inference on the user's own machine at batch size one. Unfortunately, decoding a ternary LLM",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-quantization",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "Andes: Efficient Dynamic Tasking on GPUs",
+      "url": "https://arxiv.org/abs/2612.09389v1",
+      "publishedAt": "2026-12-06T04:45:20.000Z",
+      "summary": "High-performance computing workloads such as graph traversal, combinatorial search, and state-space exploration generate parallel work dynamically, making efficient GPU scheduling challenging. We present Andes, a GPU task runtime that organ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "Once Generated, Many Times Served: Characterizing and Exploiting Content Recycling in Deep Research Agent Inference",
+      "url": "https://arxiv.org/abs/2612.09298v1",
+      "publishedAt": "2026-12-06T01:37:21.000Z",
+      "summary": "Deep research agents are multi-agent systems that search, read, and write long, citation-grounded reports. One task becomes hundreds of LLM calls, and the bottleneck is inference, not retrieval: the calls take about 78% of end-to-end wall-c",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs",
+      "url": "https://arxiv.org/abs/2612.08874v1",
+      "publishedAt": "2026-12-05T13:20:34.000Z",
+      "summary": "Looped Transformers reduce the memory required for model weights by repeatedly applying the same Transformer blocks, at the cost of increased decoding latency on mobile devices. Existing methods reduce this latency by drafting tokens for pa",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
       ]
     },
     {
@@ -397,18 +645,6 @@
       ]
     },
     {
-      "title": "How to Choose Open Models for Coding Agents",
-      "url": "https://wf.coreweave.com/blog/how-to-choose-open-models-for-coding-agents",
-      "publishedAt": "2026-12-04T21:43:29.000Z",
-      "summary": "Learn how to compare open models against your current coding model. Follow a practical evaluation framework to assess task success, tool-call accuracy, speed, and cost per successful task.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
       "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
       "publishedAt": "2026-12-04T18:56:54.000Z",
@@ -418,30 +654,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "CENT$: Cost-Efficient Token Serving at Scale",
-      "url": "https://arxiv.org/abs/2612.07902v1",
-      "publishedAt": "2026-12-04T18:09:30.000Z",
-      "summary": "KV reuse reduces redundant computation in agentic LLM serving, but shifts the economic burden toward retaining and retrieving large amounts of context. DRAM-backed caches provide fast access at high capacity and power costs, while SSD-backe",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
-      "url": "https://arxiv.org/abs/2612.07885v1",
-      "publishedAt": "2026-12-04T17:55:23.000Z",
-      "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agent",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-rl"
       ]
     },
     {
@@ -470,30 +682,6 @@
       ]
     },
     {
-      "title": "What a KV-Cache Trace Must Preserve for Replay",
-      "url": "https://arxiv.org/abs/2612.07778v1",
-      "publishedAt": "2026-12-04T16:41:29.000Z",
-      "summary": "One parent reference and one fresh-block count per request reconstruct which complete prompt prefixes share KV-cache identity. Given a fixed touch sequence, corresponding initial state and policy inputs, this relation preserves serial repla",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts",
-      "url": "https://arxiv.org/abs/2612.07748v1",
-      "publishedAt": "2026-12-04T16:21:14.000Z",
-      "summary": "On-policy distillation (OPD) trains a student language model on its own rollouts with teacher supervision, mitigating train-inference mismatch. Standard OPD evaluates full-vocabulary KL at every token and, inheriting the episode loop of rei",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "publishedAt": "2026-12-04T16:00:00.000Z",
@@ -518,18 +706,6 @@
       ]
     },
     {
-      "title": "Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.07680v1",
-      "publishedAt": "2026-12-04T15:44:26.000Z",
-      "summary": "Rollback-capable diffusion language models (DLMs) can retract and correct erroneous tokens. However, rolling back a single token can change hidden states at other positions. These changes make existing key-value (KV) caches difficult to reu",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Ash: a leading Physical AI model built for the edge",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "publishedAt": "2026-12-04T15:30:06.000Z",
@@ -539,31 +715,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving",
-      "url": "https://arxiv.org/abs/2612.07603v1",
-      "publishedAt": "2026-12-04T14:57:40.000Z",
-      "summary": "Hybrid language models replace most attention layers with linear-attention or state-space layers that carry a fixed-size recurrent state. In serving, this state is the scarce resource: prefix caching needs copies of it, and engines either r",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents",
-      "url": "https://arxiv.org/abs/2612.07418v1",
-      "publishedAt": "2026-12-04T12:57:10.000Z",
-      "summary": "Graphical user interface (GUI) agents powered by vision-language models use high-resolution screenshots to operate mobile, desktop, and web interfaces. The resulting long multimodal interaction histories increase key-value (KV) cache storag",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
       ]
     },
     {
@@ -616,18 +767,6 @@
       ]
     },
     {
-      "title": "CoreWeave AI data centers: Responsible by Design",
-      "url": "https://wf.coreweave.com/blog/coreweave-ai-data-centers-responsible-by-design",
-      "publishedAt": "2026-12-03T16:24:23.000Z",
-      "summary": "Discover CoreWeave’s commitment to responsible AI data center development, from protecting local resources and funding grid upgrades to creating jobs and supporting communities.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "url": "https://huggingface.co/blog/allenai/molmo3",
       "publishedAt": "2026-12-03T15:55:32.000Z",
@@ -637,18 +776,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "How Radical AI Simulated 2.7 Million Atoms on CoreWeave for Materials Discovery",
-      "url": "https://wf.coreweave.com/blog/how-radical-ai-simulated-2-7-million-atoms-on-coreweave",
-      "publishedAt": "2026-12-03T15:42:08.000Z",
-      "summary": "Radical AI simulated 2.7 million atoms on CoreWeave to see how tiny flaws shape the way alloys bend and break, helping its lab choose which structural alloys to make next.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-orchestration"
       ]
     },
     {
@@ -748,43 +875,6 @@
       ]
     },
     {
-      "title": "4 MLOps Best Practices for Efficiently Building AI Training Clusters",
-      "url": "https://wf.coreweave.com/blog/mlops-best-practices-for-ai-training-clusters",
-      "publishedAt": "2026-12-02T19:53:07.000Z",
-      "summary": "Check out 4 MLOps best practices for AI clusters: regular node health checks, continuous monitoring, fast data loading, and better orchestration to boost reliability, speed, and efficiency.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "PureWeb Releases On Demand Streaming Platform for Unreal Engine and Unity on CoreWeave",
-      "url": "https://wf.coreweave.com/blog/pureweb-releases-on-demand-streaming-platform-for-unreal-engine-and-unity-on-coreweave",
-      "publishedAt": "2026-12-02T19:53:07.000Z",
-      "summary": "PureWeb Reality offers On Demand deployments for Unreal Engine and Unity on CoreWeave, giving 3D creators scalable GPU compute, up to 4x faster launch times, and pay-for-streaming-time pricing.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "GPU Cloud Rendering: 5 Tips to Keep VFX Studio Production on Track and on Budget",
-      "url": "https://wf.coreweave.com/blog/gpu-cloud-rendering-5-tips-to-keep-vfx-studio-production-on-track-and-on-budget",
-      "publishedAt": "2026-12-02T19:53:07.000Z",
-      "summary": "Discover five key tips for using GPU cloud rendering to keep VFX studio production on schedule and within budget, while maximizing efficiency, flexibility, and creative output.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
       "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
       "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
       "publishedAt": "2026-12-02T18:00:15.000Z",
@@ -878,30 +968,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "publishedAt": "2026-12-01T15:50:26.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Introducing SUNK: A Slurm on Kubernetes Implementation for HPC and Large Scale AI",
-      "url": "https://wf.coreweave.com/blog/sunk-slurm-on-kubernetes-implementations",
-      "publishedAt": "2026-12-01T15:46:03.000Z",
-      "summary": "CoreWeave's SUNK, a Slurm on Kubernetes implementation, simplifies running HPC and large-scale AI workloads by combining the orchestration power of Kubernetes with Slurm’s scheduling efficiency.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-orchestration"
       ]
     },
     {
@@ -1100,18 +1166,6 @@
       ]
     },
     {
-      "title": "v0.34.0rc3",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc3",
-      "publishedAt": "2026-11-13T22:52:29.000Z",
-      "summary": "[KVConnector] Allocate the extensible KV cache exportable for EXPORTS…",
-      "sourceId": "gh-vllm",
-      "sourceName": "vLLM Releases",
-      "kind": "release",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
       "title": "Incident report: AI agents attempted exploits on our website during a third-party alignment evaluation",
       "url": "https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website",
       "publishedAt": "2026-11-13T00:00:00.000Z",
@@ -1145,32 +1199,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale",
-      "url": "https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/",
-      "publishedAt": "2026-11-10T16:59:31.000Z",
-      "summary": "Triton Low-Level Extensions (TLX), is an extension to Triton that helps engineers optimize GPU performance while preserving Triton&#8217;s productive programming model. TLX introduces explicit warp-group and cluster-level orchestration, let",
-      "sourceId": "meta-eng",
-      "sourceName": "Engineering at Meta",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-kernels",
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Inference Performance Index: changing the way we measure inference capacity",
-      "url": "https://epoch.ai/publications/inference-performance-index",
-      "publishedAt": "2026-11-09T00:00:00.000Z",
-      "summary": "Comparing AI hardware for inference beyond FLOP/s with memory and inter-chip communication",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI Institute",
-      "kind": "lab",
-      "topics": [
-        "topic-inference"
       ]
     },
     {
@@ -1231,18 +1259,6 @@
       "kind": "release",
       "topics": [
         "topic-kernels",
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Podcast: Kimi K3.1 Pro, the new cyber reality, and Muse musings",
-      "url": "https://www.interconnects.ai/p/podcast-kimi-k31-pro-the-new-cyber",
-      "publishedAt": "2026-10-25T11:49:00.000Z",
-      "summary": "#20",
-      "sourceId": "interconnects",
-      "sourceName": "Nathan Lambert",
-      "kind": "engineer",
-      "topics": [
         "topic-frameworks"
       ]
     },
