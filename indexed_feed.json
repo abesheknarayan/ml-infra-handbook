@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-09T03:11:58.922Z",
+  "lastSyncedAt": "2026-12-09T17:37:35.395Z",
   "totalItems": 126,
   "sources": [
     {
@@ -215,25 +215,13 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 5,
+      "signalCount": 3,
       "items": [
         {
-          "title": "trunk/910d0cb57c51910d2c0665cf11315cf98cb43625",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F910d0cb57c51910d2c0665cf11315cf98cb43625",
+          "title": "viable/strict/1796811950: [dynamo] Support bytearray.remove() and clear() (#208313)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796811950",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-09T02:45:07.000Z"
-        },
-        {
-          "title": "trunk/015526f69c72de55f75aa6d872b594fab70ab6a5",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F015526f69c72de55f75aa6d872b594fab70ab6a5",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-09T02:45:06.000Z"
-        },
-        {
-          "title": "trunk/290ec7980ed40cc718c27bf8bfea5ef7fc17225e: [ROCm][Inductor] Enable Inductor tests on Windows ROCm (#206831)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F290ec7980ed40cc718c27bf8bfea5ef7fc17225e",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-09T00:11:17.000Z"
+          "publishedAt": "2026-12-09T06:09:33.000Z"
         },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
@@ -250,16 +238,16 @@
       ]
     },
     {
-      "id": "paradigm-rl-factories",
-      "name": "Async RLVR & Sandboxed Agent Compute",
-      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
+      "id": "paradigm-non-ar",
+      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
+      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
       "signalCount": 1,
       "items": [
         {
-          "title": "Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers",
-          "url": "https://arxiv.org/abs/2612.12433v1",
+          "title": "dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving",
+          "url": "https://arxiv.org/abs/2612.13541v1",
           "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-12-08T03:55:31.000Z"
+          "publishedAt": "2026-12-08T17:19:50.000Z"
         }
       ]
     },
@@ -278,88 +266,62 @@
       "items": []
     },
     {
-      "id": "paradigm-sub4bit",
-      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
-      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
+      "id": "paradigm-rl-factories",
+      "name": "Async RLVR & Sandboxed Agent Compute",
+      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
       "signalCount": 0,
       "items": []
     },
     {
-      "id": "paradigm-non-ar",
-      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
-      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
+      "id": "paradigm-sub4bit",
+      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
+      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
       "signalCount": 0,
       "items": []
     }
   ],
   "items": [
     {
-      "title": "trunk/910d0cb57c51910d2c0665cf11315cf98cb43625",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F910d0cb57c51910d2c0665cf11315cf98cb43625",
-      "publishedAt": "2026-12-09T02:45:07.000Z",
-      "summary": "[dynamo] Move eval_frame.py's rewrite_signature into _export_signatur…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/015526f69c72de55f75aa6d872b594fab70ab6a5",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F015526f69c72de55f75aa6d872b594fab70ab6a5",
-      "publishedAt": "2026-12-09T02:45:06.000Z",
-      "summary": "[dynamo] Move guards.py's recompilation reasons into _recompile_reaso…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/81b8bb79e38691134ca847b6b7d8b68c28ca5812: [Kineto] Do not flush CUPTI in a forked child (#208645)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F81b8bb79e38691134ca847b6b7d8b68c28ca5812",
-      "publishedAt": "2026-12-09T02:07:20.000Z",
-      "summary": "Forked child processes only carry the thread that is forked and therefore do not have the CUPTI thread. If we attempt to flush CUPTI in a forked child this will hang because it is waiting for a nonexistent thread. This is a non issue on win",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "publishedAt": "2026-12-09T17:04:49.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "trunk/997b7d07043d20f56e903183f95db23b1ce465c0",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F997b7d07043d20f56e903183f95db23b1ce465c0",
-      "publishedAt": "2026-12-09T00:50:31.000Z",
-      "summary": "[ROCM] Fix SDPA grid overflow for large batches and heads on gfx12+ (…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "trunk/81291a3350af63059995f6705d5dc6eee083f9e1",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F81291a3350af63059995f6705d5dc6eee083f9e1",
-      "publishedAt": "2026-12-09T00:36:32.000Z",
-      "summary": "[pr-review] Read directory REVIEW.md guides from the trusted checkout…",
+      "title": "viable/strict/1796826314",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796826314",
+      "publishedAt": "2026-12-09T09:42:29.000Z",
+      "summary": "Revert \"[DTensor] Give addmv and addr their own sharding strategies (…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-frameworks"
+        "topic-distributed"
       ]
     },
     {
-      "title": "trunk/526b3bff5c4f7190207a4b05eaf173c9b40fa4fb: Fix cuDNN memory_format selection and cache reuse (#207768)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F526b3bff5c4f7190207a4b05eaf173c9b40fa4fb",
-      "publishedAt": "2026-12-09T00:36:05.000Z",
-      "summary": "Fixes #207239 . I was able to reproduce the correctness issue on the latest main, as predicted. This PR makes ConvShared.cpp the source of truth for memory_format, and routes the choices made there through all relevant ops. It also expands ",
+      "title": "viable/strict/1796824232: [Test][XPU][profiler] Emit `stream` on XPU kernel trace events (#200965)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796824232",
+      "publishedAt": "2026-12-09T08:52:10.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes intel/torch-xpu-ops#5284 (partially) Part of #142029 Supported by @gujinghui BC-breaking? No Summary XPU kernel, memcpy and memset trace events now carry stream (the SYCL queue id, same as the tra",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -368,16 +330,76 @@
       ]
     },
     {
-      "title": "trunk/290ec7980ed40cc718c27bf8bfea5ef7fc17225e: [ROCm][Inductor] Enable Inductor tests on Windows ROCm (#206831)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F290ec7980ed40cc718c27bf8bfea5ef7fc17225e",
-      "publishedAt": "2026-12-09T00:11:17.000Z",
-      "summary": "Linked issue or supporting maintainer Supported by @jeffdaily Previous discussion: #178368 BC-breaking? No Summary (human written only) Enables Inductor, Dynamo and export tests on Windows ROCm: replaces Linux-only test gates with the capab",
+      "title": "viable/strict/1796819493",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796819493",
+      "publishedAt": "2026-12-09T08:00:05.000Z",
+      "summary": "[fake_tensor] Add fake impl for sparse_mask with a sparse compressed …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796817008",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796817008",
+      "publishedAt": "2026-12-09T07:41:47.000Z",
+      "summary": "[NativeRT] Refresh sub outputs when operand promotion changes ( #20866 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796815421",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796815421",
+      "publishedAt": "2026-12-09T06:49:29.000Z",
+      "summary": "[inductor][xpu]Skip test_regional_fallback_by_default_invoke_subgraph…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796813427",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796813427",
+      "publishedAt": "2026-12-09T06:28:45.000Z",
+      "summary": "[Testcase Refactoring] Migrate test_inplace_padding to hw_classificat…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1796811950: [dynamo] Support bytearray.remove() and clear() (#208313)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796811950",
+      "publishedAt": "2026-12-09T06:09:33.000Z",
+      "summary": "Linked issue or supporting maintainer Part of #192126 BC-breaking? No Summary (human written only) Lets Dynamo trace bytearray.remove() and bytearray.clear() instead of graph-breaking, matching CPython's errors. I used Claude Code to write ",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks",
         "topic-disagg"
+      ]
+    },
+    {
+      "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-rl"
       ]
     },
     {
@@ -390,6 +412,19 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Streaming Speech Generation over CXL Shared Memory",
+      "url": "https://arxiv.org/abs/2612.13683v1",
+      "publishedAt": "2026-12-08T18:56:01.000Z",
+      "summary": "Streaming speech generation on separate hosts requires model stages to exchange intermediate data throughout each request. Our trace-driven experiment shows that initialization objects account for only 2.39% of transfers from the reasoning ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-orchestration",
+        "topic-rl"
       ]
     },
     {
@@ -467,6 +502,18 @@
       ]
     },
     {
+      "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+      "url": "https://arxiv.org/abs/2612.13627v1",
+      "publishedAt": "2026-12-08T18:14:05.000Z",
+      "summary": "Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly int",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
       "title": "Powering the Future of Innovation: How CoreWeave Is Advancing AI Cloud Performance With BlueField-4",
       "url": "https://wf.coreweave.com/blog/powering-the-future-of-innovation-how-coreweave-is-advancing-ai-cloud-performance-with-bluefield-4",
       "publishedAt": "2026-12-08T18:10:20.000Z",
@@ -491,6 +538,20 @@
       ]
     },
     {
+      "title": "TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale",
+      "url": "https://arxiv.org/abs/2612.13607v1",
+      "publishedAt": "2026-12-08T18:01:46.000Z",
+      "summary": "Disaggregated LLM serving improves resource efficiency by separating prefill and decode, but requires transferring key/value (KV) cache tensors between workers, typically through the network stack. CXL shared memory can eliminate this trans",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-inference",
+        "topic-disagg"
+      ]
+    },
+    {
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
       "publishedAt": "2026-12-08T18:00:00.000Z",
@@ -512,6 +573,30 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving",
+      "url": "https://arxiv.org/abs/2612.13541v1",
+      "publishedAt": "2026-12-08T17:19:50.000Z",
+      "summary": "Diffusion large language models (dLLMs) generate text through iterative token refinement. With block-wise key-value (KV) caching, inference alternates between expensive full-context Refresh operations and lightweight Reuse steps. Existing s",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
+      "url": "https://arxiv.org/abs/2612.13531v1",
+      "publishedAt": "2026-12-08T17:12:32.000Z",
+      "summary": "Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this c",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
       ]
     },
     {
@@ -541,6 +626,18 @@
       ]
     },
     {
+      "title": "Beyond regular variation: The Williamson transform and Kendall renewal through Matuszewska indices",
+      "url": "https://arxiv.org/abs/2612.13338v1",
+      "publishedAt": "2026-12-08T15:05:47.000Z",
+      "summary": "Regular variation of the Williamson transform is well understood when the tail itself is regularly varying. Seneta's conjecture, Kevei's proof, and the Omey-Cadena equivalences all fall naturally within this setting, and Blackwell's theorem",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
       "title": "Nano Banana 3 brings precise creative control to your images",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
       "publishedAt": "2026-12-08T14:20:38.000Z",
@@ -550,6 +647,19 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "url": "https://arxiv.org/abs/2612.12957v1",
+      "publishedAt": "2026-12-08T11:18:05.000Z",
+      "summary": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference",
+        "topic-rl"
       ]
     },
     {
@@ -563,18 +673,6 @@
       "topics": [
         "topic-gpus",
         "topic-disagg"
-      ]
-    },
-    {
-      "title": "A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs",
-      "url": "https://arxiv.org/abs/2612.12722v1",
-      "publishedAt": "2026-12-08T08:24:06.000Z",
-      "summary": "Grouped-query attention (GQA) reduces LLM KV-cache overhead via KV-head sharing, but conventional head-centric sparse-attention accelerators underutilize cross-head data reuse. We propose THiS: a tile-based hierarchical sparse GQA algorithm",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
       ]
     },
     {
@@ -602,43 +700,6 @@
       ]
     },
     {
-      "title": "Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations",
-      "url": "https://arxiv.org/abs/2612.12468v1",
-      "publishedAt": "2026-12-08T04:48:16.000Z",
-      "summary": "Components of large language model (LLM) systems that should compute the same function do not: a training engine that rescores reinforcement learning (RL) rollouts gets different log-probabilities than the inference engine that generated th",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers",
-      "url": "https://arxiv.org/abs/2612.12433v1",
-      "publishedAt": "2026-12-08T03:55:31.000Z",
-      "summary": "Looped Transformers scale test-time compute by reusing a weight-shared block, yet refreshing all context keys and values every loop costs $O(Tn^2)$ attention operations and scales autoregressive KV memory by $T$. Caching keys and values onc",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation",
-      "url": "https://arxiv.org/abs/2612.12344v1",
-      "publishedAt": "2026-12-08T02:30:36.000Z",
-      "summary": "Joint audio-video diffusion transformers have achieved remarkable generation quality, but they suffer from high computational costs. In particular, attention consumes 66% of the denoising time in MiniMax-H3. Since video tokens form over 98%",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
       "title": "Post-quantum SSH on the Hub",
       "url": "https://huggingface.co/blog/ssh-post-quantum",
       "publishedAt": "2026-12-08T00:00:00.000Z",
@@ -660,44 +721,6 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100",
-      "url": "https://arxiv.org/abs/2612.12081v1",
-      "publishedAt": "2026-12-07T21:04:35.000Z",
-      "summary": "Sparse weight matrices can reduce the cost of a transformer's MLP, which holds most of the model's weights. However, a dense kernel still stores, reads, and multiplies every zero, so a sparse model runs no faster than the dense original. We",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-kernels",
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "Three Million Models Are Not Three Million Compilation Problems",
-      "url": "https://arxiv.org/abs/2612.12042v1",
-      "publishedAt": "2026-12-07T20:27:52.000Z",
-      "summary": "Public model repositories now host millions of machine learning models, spanning sub-billion to trillion-parameter systems. Examining the decoder-only LLM subset of this model universe through the lens of the compilation problem, we show th",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Making Sense of NCCL: An Operational Semantics for NVIDIA's Collective Communications Library",
-      "url": "https://arxiv.org/abs/2612.12035v1",
-      "publishedAt": "2026-12-07T20:24:30.000Z",
-      "summary": "The NVIDIA Collective Communications Library (NCCL) provides communication between GPUs and is the backend preferred by machine learning frameworks for distributed training when NVIDIA hardware is available. Despite its widespread use, its ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-distributed"
       ]
     },
     {
@@ -885,30 +908,6 @@
       ]
     },
     {
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "publishedAt": "2026-12-03T05:01:31.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "People spot AI-generated images from recent models 54% of the time, close to chance",
       "url": "https://epoch.ai/data-insights/ai-image-detection-accuracy",
       "publishedAt": "2026-12-03T00:00:00.000Z",
@@ -939,18 +938,6 @@
       "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier publish",
       "sourceId": "meta-eng",
       "sourceName": "Engineering at Meta",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "publishedAt": "2026-12-02T15:06:47.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
       "kind": "lab",
       "topics": [
         "topic-frameworks"
