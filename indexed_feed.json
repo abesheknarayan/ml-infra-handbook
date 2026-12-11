@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-11T01:03:47.277Z",
+  "lastSyncedAt": "2026-12-11T17:37:05.085Z",
   "totalItems": 119,
   "sources": [
     {
@@ -270,10 +270,34 @@
   ],
   "items": [
     {
-      "title": "ciflow/trunk/207678: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F207678",
-      "publishedAt": "2026-12-11T00:46:44.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "publishedAt": "2026-12-11T14:59:34.000Z",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Advice for new people in ML",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "publishedAt": "2026-12-11T14:29:50.000Z",
+      "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+      "sourceId": "interconnects",
+      "sourceName": "Nathan Lambert",
+      "kind": "engineer",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797004234",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797004234",
+      "publishedAt": "2026-12-11T11:37:49.000Z",
+      "summary": "[Test][XPU] Give each wrap_inductor_compiled_regions test its own ind…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -282,10 +306,10 @@
       ]
     },
     {
-      "title": "ciflow/trunk/207623: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F207623",
-      "publishedAt": "2026-12-11T00:46:33.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "viable/strict/1796999139: [XPU] Re-enable test_stream_event_nogil (#203679)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796999139",
+      "publishedAt": "2026-12-11T09:57:43.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes intel/torch-xpu-ops#5402 BC-breaking? No Summary (human written only) Re-enable TestMultiGPUDeviceXPU.test_stream_event_nogil in test/test_multigpu.py by removing its @skipXPUIf decorator now that",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -294,10 +318,10 @@
       ]
     },
     {
-      "title": "ciflow/trunk/207622: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F207622",
-      "publishedAt": "2026-12-11T00:46:22.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "viable/strict/1796993669",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796993669",
+      "publishedAt": "2026-12-11T09:04:53.000Z",
+      "summary": "[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -306,10 +330,22 @@
       ]
     },
     {
-      "title": "ciflow/trunk/209097: Keep a ROCm LU batch of 2 at 512 and above on the hipSOLVER loop.",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F209097",
-      "publishedAt": "2026-12-11T00:42:42.000Z",
-      "summary": "Batched hipBLAS is slower for that case on MI350. A square batch of 3 or more still uses batched hipBLAS. Co-authored-by: Cursor cursoragent@cursor.com",
+      "title": "viable/strict/1796986259: [test] Respect the CUDA memory fraction in range factory tests (#209114)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796986259",
+      "publishedAt": "2026-12-11T06:45:26.000Z",
+      "summary": "on some platforms with unified memory such as orin, spark, thor, etc., it's common to run/test with a per-process memory fraction limit, so we should respect this limit rather than assuming all memory is available for large tensor tests aut",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "viable/strict/1796984650",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796984650",
+      "publishedAt": "2026-12-11T06:15:07.000Z",
+      "summary": "[xpu][fix] Use autotune for the _persistent_inner_config instead of…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -318,10 +354,22 @@
       ]
     },
     {
-      "title": "ciflow/trunk/209108: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F209108",
-      "publishedAt": "2026-12-11T00:26:50.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "viable/strict/1796982652: Add opt-in opcheck for symbolic Meta-kernel guards (#205148)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796982652",
+      "publishedAt": "2026-12-11T05:48:09.000Z",
+      "summary": "[Updated] Fixes #156622 by adding an opt-in opcheck for shape guards in explicit Meta/Fake kernels. Added test_symbolic_faketensor for guard-free symbolic Tensor-size validation. Kept it limited to explicit Meta/Fake kernels; built-in and c",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "viable/strict/1796981135",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796981135",
+      "publishedAt": "2026-12-11T05:00:15.000Z",
+      "summary": "[DSD] Fix set_optimizer_state_dict with full_state_dict for stateless…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -330,27 +378,39 @@
       ]
     },
     {
-      "title": "trunk/42170e08381a5741bf31e59209cbbce0fd3f737b: [CI] Use the triage App for remaining issue-triage reads (#209083)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F42170e08381a5741bf31e59209cbbce0fd3f737b",
-      "publishedAt": "2026-12-11T00:23:32.000Z",
-      "summary": "Move more API calls to the readonly triage app to appease rate limits with GitHub. This one is a bit branchy because the issue triage apply does both read and write and the app is only read, so we have to thread through the token only for r",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "ciflow/xpu-distributed/196948: Let oneCCL see the Xe Link fabric and print XPU topology/health",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu-distributed%2F196948",
-      "publishedAt": "2026-12-11T00:04:07.000Z",
-      "summary": "Install libnl-genl-3-200, run distributed containers with --network host, and log xpu-smi topology/health and iaf devices.",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
       "topics": [
-        "topic-distributed"
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-orchestration"
       ]
     },
     {
@@ -547,30 +607,6 @@
       ]
     },
     {
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "publishedAt": "2026-12-09T19:14:53.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
       "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
       "publishedAt": "2026-12-09T18:09:51.000Z",
@@ -600,18 +636,6 @@
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "publishedAt": "2026-12-09T16:00:00.000Z",
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "publishedAt": "2026-12-09T09:00:00.000Z",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
@@ -954,18 +978,6 @@
       ]
     },
     {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "publishedAt": "2026-11-23T16:59:40.000Z",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "kind": "lab",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
       "title": "v0.34.0",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
       "publishedAt": "2026-11-18T21:02:33.000Z",
@@ -1127,18 +1139,6 @@
       "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
       "publishedAt": "2026-10-30T17:36:56.000Z",
       "summary": "Last week coined the term &#8220;Black October&#8220; after an onslaught of critical vulnerability disclosures, including PHP2Shell and a long-standing GitLab bug, signified the moment when the cyber risks of AI models started to materializ",
-      "sourceId": "interconnects",
-      "sourceName": "Nathan Lambert",
-      "kind": "engineer",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Artificial Analysis v5 and the benchmarker's dilemma",
-      "url": "https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers",
-      "publishedAt": "2026-10-28T12:58:39.000Z",
-      "summary": "A sort of review of the benchmarking industry and what's missing.",
       "sourceId": "interconnects",
       "sourceName": "Nathan Lambert",
       "kind": "engineer",
