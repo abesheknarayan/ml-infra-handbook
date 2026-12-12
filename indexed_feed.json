@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-11T17:37:05.085Z",
-  "totalItems": 119,
+  "lastSyncedAt": "2026-12-12T09:09:28.802Z",
+  "totalItems": 126,
   "sources": [
     {
       "id": "deepmind",
@@ -206,9 +206,8 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "error",
-      "error": "This operation was aborted",
-      "count": 0
+      "status": "ok",
+      "count": 7
     }
   ],
   "emergingParadigms": [
@@ -229,6 +228,20 @@
           "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-08-20T04:56:35.000Z"
+        }
+      ]
+    },
+    {
+      "id": "paradigm-sub4bit",
+      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
+      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
+      "signalCount": 1,
+      "items": [
+        {
+          "title": "viable/strict/1797062059",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797062059",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-12T03:04:07.000Z"
         }
       ]
     },
@@ -254,13 +267,6 @@
       "items": []
     },
     {
-      "id": "paradigm-sub4bit",
-      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
-      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
-      "signalCount": 0,
-      "items": []
-    },
-    {
       "id": "paradigm-non-ar",
       "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
       "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
@@ -269,6 +275,141 @@
     }
   ],
   "items": [
+    {
+      "title": "viable/strict/1797065649: [torchtitan hash update] update the pinned torchtitan hash (#209296)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797065649",
+      "publishedAt": "2026-12-12T04:48:05.000Z",
+      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #209296 Approved by: https://github.com/pytorchbot",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797062059",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797062059",
+      "publishedAt": "2026-12-12T03:04:07.000Z",
+      "summary": "[DCP] Report GPT-OSS MXFP4 _blocks as target_dtype in QuantizedHuggin…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-quantization"
+      ]
+    },
+    {
+      "title": "viable/strict/1797060271",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797060271",
+      "publishedAt": "2026-12-12T02:58:51.000Z",
+      "summary": "[FSDP] Keep frozen param grads as None in `_use_unsharded_grad_view…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "viable/strict/1797058917: [inductor] Keep split scans out of combo kernels (#209124) (#209124)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797058917",
+      "publishedAt": "2026-12-12T02:11:59.000Z",
+      "summary": "Summary: With combo_kernels on, a large 1-D scan such as cumsum that Inductor lowers to a split scan (many blocks, TritonSplitScanKernel ) could be grouped into a combo kernel. Combo kernels build every sub-kernel, including one-node partit",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels",
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797057560",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797057560",
+      "publishedAt": "2026-12-12T01:44:43.000Z",
+      "summary": "[FSDP2] Add opt-in allocation of sharded gradients and reduce-scatter…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797054684: [Transport] Add prepared batches to NIXL (#207661)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797054684",
+      "publishedAt": "2026-12-12T01:27:34.000Z",
+      "summary": "Signed-off-by: thisisatharva-rh akshirsa@redhat.com Summary Adds prepare_write_batch / prepare_read_batch and the opaque Batch handle to Transport , letting callers validate a batch once and pass the handle repeatedly to write_batch / read_",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797053216: [aotautograd] Keep effect tokens in synthetic-base metadata (#208707)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797053216",
+      "publishedAt": "2026-12-12T01:09:38.000Z",
+      "summary": "Linked issue or supporting maintainer Part of #178680 BC-breaking? No Summary (human written only) Fixes \"expected 0 forward output tokens, got 1\" when a training graph builds a synthetic base for aliased mutated inputs and also runs an eff",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "publishedAt": "2026-12-11T22:35:56.000Z",
+      "summary": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "CoreWeave AI data centers: Our commitments",
+      "url": "https://wf.coreweave.com/blog/coreweave-ai-data-center-commitments",
+      "publishedAt": "2026-12-11T22:10:25.000Z",
+      "summary": "Discover CoreWeave’s commitment to responsible AI data center development, from protecting local resources and funding grid upgrades to creating jobs and supporting communities.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Our Top 5 Benchmark Results of 2026, Co-engineered with NVIDIA and Dell",
+      "url": "https://wf.coreweave.com/blog/our-top-5-benchmark-results-of-2026-co-engineered-with-nvidia-and-dell",
+      "publishedAt": "2026-12-11T17:51:42.000Z",
+      "summary": "Leading MLPerf®, Artificial Analysis, and ClusterMAXTM results show how CoreWeave, NVIDIA, and Dell turn each GPU generation into faster training and lower-cost inference.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus",
+        "topic-inference",
+        "topic-orchestration"
+      ]
+    },
     {
       "title": "Easing power grid congestion",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
@@ -294,96 +435,24 @@
       ]
     },
     {
-      "title": "viable/strict/1797004234",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797004234",
-      "publishedAt": "2026-12-11T11:37:49.000Z",
-      "summary": "[Test][XPU] Give each wrap_inductor_compiled_regions test its own ind…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796999139: [XPU] Re-enable test_stream_event_nogil (#203679)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796999139",
-      "publishedAt": "2026-12-11T09:57:43.000Z",
-      "summary": "Linked issue or supporting maintainer Fixes intel/torch-xpu-ops#5402 BC-breaking? No Summary (human written only) Re-enable TestMultiGPUDeviceXPU.test_stream_event_nogil in test/test_multigpu.py by removing its @skipXPUIf decorator now that",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796993669",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796993669",
-      "publishedAt": "2026-12-11T09:04:53.000Z",
-      "summary": "[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796986259: [test] Respect the CUDA memory fraction in range factory tests (#209114)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796986259",
-      "publishedAt": "2026-12-11T06:45:26.000Z",
-      "summary": "on some platforms with unified memory such as orin, spark, thor, etc., it's common to run/test with a per-process memory fraction limit, so we should respect this limit rather than assuming all memory is available for large tensor tests aut",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "viable/strict/1796984650",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796984650",
-      "publishedAt": "2026-12-11T06:15:07.000Z",
-      "summary": "[xpu][fix] Use autotune for the _persistent_inner_config instead of…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1796982652: Add opt-in opcheck for symbolic Meta-kernel guards (#205148)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796982652",
-      "publishedAt": "2026-12-11T05:48:09.000Z",
-      "summary": "[Updated] Fixes #156622 by adding an opt-in opcheck for shape guards in explicit Meta/Fake kernels. Added test_symbolic_faketensor for guard-free symbolic Tensor-size validation. Kept it limited to explicit Meta/Fake kernels; built-in and c",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels"
-      ]
-    },
-    {
-      "title": "viable/strict/1796981135",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796981135",
-      "publishedAt": "2026-12-11T05:00:15.000Z",
-      "summary": "[DSD] Fix set_optimizer_state_dict with full_state_dict for stateless…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Anthropic’s life sciences job postings have grown 6× since March",
+      "url": "https://epoch.ai/data-insights/anthropic-life-sciences-hiring",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "Anthropic’s open roles in life sciences, healthcare, and biosecurity more than tripled from March to December 2026, led by life sciences, passing OpenAI’s.",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI Institute",
       "kind": "lab",
       "topics": [
         "topic-frameworks"
@@ -487,6 +556,55 @@
       ]
     },
     {
+      "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+      "url": "https://arxiv.org/abs/2612.17084v1",
+      "publishedAt": "2026-12-10T16:52:27.000Z",
+      "summary": "A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields (SGF), a training-fr",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+      "url": "https://arxiv.org/abs/2612.17080v1",
+      "publishedAt": "2026-12-10T16:51:39.000Z",
+      "summary": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit mul",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+      "url": "https://arxiv.org/abs/2612.16993v1",
+      "publishedAt": "2026-12-10T16:03:00.000Z",
+      "summary": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the syst",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-distributed",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+      "url": "https://arxiv.org/abs/2612.16914v1",
+      "publishedAt": "2026-12-10T15:18:43.000Z",
+      "summary": "Optimizing live distributed AI systems end to end is substantially harder than synthesizing standalone kernels: shared infrastructure drifts, single-run benchmarks are noisy, and faster patches can silently violate numerical or service cont",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
+    {
       "title": "Training the next Olmo with Google Cloud TPUs",
       "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "publishedAt": "2026-12-10T15:05:52.000Z",
@@ -532,6 +650,42 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Orbit-Averaged Gradients for Neuro-Symbolic Learning under Reward Symmetry",
+      "url": "https://arxiv.org/abs/2612.16741v1",
+      "publishedAt": "2026-12-10T13:19:06.000Z",
+      "summary": "We study neuro-symbolic learning with a neural perceptor, a fixed symbolic program, and task labels as the only training supervision. Sampled concept assignments approximate label-likelihood gradients when summing over all assignments is in",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Marc: Compressing Residuals While Preserving Weighted Residual Energy",
+      "url": "https://arxiv.org/abs/2612.16710v1",
+      "publishedAt": "2026-12-10T13:05:09.000Z",
+      "summary": "AdamW stores full-resolution first and second moments for every parameter, creating a major memory bottleneck at scale. Factorized optimizers shrink this footprint by compressing the entire second moment, but discard fine-grained coordinate",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking",
+      "url": "https://arxiv.org/abs/2612.16618v1",
+      "publishedAt": "2026-12-10T12:05:47.000Z",
+      "summary": "Multi-hop question answering requires large language models (LLMs) to combine evidence distributed across long contexts. Existing approaches face an accuracy-efficiency dilemma. (1) Efficient static rerankers often yield lower QA accuracy b",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-distributed"
       ]
     },
     {
@@ -632,18 +786,6 @@
       ]
     },
     {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "publishedAt": "2026-12-09T16:00:00.000Z",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Engineered for Agentic AI: NVIDIA HGX B300 on CoreWeave Cloud",
       "url": "https://wf.coreweave.com/blog/engineered-for-agentic-ai-nvidia-hgx-b300-on-coreweave-cloud",
       "publishedAt": "2026-12-08T19:05:03.000Z",
@@ -668,20 +810,6 @@
       ]
     },
     {
-      "title": "Our Top 5 Benchmark Results of 2026, Co-engineered with NVIDIA and Dell",
-      "url": "https://wf.coreweave.com/blog/our-top-5-benchmark-results-of-2026-co-engineered-with-nvidia-and-dell",
-      "publishedAt": "2026-12-08T18:50:49.000Z",
-      "summary": "Leading MLPerf®, Artificial Analysis, and ClusterMAXTM results show how CoreWeave, NVIDIA, and Dell turn each GPU generation into faster training and lower-cost inference.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-inference",
-        "topic-orchestration"
-      ]
-    },
-    {
       "title": "CoreWeave Zero Trust AI Framework: Your Model. Your Data. Your Trust.",
       "url": "https://wf.coreweave.com/blog/coreweave-zero-trust-ai-framework-your-model-your-data-your-trust",
       "publishedAt": "2026-12-08T18:50:49.000Z",
@@ -692,18 +820,6 @@
       "topics": [
         "topic-distributed",
         "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Agentic workflows in production: Mechanisms, trade-offs, costs and design patterns",
-      "url": "https://wf.coreweave.com/blog/agentic-workflows-in-production-mechanisms-trade-offs-costs-and-design-patterns",
-      "publishedAt": "2026-12-08T18:50:49.000Z",
-      "summary": "Explore how production agentic workflows are designed, orchestrated, evaluated, and governed, with practical guidance on patterns, trade-offs, costs, and failure modes.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -740,20 +856,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
-      "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
-      "publishedAt": "2026-12-08T15:33:42.000Z",
-      "summary": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-inference",
-        "topic-rl"
       ]
     },
     {
@@ -1043,18 +1145,6 @@
       "url": "https://epoch.ai/data-insights/anthropic-openai-compute-spend-growth",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "summary": "Anthropic spent nearly $10 billion on compute and infrastructure in the third quarter of 2026, or close to $40 billion on an annualized basis, up from just $433 million in 2023.",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI Institute",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "How good are Fable 5.2 and GPT-6.2 Astra at real work?",
-      "url": "https://epoch.ai/publications/how-good-are-fable-5-2-and-gpt-6-2-astra-at-real-work",
-      "publishedAt": "2026-11-17T00:00:00.000Z",
-      "summary": "We tested Fable 5.2, GPT-6.2 Astra, and four other models on real Epoch work tasks. None met our employee standard, including the two that top our ECI.",
       "sourceId": "epoch-ai",
       "sourceName": "Epoch AI Institute",
       "kind": "lab",
