@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-12T09:09:28.802Z",
+  "lastSyncedAt": "2026-12-13T01:47:52.598Z",
   "totalItems": 126,
   "sources": [
     {
@@ -215,33 +215,37 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 2,
+      "signalCount": 5,
       "items": [
+        {
+          "title": "trunk/508f8cc04012948c0637956bb7ea7f994f1f0017",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F508f8cc04012948c0637956bb7ea7f994f1f0017",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-13T00:46:45.000Z"
+        },
+        {
+          "title": "trunk/10c6af0a259a806c2b7ebc214572dd77af4c45a9",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F10c6af0a259a806c2b7ebc214572dd77af4c45a9",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-13T00:46:45.000Z"
+        },
+        {
+          "title": "trunk/3fe7d26ad03c723fa0a27629050cbb46d4861063",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3fe7d26ad03c723fa0a27629050cbb46d4861063",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-13T00:46:45.000Z"
+        },
+        {
+          "title": "trunk/d27efb148d4a0af3100a93123f6da3f2919ec202",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fd27efb148d4a0af3100a93123f6da3f2919ec202",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-13T00:46:45.000Z"
+        },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-09-16T17:38:01.000Z"
-        },
-        {
-          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
-          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-08-20T04:56:35.000Z"
-        }
-      ]
-    },
-    {
-      "id": "paradigm-sub4bit",
-      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
-      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "viable/strict/1797062059",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797062059",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-12T03:04:07.000Z"
         }
       ]
     },
@@ -267,6 +271,13 @@
       "items": []
     },
     {
+      "id": "paradigm-sub4bit",
+      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
+      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
+      "signalCount": 0,
+      "items": []
+    },
+    {
       "id": "paradigm-non-ar",
       "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
       "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
@@ -276,10 +287,74 @@
   ],
   "items": [
     {
-      "title": "viable/strict/1797065649: [torchtitan hash update] update the pinned torchtitan hash (#209296)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797065649",
-      "publishedAt": "2026-12-12T04:48:05.000Z",
-      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #209296 Approved by: https://github.com/pytorchbot",
+      "title": "trunk/508f8cc04012948c0637956bb7ea7f994f1f0017",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F508f8cc04012948c0637956bb7ea7f994f1f0017",
+      "publishedAt": "2026-12-13T00:46:45.000Z",
+      "summary": "[dynamo] Replay user-defined container contents through one template …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/10c6af0a259a806c2b7ebc214572dd77af4c45a9",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F10c6af0a259a806c2b7ebc214572dd77af4c45a9",
+      "publishedAt": "2026-12-13T00:46:45.000Z",
+      "summary": "[dynamo] Record a traced source for every read served from the side e…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/3fe7d26ad03c723fa0a27629050cbb46d4861063",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3fe7d26ad03c723fa0a27629050cbb46d4861063",
+      "publishedAt": "2026-12-13T00:46:45.000Z",
+      "summary": "[dynamo] Split guard manager construction into root and chained sourc…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/d27efb148d4a0af3100a93123f6da3f2919ec202",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fd27efb148d4a0af3100a93123f6da3f2919ec202",
+      "publishedAt": "2026-12-13T00:46:45.000Z",
+      "summary": "[dynamo] Derive whether a set mutation replay must clear the set ( #20 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/203998",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F203998",
+      "publishedAt": "2026-12-13T00:29:15.000Z",
+      "summary": "update vllm commit hash",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/209369",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F209369",
+      "publishedAt": "2026-12-13T00:29:05.000Z",
+      "summary": "update torchtitan commit hash",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -288,71 +363,10 @@
       ]
     },
     {
-      "title": "viable/strict/1797062059",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797062059",
-      "publishedAt": "2026-12-12T03:04:07.000Z",
-      "summary": "[DCP] Report GPT-OSS MXFP4 _blocks as target_dtype in QuantizedHuggin…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-quantization"
-      ]
-    },
-    {
-      "title": "viable/strict/1797060271",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797060271",
-      "publishedAt": "2026-12-12T02:58:51.000Z",
-      "summary": "[FSDP] Keep frozen param grads as None in `_use_unsharded_grad_view…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "viable/strict/1797058917: [inductor] Keep split scans out of combo kernels (#209124) (#209124)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797058917",
-      "publishedAt": "2026-12-12T02:11:59.000Z",
-      "summary": "Summary: With combo_kernels on, a large 1-D scan such as cumsum that Inductor lowers to a split scan (many blocks, TritonSplitScanKernel ) could be grouped into a combo kernel. Combo kernels build every sub-kernel, including one-node partit",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels",
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797057560",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797057560",
-      "publishedAt": "2026-12-12T01:44:43.000Z",
-      "summary": "[FSDP2] Add opt-in allocation of sharded gradients and reduce-scatter…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797054684: [Transport] Add prepared batches to NIXL (#207661)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797054684",
-      "publishedAt": "2026-12-12T01:27:34.000Z",
-      "summary": "Signed-off-by: thisisatharva-rh akshirsa@redhat.com Summary Adds prepare_write_batch / prepare_read_batch and the opaque Batch handle to Transport , letting callers validate a batch once and pass the handle repeatedly to write_batch / read_",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797053216: [aotautograd] Keep effect tokens in synthetic-base metadata (#208707)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797053216",
-      "publishedAt": "2026-12-12T01:09:38.000Z",
-      "summary": "Linked issue or supporting maintainer Part of #178680 BC-breaking? No Summary (human written only) Fixes \"expected 0 forward output tokens, got 1\" when a training graph builds a synthetic base for aliased mutated inputs and also runs an eff",
+      "title": "ciflow/torchtitan/209369",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F209369",
+      "publishedAt": "2026-12-13T00:29:05.000Z",
+      "summary": "update torchtitan commit hash",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
