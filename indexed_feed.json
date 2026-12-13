@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-13T01:47:52.598Z",
-  "totalItems": 126,
+  "lastSyncedAt": "2026-12-13T15:30:14.518Z",
+  "totalItems": 119,
   "sources": [
     {
       "id": "deepmind",
@@ -206,8 +206,9 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "This operation was aborted",
+      "count": 0
     }
   ],
   "emergingParadigms": [
@@ -215,29 +216,17 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 5,
+      "signalCount": 4,
       "items": [
+        {
+          "title": "viable/strict/1797137565",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797137565",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-13T00:46:45.000Z"
+        },
         {
           "title": "trunk/508f8cc04012948c0637956bb7ea7f994f1f0017",
           "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F508f8cc04012948c0637956bb7ea7f994f1f0017",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-13T00:46:45.000Z"
-        },
-        {
-          "title": "trunk/10c6af0a259a806c2b7ebc214572dd77af4c45a9",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F10c6af0a259a806c2b7ebc214572dd77af4c45a9",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-13T00:46:45.000Z"
-        },
-        {
-          "title": "trunk/3fe7d26ad03c723fa0a27629050cbb46d4861063",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3fe7d26ad03c723fa0a27629050cbb46d4861063",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-13T00:46:45.000Z"
-        },
-        {
-          "title": "trunk/d27efb148d4a0af3100a93123f6da3f2919ec202",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fd27efb148d4a0af3100a93123f6da3f2919ec202",
           "sourceName": "PyTorch Releases",
           "publishedAt": "2026-12-13T00:46:45.000Z"
         },
@@ -246,6 +235,12 @@
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-09-16T17:38:01.000Z"
+        },
+        {
+          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
+          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -287,8 +282,68 @@
   ],
   "items": [
     {
-      "title": "trunk/508f8cc04012948c0637956bb7ea7f994f1f0017",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F508f8cc04012948c0637956bb7ea7f994f1f0017",
+      "title": "trunk/70d21ec9d7f6084b58d2e297340998f5dd91a7f5",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70d21ec9d7f6084b58d2e297340998f5dd91a7f5",
+      "publishedAt": "2026-12-13T08:19:24.000Z",
+      "summary": "Revert \"[aotautograd] Save the caller's tensor for inputs the backwar…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797159130",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797159130",
+      "publishedAt": "2026-12-13T06:16:54.000Z",
+      "summary": "Revert \"[inductor] Rewrite GEMMs on a copied strided activation into …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797151812: [RecordFunction] Don't uncount a thread twice at thread exit (#207237)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797151812",
+      "publishedAt": "2026-12-13T04:33:46.000Z",
+      "summary": "Linked issue or supporting maintainer Part of #139500 BC-breaking? No Summary (human written only) Follow-up to #202572 's review. Once a thread's RecordFunction manager is destroyed at thread exit, a late call can no longer decrement the c",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797150512: [torchtitan hash update] update the pinned torchtitan hash (#209369)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797150512",
+      "publishedAt": "2026-12-13T04:30:11.000Z",
+      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #209369 Approved by: https://github.com/pytorchbot",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/813cc14c6e2637a0d074b065dbb2db4fbf0ba6f8: [torchtitan hash update] update the pinned torchtitan hash (#209369)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F813cc14c6e2637a0d074b065dbb2db4fbf0ba6f8",
+      "publishedAt": "2026-12-13T04:30:11.000Z",
+      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #209369 Approved by: https://github.com/pytorchbot",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797137565",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797137565",
       "publishedAt": "2026-12-13T00:46:45.000Z",
       "summary": "[dynamo] Replay user-defined container contents through one template …",
       "sourceId": "gh-pytorch",
@@ -300,78 +355,16 @@
       ]
     },
     {
-      "title": "trunk/10c6af0a259a806c2b7ebc214572dd77af4c45a9",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F10c6af0a259a806c2b7ebc214572dd77af4c45a9",
+      "title": "trunk/508f8cc04012948c0637956bb7ea7f994f1f0017",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F508f8cc04012948c0637956bb7ea7f994f1f0017",
       "publishedAt": "2026-12-13T00:46:45.000Z",
-      "summary": "[dynamo] Record a traced source for every read served from the side e…",
+      "summary": "[dynamo] Replay user-defined container contents through one template …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks",
         "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/3fe7d26ad03c723fa0a27629050cbb46d4861063",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3fe7d26ad03c723fa0a27629050cbb46d4861063",
-      "publishedAt": "2026-12-13T00:46:45.000Z",
-      "summary": "[dynamo] Split guard manager construction into root and chained sourc…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/d27efb148d4a0af3100a93123f6da3f2919ec202",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fd27efb148d4a0af3100a93123f6da3f2919ec202",
-      "publishedAt": "2026-12-13T00:46:45.000Z",
-      "summary": "[dynamo] Derive whether a set mutation replay must clear the set ( #20 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/203998",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F203998",
-      "publishedAt": "2026-12-13T00:29:15.000Z",
-      "summary": "update vllm commit hash",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/209369",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F209369",
-      "publishedAt": "2026-12-13T00:29:05.000Z",
-      "summary": "update torchtitan commit hash",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ciflow/torchtitan/209369",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F209369",
-      "publishedAt": "2026-12-13T00:29:05.000Z",
-      "summary": "update torchtitan commit hash",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -570,55 +563,6 @@
       ]
     },
     {
-      "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
-      "url": "https://arxiv.org/abs/2612.17084v1",
-      "publishedAt": "2026-12-10T16:52:27.000Z",
-      "summary": "A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields (SGF), a training-fr",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
-      "url": "https://arxiv.org/abs/2612.17080v1",
-      "publishedAt": "2026-12-10T16:51:39.000Z",
-      "summary": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit mul",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
-      "url": "https://arxiv.org/abs/2612.16993v1",
-      "publishedAt": "2026-12-10T16:03:00.000Z",
-      "summary": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the syst",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-distributed",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
-      "url": "https://arxiv.org/abs/2612.16914v1",
-      "publishedAt": "2026-12-10T15:18:43.000Z",
-      "summary": "Optimizing live distributed AI systems end to end is substantially harder than synthesizing standalone kernels: shared infrastructure drifts, single-run benchmarks are noisy, and faster patches can silently violate numerical or service cont",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-distributed"
-      ]
-    },
-    {
       "title": "Training the next Olmo with Google Cloud TPUs",
       "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "publishedAt": "2026-12-10T15:05:52.000Z",
@@ -664,42 +608,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Orbit-Averaged Gradients for Neuro-Symbolic Learning under Reward Symmetry",
-      "url": "https://arxiv.org/abs/2612.16741v1",
-      "publishedAt": "2026-12-10T13:19:06.000Z",
-      "summary": "We study neuro-symbolic learning with a neural perceptor, a fixed symbolic program, and task labels as the only training supervision. Sampled concept assignments approximate label-likelihood gradients when summing over all assignments is in",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Marc: Compressing Residuals While Preserving Weighted Residual Energy",
-      "url": "https://arxiv.org/abs/2612.16710v1",
-      "publishedAt": "2026-12-10T13:05:09.000Z",
-      "summary": "AdamW stores full-resolution first and second moments for every parameter, creating a major memory bottleneck at scale. Factorized optimizers shrink this footprint by compressing the entire second moment, but discard fine-grained coordinate",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking",
-      "url": "https://arxiv.org/abs/2612.16618v1",
-      "publishedAt": "2026-12-10T12:05:47.000Z",
-      "summary": "Multi-hop question answering requires large language models (LLMs) to combine evidence distributed across long contexts. Existing approaches face an accuracy-efficiency dilemma. (1) Efficient static rerankers often yield lower QA accuracy b",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-distributed"
       ]
     },
     {
