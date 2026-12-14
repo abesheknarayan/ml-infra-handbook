@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-13T15:30:14.518Z",
+  "lastSyncedAt": "2026-12-14T06:03:07.745Z",
   "totalItems": 119,
   "sources": [
     {
@@ -216,19 +216,25 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 4,
+      "signalCount": 5,
       "items": [
         {
-          "title": "viable/strict/1797137565",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797137565",
+          "title": "trunk/487dcb0c9a868810a80db302de5c5ae2d327065d",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F487dcb0c9a868810a80db302de5c5ae2d327065d",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-13T00:46:45.000Z"
+          "publishedAt": "2026-12-14T04:34:30.000Z"
         },
         {
-          "title": "trunk/508f8cc04012948c0637956bb7ea7f994f1f0017",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F508f8cc04012948c0637956bb7ea7f994f1f0017",
+          "title": "trunk/e9cf7725687fd0fed1c694f58764b9caaeadf41e",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fe9cf7725687fd0fed1c694f58764b9caaeadf41e",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-13T00:46:45.000Z"
+          "publishedAt": "2026-12-14T04:34:30.000Z"
+        },
+        {
+          "title": "trunk/a5b0e7e4d0ebb9ff37384c0f3e192c7ba1ef3c74",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fa5b0e7e4d0ebb9ff37384c0f3e192c7ba1ef3c74",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-14T04:34:30.000Z"
         },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
@@ -282,10 +288,22 @@
   ],
   "items": [
     {
-      "title": "trunk/70d21ec9d7f6084b58d2e297340998f5dd91a7f5",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70d21ec9d7f6084b58d2e297340998f5dd91a7f5",
-      "publishedAt": "2026-12-13T08:19:24.000Z",
-      "summary": "Revert \"[aotautograd] Save the caller's tensor for inputs the backwar…",
+      "title": "trunk/47a5c84145a588d58bef4cc8dc4684e442d00716: [ATen] Check head counts in CPU flash attention (#209066)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F47a5c84145a588d58bef4cc8dc4684e442d00716",
+      "publishedAt": "2026-12-14T05:55:07.000Z",
+      "summary": "The CPU flash attention kernels (cpu/FlashAttentionKernel.cpp) support GQA by computing repeat_factor = num_head / kv_num_head and mapping query head j to key/value head j / repeat_factor, in both forward and backward. Nothing checked that ",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "trunk/f7c61c8e2ce38effad58df1d93514cb300291dc4: [XPU] Keep host-side XPU activity types out of kCpuTypes (#196326)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Ff7c61c8e2ce38effad58df1d93514cb300291dc4",
+      "publishedAt": "2026-12-14T05:45:18.000Z",
+      "summary": "Linked issue or supporting maintainer Supported by @gujinghui BC-breaking? Yes, minor: only the default CPU set changes. A bare ProfilerActivity.CPU no longer brings xpu_runtime / xpu_driver records; they come with ProfilerActivity.XPU . Na",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -294,58 +312,10 @@
       ]
     },
     {
-      "title": "viable/strict/1797159130",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797159130",
-      "publishedAt": "2026-12-13T06:16:54.000Z",
-      "summary": "Revert \"[inductor] Rewrite GEMMs on a copied strided activation into …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797151812: [RecordFunction] Don't uncount a thread twice at thread exit (#207237)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797151812",
-      "publishedAt": "2026-12-13T04:33:46.000Z",
-      "summary": "Linked issue or supporting maintainer Part of #139500 BC-breaking? No Summary (human written only) Follow-up to #202572 's review. Once a thread's RecordFunction manager is destroyed at thread exit, a late call can no longer decrement the c",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797150512: [torchtitan hash update] update the pinned torchtitan hash (#209369)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797150512",
-      "publishedAt": "2026-12-13T04:30:11.000Z",
-      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #209369 Approved by: https://github.com/pytorchbot",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/813cc14c6e2637a0d074b065dbb2db4fbf0ba6f8: [torchtitan hash update] update the pinned torchtitan hash (#209369)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F813cc14c6e2637a0d074b065dbb2db4fbf0ba6f8",
-      "publishedAt": "2026-12-13T04:30:11.000Z",
-      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #209369 Approved by: https://github.com/pytorchbot",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797137565",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797137565",
-      "publishedAt": "2026-12-13T00:46:45.000Z",
-      "summary": "[dynamo] Replay user-defined container contents through one template …",
+      "title": "trunk/487dcb0c9a868810a80db302de5c5ae2d327065d",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F487dcb0c9a868810a80db302de5c5ae2d327065d",
+      "publishedAt": "2026-12-14T04:34:30.000Z",
+      "summary": "[dynamo] Run the dict view set operators through CPython-shaped polyf…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -355,16 +325,53 @@
       ]
     },
     {
-      "title": "trunk/508f8cc04012948c0637956bb7ea7f994f1f0017",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F508f8cc04012948c0637956bb7ea7f994f1f0017",
-      "publishedAt": "2026-12-13T00:46:45.000Z",
-      "summary": "[dynamo] Replay user-defined container contents through one template …",
+      "title": "trunk/e9cf7725687fd0fed1c694f58764b9caaeadf41e",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fe9cf7725687fd0fed1c694f58764b9caaeadf41e",
+      "publishedAt": "2026-12-14T04:34:30.000Z",
+      "summary": "[dynamo] Give each dict and set iterator tracker the CPython type it …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks",
         "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/a5b0e7e4d0ebb9ff37384c0f3e192c7ba1ef3c74",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fa5b0e7e4d0ebb9ff37384c0f3e192c7ba1ef3c74",
+      "publishedAt": "2026-12-14T04:34:30.000Z",
+      "summary": "[dynamo] Share zip and map's per-step pull and strict check, and add …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/952a058bad90596f9cc86ef611825376cd6a34a0",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F952a058bad90596f9cc86ef611825376cd6a34a0",
+      "publishedAt": "2026-12-14T03:02:41.000Z",
+      "summary": "Revert \"[xpu][Inductor][test] Stub host_side_tma_enabled in test_host…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/ea2ee65653d4711ab8850edda78af89e363e6699",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fea2ee65653d4711ab8850edda78af89e363e6699",
+      "publishedAt": "2026-12-14T02:07:35.000Z",
+      "summary": "[xpu][Inductor][test] Stub host_side_tma_enabled in test_host_tma_kee…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
       ]
     },
     {
