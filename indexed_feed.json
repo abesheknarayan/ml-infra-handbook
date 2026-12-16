@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-16T01:53:04.619Z",
+  "lastSyncedAt": "2026-12-16T13:09:38.695Z",
   "totalItems": 126,
   "sources": [
     {
@@ -215,37 +215,25 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 5,
+      "signalCount": 3,
       "items": [
         {
-          "title": "trunk/8627a593a3c20b3a2e857ef76954f27145eebf8a: [dynamo] Clear user objects after compilation (#200686)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8627a593a3c20b3a2e857ef76954f27145eebf8a",
+          "title": "viable/strict/1797412901",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797412901",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-16T00:40:45.000Z"
-        },
-        {
-          "title": "trunk/56aaa461568d2d71434064a9f776a7ebeca8715f: [dynamo] Slightly improve guard manager GIL overhead (#201572)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F56aaa461568d2d71434064a9f776a7ebeca8715f",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-16T00:40:45.000Z"
-        },
-        {
-          "title": "trunk/8f32738f82fbd3ee58ae9bb4616871698cbcbe2a: [dynamo] Reduce some minor guard overhead (#200688)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8f32738f82fbd3ee58ae9bb4616871698cbcbe2a",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-16T00:40:45.000Z"
-        },
-        {
-          "title": "trunk/8cb095a728823eb3c87dd6ca7980de14761b8da2: [dynamo] Move FX_ANNOTATION guard to C++ (#201569)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8cb095a728823eb3c87dd6ca7980de14761b8da2",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-16T00:40:45.000Z"
+          "publishedAt": "2026-12-16T05:21:52.000Z"
         },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-09-16T17:38:01.000Z"
+        },
+        {
+          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
+          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -294,10 +282,10 @@
   ],
   "items": [
     {
-      "title": "trunk/70d45e03e3544262592236c7ea9851d6a2df7dd8",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70d45e03e3544262592236c7ea9851d6a2df7dd8",
-      "publishedAt": "2026-12-16T01:36:14.000Z",
-      "summary": "[XPU] [Exception] [1/3] Expose SYCL Exceptions as torch.AcceleratorEr…",
+      "title": "viable/strict/1797425382",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797425382",
+      "publishedAt": "2026-12-16T09:02:59.000Z",
+      "summary": "[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -306,10 +294,34 @@
       ]
     },
     {
-      "title": "trunk/8627a593a3c20b3a2e857ef76954f27145eebf8a: [dynamo] Clear user objects after compilation (#200686)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8627a593a3c20b3a2e857ef76954f27145eebf8a",
-      "publishedAt": "2026-12-16T00:40:45.000Z",
-      "summary": "Dynamo's user-object table holds trace-time objects which are stale once compilation finishes. Leaving them in place makes them get snapshotted by forward graph calls for the backward pass when requires_grad=True. Clearing reduces overhead ",
+      "title": "proto-v0.7.0: vllm-proto 0.7.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+      "publishedAt": "2026-12-16T07:44:31.000Z",
+      "summary": "Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "viable/strict/1797416464: [CI] Build official Docker images without BuildKit cache (#209609)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797416464",
+      "publishedAt": "2026-12-16T06:04:52.000Z",
+      "summary": "Summary (human written only) The logic was moved here after #206951 Agent details (if applicable) Follow-up to #208685 , which skips the BuildKit cache for trusted builds of the CI and builder images because those builds share the remote Bu",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "viable/strict/1797412901",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797412901",
+      "publishedAt": "2026-12-16T05:21:52.000Z",
+      "summary": "[dynamo] Convert itertools.product's repeat argument like CPython ( #2 …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -319,67 +331,64 @@
       ]
     },
     {
-      "title": "trunk/967e9c17aafd9ef35897d47a83667cdc14521b1d: [inductor] Improve empty allocation performance (#201232)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F967e9c17aafd9ef35897d47a83667cdc14521b1d",
-      "publishedAt": "2026-12-16T00:40:45.000Z",
-      "summary": "On CUDA and XPU, only allocate a DeviceGuard if the user set a device index. Otherwise, avoid the overhead and just use the current device. On MPS, add the empty tensor fast-path all other backends use on Inductor. This includes adding a mi",
+      "title": "viable/strict/1797411030",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797411030",
+      "publishedAt": "2026-12-16T04:49:43.000Z",
+      "summary": "[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-gpus",
         "topic-frameworks"
       ]
     },
     {
-      "title": "trunk/56aaa461568d2d71434064a9f776a7ebeca8715f: [dynamo] Slightly improve guard manager GIL overhead (#201572)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F56aaa461568d2d71434064a9f776a7ebeca8715f",
-      "publishedAt": "2026-12-16T00:40:45.000Z",
-      "summary": "Only drop and reacquire GIL in cases with thread contention, avoiding the overhead otherwise. An uncontended try_lock never blocks while holding the GIL, but the original contended path still releases the GIL before waiting. Saves ~35 ns of",
+      "title": "viable/strict/1797407418",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797407418",
+      "publishedAt": "2026-12-16T03:39:50.000Z",
+      "summary": "[Inductor] Drop autotune choices that raise a Triton `CompilationErro…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/35cff6c957d7e96234c8623e2c56d7747634135b",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F35cff6c957d7e96234c8623e2c56d7747634135b",
-      "publishedAt": "2026-12-16T00:40:45.000Z",
-      "summary": "[inductor] Replace device_guard with exchangeDevice try/finally ( #201 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
+        "topic-kernels",
         "topic-frameworks"
       ]
     },
     {
-      "title": "trunk/8f32738f82fbd3ee58ae9bb4616871698cbcbe2a: [dynamo] Reduce some minor guard overhead (#200688)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8f32738f82fbd3ee58ae9bb4616871698cbcbe2a",
-      "publishedAt": "2026-12-16T00:40:45.000Z",
-      "summary": "Removes some usually-unnecessary vector allocations in TensorCheck, and fixes a use-after-free: for compressed sparse layouts, the stride ArrayRef pointed at a temporary vector. Code written with the help of Claude Opus 5.5 Pull Request res",
+      "title": "viable/strict/1797402439: flex_gemm: gate and extend grouped reductions on SM90 (#201559)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797402439",
+      "publishedAt": "2026-12-16T02:49:01.000Z",
+      "summary": "Agent note On SM90, an M-axis grouped reduction that feeds the main output with a group wider than 8 rows was silently wrong (for x = acc.view(M // 16, 16, N); x - x.amax(1, keepdim=True) , 44% of elements for amax, 94% for sum). Root cause",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-frameworks",
-        "topic-disagg"
+        "topic-rl"
       ]
     },
     {
-      "title": "trunk/8cb095a728823eb3c87dd6ca7980de14761b8da2: [dynamo] Move FX_ANNOTATION guard to C++ (#201569)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8cb095a728823eb3c87dd6ca7980de14761b8da2",
-      "publishedAt": "2026-12-16T00:40:45.000Z",
-      "summary": "This guard checked global state and was written with a lambda guard, which is an expensive call in terms of warm-cache compile overhead. Move the guard into C++, and simplify assumptions as much as possible to minimize work. Reduces evaluat",
+      "title": "viable/strict/1797400189",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797400189",
+      "publishedAt": "2026-12-16T01:39:29.000Z",
+      "summary": "[tunableop] harden compile-time GEMM routing and warn when caches hid…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-frameworks",
-        "topic-disagg"
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
       ]
     },
     {
@@ -407,10 +416,10 @@
       ]
     },
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
@@ -419,10 +428,10 @@
       ]
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
@@ -452,6 +461,31 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "FlashFix: Live Failure Recovery for Distributed Training via Node Hot-Swapping",
+      "url": "https://arxiv.org/abs/2612.24905v1",
+      "publishedAt": "2026-12-15T17:14:02.000Z",
+      "summary": "This paper presents FlashFix, a failure recovery system for large-scale training that fails over to hot standbys instead of restarting the job. Existing systems reduce the cost of either checkpointing training state or restarting the traini",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
+      "url": "https://arxiv.org/abs/2612.24831v1",
+      "publishedAt": "2026-12-15T16:35:52.000Z",
+      "summary": "Conventional key-value (KV) caches grow linearly in GPU memory with context length $T$. We introduce SpillKV, a four-tier memory architecture for hybrid recurrent-attention LLMs built on one principle: forgetting is affordable when informat",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-attention"
       ]
     },
     {
@@ -491,6 +525,54 @@
       ]
     },
     {
+      "title": "IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition",
+      "url": "https://arxiv.org/abs/2612.24572v1",
+      "publishedAt": "2026-12-15T14:37:33.000Z",
+      "summary": "Rotary positional embeddings (RoPE) encode relative positions through rotations, while additive methods such as ALiBi and FoX explicitly control how attention decays with distance. Can we unify both mechanisms through a single transformatio",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "HelixLoop: Scaling Looped Transformers with Loop Transition Blocks",
+      "url": "https://arxiv.org/abs/2612.24497v1",
+      "publishedAt": "2026-12-15T13:52:06.000Z",
+      "summary": "Looped Transformers scale effective depth by repeatedly applying a weight-shared stack. Even with Attention Residuals, uniform looping suffers diminishing returns after a few passes, with abrupt readout shifts at shared exits while complete",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM",
+      "url": "https://arxiv.org/abs/2612.24477v1",
+      "publishedAt": "2026-12-15T13:37:04.000Z",
+      "summary": "Modern applications demand a memory tier that simultaneously offers large capacity, high speed, low cost, and persistence. Intel Optane has already demonstrated the unique value of persistent memory (PMem) as storage-class memory between DR",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches",
+      "url": "https://arxiv.org/abs/2612.24377v1",
+      "publishedAt": "2026-12-15T12:26:35.000Z",
+      "summary": "Video assistants often answer multiple questions about the same video, making it useful to retain the video's key-value (KV) cache. However, a long video's cache can be nearly as large as the model itself, e.g., 14.8 GB for 1024 frames at 4",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "Can you trust Hugging Face downloads as a metric of success?",
       "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
       "publishedAt": "2026-12-15T12:02:51.000Z",
@@ -500,6 +582,18 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes",
+      "url": "https://arxiv.org/abs/2612.24258v1",
+      "publishedAt": "2026-12-15T11:21:20.000Z",
+      "summary": "We propose a highly efficient method for sequence labelling with decoder LLMs. Inspired by System-1 decision models, it uses independent probes to decide a label for each token in parallel, directly on the KV cache. It labels text up to $63",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
       ]
     },
     {
@@ -599,33 +693,6 @@
       ]
     },
     {
-      "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
-      "url": "https://arxiv.org/abs/2612.22802v1",
-      "publishedAt": "2026-12-14T17:55:25.000Z",
-      "summary": "In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serving. While architect",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-inference",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
-      "url": "https://arxiv.org/abs/2612.22714v1",
-      "publishedAt": "2026-12-14T17:14:39.000Z",
-      "summary": "Long-context LLM serving is increasingly constrained by the memory capacity and bandwidth required to store and stream the KV cache. Existing low-bit KV-cache methods often apply rotations to keys or allocate precision heuristically for eac",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-inference"
-      ]
-    },
-    {
       "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
       "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
       "publishedAt": "2026-12-14T17:00:41.000Z",
@@ -664,45 +731,6 @@
       ]
     },
     {
-      "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
-      "url": "https://arxiv.org/abs/2612.22688v1",
-      "publishedAt": "2026-12-14T16:59:20.000Z",
-      "summary": "Long-context LLM inference rapidly exhausts GPU memory capacity as the KV cache grows with sequence length. While KV cache offloading can expand GPU memory capacity using host memory (i.e., hierarchical KV caching), the host-GPU interconnec",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-attention",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "BCA: Bidirectional Causal Attention",
-      "url": "https://arxiv.org/abs/2612.22625v1",
-      "publishedAt": "2026-12-14T16:27:51.000Z",
-      "summary": "Causal attention makes generation efficient by computing each key once, from its left context, and reusing it from a frozen KV cache. But causality constrains only the query at each step, not the cache it reads: an earlier key may absorb it",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "BOLT-KV: Rethinking KV Movement in Confidential LLM Serving",
-      "url": "https://arxiv.org/abs/2612.22447v1",
-      "publishedAt": "2026-12-14T15:13:59.000Z",
-      "summary": "Large language model (LLM) serving moves key-value (KV) caches between GPU and CPU memory to support long contexts and concurrent requests. While one request's cache moves in the background, other requests rely on small CPU--GPU transfers t",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-inference"
-      ]
-    },
-    {
       "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
       "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
       "publishedAt": "2026-12-14T13:46:03.000Z",
@@ -712,44 +740,6 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving",
-      "url": "https://arxiv.org/abs/2612.22271v1",
-      "publishedAt": "2026-12-14T13:44:21.000Z",
-      "summary": "Large language model (LLM) serving deployments jointly involve scheduling, parallelism, KV cache management, and speculation, with optimal settings sensitive to workload, hardware, and HBM KV spilling. Empirical tuning demands long-term ded",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-attention",
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "When to Remember: Working-Set Scheduling for Agentic RL Rollouts",
-      "url": "https://arxiv.org/abs/2612.22039v1",
-      "publishedAt": "2026-12-14T11:40:49.000Z",
-      "summary": "Agentic reinforcement learning (RL) requires efficient rollout generation across multi-turn model and tool interactions. Synchronous rollouts advance a fixed batch of trajectories whose mean context length generally grows as execution progr",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-rl"
       ]
     },
     {
@@ -1191,19 +1181,6 @@
         "topic-kernels",
         "topic-inference",
         "topic-rl"
-      ]
-    },
-    {
-      "title": "v0.34.0",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-      "publishedAt": "2026-11-18T21:02:33.000Z",
-      "summary": "v0.34.0 1,061 commits from 412 contributors (120 new). Thank you! TL;DR 10 new models (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) Extensible KV cache is on by default: vLLM sizes the KV cache from memory actual",
-      "sourceId": "gh-vllm",
-      "sourceName": "vLLM Releases",
-      "kind": "release",
-      "topics": [
-        "topic-attention",
-        "topic-inference"
       ]
     },
     {
