@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-15T04:27:55.410Z",
+  "lastSyncedAt": "2026-12-16T01:53:04.619Z",
   "totalItems": 126,
   "sources": [
     {
@@ -215,19 +215,37 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 2,
+      "signalCount": 5,
       "items": [
+        {
+          "title": "trunk/8627a593a3c20b3a2e857ef76954f27145eebf8a: [dynamo] Clear user objects after compilation (#200686)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8627a593a3c20b3a2e857ef76954f27145eebf8a",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-16T00:40:45.000Z"
+        },
+        {
+          "title": "trunk/56aaa461568d2d71434064a9f776a7ebeca8715f: [dynamo] Slightly improve guard manager GIL overhead (#201572)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F56aaa461568d2d71434064a9f776a7ebeca8715f",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-16T00:40:45.000Z"
+        },
+        {
+          "title": "trunk/8f32738f82fbd3ee58ae9bb4616871698cbcbe2a: [dynamo] Reduce some minor guard overhead (#200688)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8f32738f82fbd3ee58ae9bb4616871698cbcbe2a",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-16T00:40:45.000Z"
+        },
+        {
+          "title": "trunk/8cb095a728823eb3c87dd6ca7980de14761b8da2: [dynamo] Move FX_ANNOTATION guard to C++ (#201569)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8cb095a728823eb3c87dd6ca7980de14761b8da2",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-16T00:40:45.000Z"
+        },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-09-16T17:38:01.000Z"
-        },
-        {
-          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
-          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -276,35 +294,10 @@
   ],
   "items": [
     {
-      "title": "trunk/176abecc41db71fb75d7dda9ff6293dc16097095",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F176abecc41db71fb75d7dda9ff6293dc16097095",
-      "publishedAt": "2026-12-15T02:02:09.000Z",
-      "summary": "[inductor] Use the fast Triton launcher for compile-on-one-rank kerne…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels",
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/32162cb1ca5054a73d817d62c784515a7d5fdba1",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F32162cb1ca5054a73d817d62c784515a7d5fdba1",
-      "publishedAt": "2026-12-15T01:43:24.000Z",
-      "summary": "[CUDA] Reduce host overhead of torch.cuda.device() and torch.device.t…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "trunk/45394f53a5f887a54af5dbf7cbf6f1f896bbbe9f: [build] Enable frame pointers on debug builds (#201103)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F45394f53a5f887a54af5dbf7cbf6f1f896bbbe9f",
-      "publishedAt": "2026-12-15T00:24:38.000Z",
-      "summary": "Assists in getting proper performance profiles at extremely minimal performance cost. Code written with the aid of Claude Opus 5.5 Pull Request resolved: #201103 Approved by: https://github.com/malfet ghstack dependencies: #208202 , #201101",
+      "title": "trunk/70d45e03e3544262592236c7ea9851d6a2df7dd8",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70d45e03e3544262592236c7ea9851d6a2df7dd8",
+      "publishedAt": "2026-12-16T01:36:14.000Z",
+      "summary": "[XPU] [Exception] [1/3] Expose SYCL Exceptions as torch.AcceleratorEr…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -313,65 +306,272 @@
       ]
     },
     {
-      "title": "trunk/07016ec52220f8696487f0abecf45d1b63f83799: Placed local_rank in test_symmetric_memory.py. (#208660)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F07016ec52220f8696487f0abecf45d1b63f83799",
-      "publishedAt": "2026-12-15T00:24:31.000Z",
-      "summary": "Device properties and device construction moved to local_rank. The rank arguments to get_buffer and get_signal_pad are still global. requires_accelerator_p2p_access only probes device pairs on the local node and runs at import time so multi",
+      "title": "trunk/8627a593a3c20b3a2e857ef76954f27145eebf8a: [dynamo] Clear user objects after compilation (#200686)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8627a593a3c20b3a2e857ef76954f27145eebf8a",
+      "publishedAt": "2026-12-16T00:40:45.000Z",
+      "summary": "Dynamo's user-object table holds trace-time objects which are stale once compilation finishes. Leaving them in place makes them get snapshotted by forward graph calls for the backward pass when requires_grad=True. Clearing reduces overhead ",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-frameworks"
+        "topic-frameworks",
+        "topic-disagg"
       ]
     },
     {
-      "title": "trunk/546b5bcc380b1bbcec764119717e8c36d771d404: Placed local_rank in test_c10d_nccl.py. (#208659)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F546b5bcc380b1bbcec764119717e8c36d771d404",
-      "publishedAt": "2026-12-15T00:24:30.000Z",
-      "summary": "Device placement moves to local_rank. gpus_for_rank was removed to favor local_rank. test_intra_node_comm_all_reduce skips when the world spans nodes. requires_single_node lands here rather than in the infra commit because this is its only ",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/74471339c7c256e84713ad3606deb2220b377cf6: [AOTI][refactor] Extract helpers for CUDA graph capture (#209250)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F74471339c7c256e84713ad3606deb2220b377cf6",
-      "publishedAt": "2026-12-15T00:22:35.000Z",
-      "summary": "Linked issue or supporting maintainer BC-breaking? No Summary (human written only) Refactoring Agent details This PR was prepared with an AI assistant. The content below is AI-generated. Extract CUDA graph manager initialization and the gen",
+      "title": "trunk/967e9c17aafd9ef35897d47a83667cdc14521b1d: [inductor] Improve empty allocation performance (#201232)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F967e9c17aafd9ef35897d47a83667cdc14521b1d",
+      "publishedAt": "2026-12-16T00:40:45.000Z",
+      "summary": "On CUDA and XPU, only allocate a DeviceGuard if the user set a device index. Otherwise, avoid the overhead and just use the current device. On MPS, add the empty tensor fast-path all other backends use on Inductor. This includes adding a mi",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
         "topic-gpus",
-        "topic-rl"
+        "topic-frameworks"
       ]
     },
     {
-      "title": "trunk/866c6fa03d0d724465776c543d0af6a9e822c36f: [AOTI] Allow model pool checkout by instance index (#209249)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F866c6fa03d0d724465776c543d0af6a9e822c36f",
-      "publishedAt": "2026-12-15T00:22:35.000Z",
-      "summary": "Linked issue or supporting maintainer BC-breaking? No Summary (human written only) Support check out one model instance by index, to be used in CUDA graph warmup capture. Agent details This PR was prepared with an AI assistant. The content ",
+      "title": "trunk/56aaa461568d2d71434064a9f776a7ebeca8715f: [dynamo] Slightly improve guard manager GIL overhead (#201572)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F56aaa461568d2d71434064a9f776a7ebeca8715f",
+      "publishedAt": "2026-12-16T00:40:45.000Z",
+      "summary": "Only drop and reacquire GIL in cases with thread contention, avoiding the overhead otherwise. An uncontended try_lock never blocks while holding the GIL, but the original contended path still releases the GIL before waiting. Saves ~35 ns of",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-gpus",
-        "topic-rl"
+        "topic-frameworks",
+        "topic-disagg"
       ]
     },
     {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "publishedAt": "2026-12-14T21:49:44.000Z",
+      "title": "trunk/35cff6c957d7e96234c8623e2c56d7747634135b",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F35cff6c957d7e96234c8623e2c56d7747634135b",
+      "publishedAt": "2026-12-16T00:40:45.000Z",
+      "summary": "[inductor] Replace device_guard with exchangeDevice try/finally ( #201 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/8f32738f82fbd3ee58ae9bb4616871698cbcbe2a: [dynamo] Reduce some minor guard overhead (#200688)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8f32738f82fbd3ee58ae9bb4616871698cbcbe2a",
+      "publishedAt": "2026-12-16T00:40:45.000Z",
+      "summary": "Removes some usually-unnecessary vector allocations in TensorCheck, and fixes a use-after-free: for compressed sparse layouts, the stride ArrayRef pointed at a temporary vector. Code written with the help of Claude Opus 5.5 Pull Request res",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/8cb095a728823eb3c87dd6ca7980de14761b8da2: [dynamo] Move FX_ANNOTATION guard to C++ (#201569)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8cb095a728823eb3c87dd6ca7980de14761b8da2",
+      "publishedAt": "2026-12-16T00:40:45.000Z",
+      "summary": "This guard checked global state and was written with a lambda guard, which is an expensive call in terms of warm-cache compile overhead. Move the guard into C++, and simplify assumptions as much as possible to minimize work. Reduces evaluat",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "summary": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
       "summary": "",
       "sourceId": "huggingface",
       "sourceName": "Hugging Face Blog",
       "kind": "lab",
       "topics": [
-        "topic-inference"
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "summary": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "publishedAt": "2026-12-15T15:13:08.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "publishedAt": "2026-12-15T12:02:51.000Z",
+      "summary": "+ a constant acceleration in local model adoption across 2026.",
+      "sourceId": "interconnects",
+      "sourceName": "Nathan Lambert",
+      "kind": "engineer",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "summary": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "v0.36.0rc0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0",
+      "publishedAt": "2026-12-15T07:03:10.000Z",
+      "summary": "[Bugfix][Rust Frontend] Keep a token-ID prompt that ends mid-characte…",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
       ]
     },
     {
@@ -399,15 +599,30 @@
       ]
     },
     {
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "publishedAt": "2026-12-14T18:00:00.000Z",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
+      "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+      "url": "https://arxiv.org/abs/2612.22802v1",
+      "publishedAt": "2026-12-14T17:55:25.000Z",
+      "summary": "In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serving. While architect",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks"
+        "topic-gpus",
+        "topic-inference",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
+      "url": "https://arxiv.org/abs/2612.22714v1",
+      "publishedAt": "2026-12-14T17:14:39.000Z",
+      "summary": "Long-context LLM serving is increasingly constrained by the memory capacity and bandwidth required to store and stream the KV cache. Existing low-bit KV-cache methods often apply rotations to keys or allocate precision heuristically for eac",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-inference"
       ]
     },
     {
@@ -449,6 +664,45 @@
       ]
     },
     {
+      "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+      "url": "https://arxiv.org/abs/2612.22688v1",
+      "publishedAt": "2026-12-14T16:59:20.000Z",
+      "summary": "Long-context LLM inference rapidly exhausts GPU memory capacity as the KV cache grows with sequence length. While KV cache offloading can expand GPU memory capacity using host memory (i.e., hierarchical KV caching), the host-GPU interconnec",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-attention",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "BCA: Bidirectional Causal Attention",
+      "url": "https://arxiv.org/abs/2612.22625v1",
+      "publishedAt": "2026-12-14T16:27:51.000Z",
+      "summary": "Causal attention makes generation efficient by computing each key once, from its left context, and reusing it from a frozen KV cache. But causality constrains only the query at each step, not the cache it reads: an earlier key may absorb it",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "BOLT-KV: Rethinking KV Movement in Confidential LLM Serving",
+      "url": "https://arxiv.org/abs/2612.22447v1",
+      "publishedAt": "2026-12-14T15:13:59.000Z",
+      "summary": "Large language model (LLM) serving moves key-value (KV) caches between GPU and CPU memory to support long contexts and concurrent requests. While one request's cache moves in the background, other requests rely on small CPU--GPU transfers t",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-inference"
+      ]
+    },
+    {
       "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
       "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
       "publishedAt": "2026-12-14T13:46:03.000Z",
@@ -458,6 +712,20 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving",
+      "url": "https://arxiv.org/abs/2612.22271v1",
+      "publishedAt": "2026-12-14T13:44:21.000Z",
+      "summary": "Large language model (LLM) serving deployments jointly involve scheduling, parallelism, KV cache management, and speculation, with optimal settings sensitive to workload, hardware, and HBM KV spilling. Empirical tuning demands long-term ded",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-attention",
+        "topic-distributed"
       ]
     },
     {
@@ -473,39 +741,15 @@
       ]
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
+      "title": "When to Remember: Working-Set Scheduling for Agentic RL Rollouts",
+      "url": "https://arxiv.org/abs/2612.22039v1",
+      "publishedAt": "2026-12-14T11:40:49.000Z",
+      "summary": "Agentic reinforcement learning (RL) requires efficient rollout generation across multi-turn model and tool interactions. Synchronous rollouts advance a fixed batch of trajectories whose mean context length generally grows as execution progr",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
+        "topic-rl"
       ]
     },
     {
@@ -542,90 +786,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model",
-      "url": "https://arxiv.org/abs/2612.20962v1",
-      "publishedAt": "2026-12-13T16:51:51.000Z",
-      "summary": "Preserving Vietnam's millennium-old Chu Nom (Han-Nom) documentary heritage requires simultaneous mastery of rare CJK Extension A-F ideographs, degraded vertical woodblock scans, bidirectional Chu Nom Quoc ngu philology, and tonal Vietnamese",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "A Single-Letter Characterization of the Broadcast Channel Capacity Region",
-      "url": "https://arxiv.org/abs/2612.20853v1",
-      "publishedAt": "2026-12-13T15:09:34.000Z",
-      "summary": "We give a single-letter characterization of the capacity region of the general two-receiver discrete memoryless broadcast channel without feedback, a problem posed by Cover in 1972. For private messages, the region is the closure of a union",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "EcoCodes: Phase-Aware, Per-Process Energy and Carbon Measurement for Machine Learning Workloads",
-      "url": "https://arxiv.org/abs/2612.20837v1",
-      "publishedAt": "2026-12-13T14:54:10.000Z",
-      "summary": "Training and serving machine learning models consumes a great deal of energy, yet developers rarely know how much of it their own job uses or where it goes. Most measurement tools report a single number for the whole machine, which mixes th",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Nörlund operators on weighted Bergman and Dirichlet-type spaces",
-      "url": "https://arxiv.org/abs/2612.20627v1",
-      "publishedAt": "2026-12-13T10:31:11.000Z",
-      "summary": "We study nonnegative Nörlund matrices acting on Taylor coefficients. For $1 -1$, every such matrix is bounded on $A^p_α$ precisely when $α+1>\\max\\{p/2,p-1\\}$. A fixed matrix is bounded on the entire Bergman scale exactly when its truncated ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "How icy-world seafloor volcanoes take shape over geological time",
-      "url": "https://arxiv.org/abs/2612.20594v1",
-      "publishedAt": "2026-12-13T09:48:18.000Z",
-      "summary": "The long-term growth and morphological evolution of silicate seafloor volcanoes on icy worlds remain poorly understood. Three coupled effects distinguish these edifices. At matched gravity and lava supply, the higher ocean pressures of Euro",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Do Linear Layers Really Remember? Disentangling Recurrent Memory from Softmax Free-Riding in Hybrid LLMs",
-      "url": "https://arxiv.org/abs/2612.20573v1",
-      "publishedAt": "2026-12-13T09:22:26.000Z",
-      "summary": "Hybrid language models interleave recurrent linear layers with few softmax layers, cutting key-value (KV) cache memory by three quarters to preserve long-context accuracy. Yet existing standard evaluations leave one question untested: wheth",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
-      "url": "https://arxiv.org/abs/2612.20507v1",
-      "publishedAt": "2026-12-13T07:23:08.000Z",
-      "summary": "Looped language models (LoopLMs) iterate a weight-shared Transformer block across multiple loop steps per token, and adaptive-depth decoding varies that depth per request or per token. Existing LLM serving systems schedule only at inter-tok",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
       ]
     },
     {
@@ -740,18 +900,6 @@
       ]
     },
     {
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "publishedAt": "2026-12-10T19:15:09.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "AI Predictions for 2027: The year ahead",
       "url": "https://wf.coreweave.com/blog/ai-predictions-for-2027-the-year-ahead",
       "publishedAt": "2026-12-10T19:13:14.000Z",
@@ -800,18 +948,6 @@
       ]
     },
     {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "publishedAt": "2026-12-10T15:05:52.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "publishedAt": "2026-12-10T13:59:25.000Z",
@@ -824,18 +960,6 @@
       ]
     },
     {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "publishedAt": "2026-12-10T09:18:08.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
       "title": "Open-weight models store 2.3× more context tokens per GB of memory per layer each year",
       "url": "https://epoch.ai/data-insights/context-cache-efficiency-open-models",
       "publishedAt": "2026-12-10T00:00:00.000Z",
@@ -845,31 +969,6 @@
       "kind": "lab",
       "topics": [
         "topic-inference"
-      ]
-    },
-    {
-      "title": "Phonon TTS now speaks 15 languages",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
-      "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
-      "publishedAt": "2026-12-09T18:09:51.000Z",
-      "summary": "The NVIDIA Collective Communications Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-distributed"
       ]
     },
     {
@@ -907,18 +1006,6 @@
       "topics": [
         "topic-distributed",
         "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
-      "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
-      "publishedAt": "2026-12-08T18:23:01.000Z",
-      "summary": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus"
       ]
     },
     {
@@ -1081,30 +1168,6 @@
       ]
     },
     {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "publishedAt": "2026-12-01T17:01:46.000Z",
-      "summary": "",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "publishedAt": "2026-12-01T16:58:29.000Z",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "My recent talks on the state of post-training & open models",
       "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
       "publishedAt": "2026-11-30T14:15:28.000Z",
@@ -1114,18 +1177,6 @@
       "kind": "engineer",
       "topics": [
         "topic-rl"
-      ]
-    },
-    {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "publishedAt": "2026-11-24T13:07:53.000Z",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -1204,18 +1255,6 @@
       ]
     },
     {
-      "title": "v0.34.0rc4",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc4",
-      "publishedAt": "2026-11-14T10:15:55.000Z",
-      "summary": "[Release][Tests] Give the #67296 warmup-gate test runner num_speculat…",
-      "sourceId": "gh-vllm",
-      "sourceName": "vLLM Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
       "url": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/",
       "publishedAt": "2026-11-11T17:00:38.000Z",
@@ -1223,18 +1262,6 @@
       "sourceId": "meta-eng",
       "sourceName": "Engineering at Meta",
       "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "How big is the open model economy today?",
-      "url": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
-      "publishedAt": "2026-11-04T16:35:44.000Z",
-      "summary": "Our first open model economy research note for paid subscribers.",
-      "sourceId": "interconnects",
-      "sourceName": "Nathan Lambert",
-      "kind": "engineer",
       "topics": [
         "topic-frameworks"
       ]
