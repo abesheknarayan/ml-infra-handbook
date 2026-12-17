@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-16T22:02:07.225Z",
-  "totalItems": 98,
+  "lastSyncedAt": "2026-12-17T04:36:21.128Z",
+  "totalItems": 119,
   "sources": [
     {
       "id": "deepmind",
@@ -174,44 +174,41 @@
       "name": "vLLM Releases",
       "kind": "release",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
-      "status": "error",
-      "error": "HTTP 403",
-      "count": 0
+      "status": "ok",
+      "count": 7
     },
     {
       "id": "gh-sglang",
       "name": "SGLang Releases",
       "kind": "release",
       "url": "https://github.com/sgl-project/sglang/releases.atom",
-      "status": "error",
-      "error": "HTTP 403",
-      "count": 0
+      "status": "ok",
+      "count": 7
     },
     {
       "id": "gh-pytorch",
       "name": "PyTorch Releases",
       "kind": "release",
       "url": "https://github.com/pytorch/pytorch/releases.atom",
-      "status": "error",
-      "error": "HTTP 403",
-      "count": 0
+      "status": "ok",
+      "count": 7
     },
     {
       "id": "gh-triton",
       "name": "Triton Releases",
       "kind": "release",
       "url": "https://github.com/triton-lang/triton/releases.atom",
-      "status": "error",
-      "error": "HTTP 403",
-      "count": 0
+      "status": "ok",
+      "count": 7
     },
     {
       "id": "arxiv-mlsys",
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "HTTP 429",
+      "count": 0
     }
   ],
   "emergingParadigms": [
@@ -219,8 +216,14 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 2,
+      "signalCount": 3,
       "items": [
+        {
+          "title": "trunk/9fee30ba2921d1a1f00ae2149fdaa4610f56c30d",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9fee30ba2921d1a1f00ae2149fdaa4610f56c30d",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-17T02:28:41.000Z"
+        },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -279,6 +282,91 @@
     }
   ],
   "items": [
+    {
+      "title": "trunk/84ffe86ff5b34ae41e67d5b2fb45f01bc6af57dc",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F84ffe86ff5b34ae41e67d5b2fb45f01bc6af57dc",
+      "publishedAt": "2026-12-17T03:50:15.000Z",
+      "summary": "[ROCm] Split batched SVD and eigh solver calls into chunks of 65535 m…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/9fee30ba2921d1a1f00ae2149fdaa4610f56c30d",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9fee30ba2921d1a1f00ae2149fdaa4610f56c30d",
+      "publishedAt": "2026-12-17T02:28:41.000Z",
+      "summary": "[dynamo] Raise CPython's TypeError for a keyword argument repeated ac…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/3255e707b882e5f7cb83545875f56a7b40d8e2af",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3255e707b882e5f7cb83545875f56a7b40d8e2af",
+      "publishedAt": "2026-12-17T02:02:27.000Z",
+      "summary": "[profiler] Export total kernel shared memory in Cuspy PFTrace ( #20987 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "trunk/77ffd2c7deafc2d3f158e7c39fd9aa98fbc7887a",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F77ffd2c7deafc2d3f158e7c39fd9aa98fbc7887a",
+      "publishedAt": "2026-12-17T01:34:58.000Z",
+      "summary": "[Testcase Refactoring] Add HardwareClassification to test_control_pla…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/02fd72db114a270bd07aec1cd31dba54c97651f0",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F02fd72db114a270bd07aec1cd31dba54c97651f0",
+      "publishedAt": "2026-12-17T01:27:21.000Z",
+      "summary": "[inductor][rocm] Share the static launcher's static-LDS check with AO…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/74dee8be1b394d2799ca178e08976c70504c1774: [CI] Bump torchtitan pin to pick up tokenizers<1.0 fix (#209976)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F74dee8be1b394d2799ca178e08976c70504c1774",
+      "publishedAt": "2026-12-17T01:10:04.000Z",
+      "summary": "Bumps .github/ci_commit_pins/torchtitan.txt from pytorch/torchtitan@ 29d2adb82 to pytorch/torchtitan@ f616b19c3 , the merge of pytorch/torchtitan#6839 . Why. torchtitan-test ( torchtitan_features_integration and torchtitan_models_integratio",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/f41d7ddd04aae83946c32988ef18f14041535d1d: Use 64-CPU GB300 runner for distributed RDMA tests (#209975)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Ff41d7ddd04aae83946c32988ef18f14041535d1d",
+      "publishedAt": "2026-12-17T00:32:17.000Z",
+      "summary": "Please open this PR as a draft and mark it ready for review once the description and code are ready to be looked at. Before submitting, please review: PR lifecycle in the contributing guide AI-Assisted Development policy Go through the foll",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
     {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -354,7 +442,7 @@
     {
       "title": "A Third Faster, Same Precision: How ZF Is Reengineering End-of-Line Testing with AI",
       "url": "https://wf.coreweave.com/blog/how-zf-is-reengineering-end-of-line-testing-with-ai",
-      "publishedAt": "2026-12-16T14:23:59.000Z",
+      "publishedAt": "2026-12-16T15:00:27.000Z",
       "summary": "See how ZF and CoreWeave’s Physical AI Field Engineering team are using AI to predict how each electric steering motor is tuned and could cut end-of-line station time by a third.",
       "sourceId": "coreweave",
       "sourceName": "CoreWeave Blog",
@@ -373,6 +461,18 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "proto-v0.7.0: vllm-proto 0.7.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+      "publishedAt": "2026-12-16T07:44:31.000Z",
+      "summary": "Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-inference"
       ]
     },
     {
@@ -397,6 +497,18 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Testing the limits of inference scaling for research mathematics",
+      "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "We scaled inference budgets in three ways — more attempts, longer trajectories, and more agents working together — to test whether math capability gains would plateau. With longer trajectories and more agents, they did not.",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI Institute",
+      "kind": "lab",
+      "topics": [
+        "topic-inference"
       ]
     },
     {
@@ -484,31 +596,6 @@
       ]
     },
     {
-      "title": "FlashFix: Live Failure Recovery for Distributed Training via Node Hot-Swapping",
-      "url": "https://arxiv.org/abs/2612.24905v1",
-      "publishedAt": "2026-12-15T17:14:02.000Z",
-      "summary": "This paper presents FlashFix, a failure recovery system for large-scale training that fails over to hot standbys instead of restarting the job. Existing systems reduce the cost of either checkpointing training state or restarting the traini",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
-      "url": "https://arxiv.org/abs/2612.24831v1",
-      "publishedAt": "2026-12-15T16:35:52.000Z",
-      "summary": "Conventional key-value (KV) caches grow linearly in GPU memory with context length $T$. We introduce SpillKV, a four-tier memory architecture for hybrid recurrent-attention LLMs built on one principle: forgetting is affordable when informat",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-attention"
-      ]
-    },
-    {
       "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
       "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
       "publishedAt": "2026-12-15T16:00:00.000Z",
@@ -545,54 +632,6 @@
       ]
     },
     {
-      "title": "IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition",
-      "url": "https://arxiv.org/abs/2612.24572v1",
-      "publishedAt": "2026-12-15T14:37:33.000Z",
-      "summary": "Rotary positional embeddings (RoPE) encode relative positions through rotations, while additive methods such as ALiBi and FoX explicitly control how attention decays with distance. Can we unify both mechanisms through a single transformatio",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "HelixLoop: Scaling Looped Transformers with Loop Transition Blocks",
-      "url": "https://arxiv.org/abs/2612.24497v1",
-      "publishedAt": "2026-12-15T13:52:06.000Z",
-      "summary": "Looped Transformers scale effective depth by repeatedly applying a weight-shared stack. Even with Attention Residuals, uniform looping suffers diminishing returns after a few passes, with abrupt readout shifts at shared exits while complete",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM",
-      "url": "https://arxiv.org/abs/2612.24477v1",
-      "publishedAt": "2026-12-15T13:37:04.000Z",
-      "summary": "Modern applications demand a memory tier that simultaneously offers large capacity, high speed, low cost, and persistence. Intel Optane has already demonstrated the unique value of persistent memory (PMem) as storage-class memory between DR",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches",
-      "url": "https://arxiv.org/abs/2612.24377v1",
-      "publishedAt": "2026-12-15T12:26:35.000Z",
-      "summary": "Video assistants often answer multiple questions about the same video, making it useful to retain the video's key-value (KV) cache. However, a long video's cache can be nearly as large as the model itself, e.g., 14.8 GB for 1024 frames at 4",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Can you trust Hugging Face downloads as a metric of success?",
       "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
       "publishedAt": "2026-12-15T12:02:51.000Z",
@@ -602,18 +641,6 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes",
-      "url": "https://arxiv.org/abs/2612.24258v1",
-      "publishedAt": "2026-12-15T11:21:20.000Z",
-      "summary": "We propose a highly efficient method for sequence labelling with decoder LLMs. Inspired by System-1 decision models, it uses independent probes to decide a label for each token in parallel, directly on the KV cache. It labels text up to $63",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
       ]
     },
     {
@@ -636,6 +663,18 @@
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "v0.36.0rc0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0",
+      "publishedAt": "2026-12-15T07:03:10.000Z",
+      "summary": "[Bugfix][Rust Frontend] Keep a token-ID prompt that ends mid-characte…",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
@@ -898,6 +937,19 @@
       ]
     },
     {
+      "title": "v0.35.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "publishedAt": "2026-12-08T11:07:57.000Z",
+      "summary": "v0.35.0 Highlights This release features 1709 commits from 571 contributors (193 new)! New models : Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark ",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus",
+        "topic-disagg"
+      ]
+    },
+    {
       "title": "RSI's human factors",
       "url": "https://www.interconnects.ai/p/rsis-human-factors",
       "publishedAt": "2026-12-07T22:01:39.000Z",
@@ -935,6 +987,31 @@
       ]
     },
     {
+      "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+      "publishedAt": "2026-12-06T19:43:58.000Z",
+      "summary": "Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-inference",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "v1.0.0",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-04T23:33:38.000Z",
+      "summary": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings tha",
+      "sourceId": "gh-sglang",
+      "sourceName": "SGLang Releases",
+      "kind": "release",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
       "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
       "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
       "publishedAt": "2026-12-04T18:56:54.000Z",
@@ -947,15 +1024,15 @@
       ]
     },
     {
-      "title": "People spot AI-generated images from recent models 54% of the time, close to chance",
-      "url": "https://epoch.ai/data-insights/ai-image-detection-accuracy",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "US adults identify AI-generated images from early Midjourney models about 71% of the time, but only 54% of the time for models released since 2025.",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI Institute",
-      "kind": "lab",
+      "title": "v0.35.0rc1",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
+      "publishedAt": "2026-12-04T17:25:36.000Z",
+      "summary": "[Dependency] Bump flashinfer-python to 0.7.6.post1 to restore SM90 AO…",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
       "topics": [
-        "topic-frameworks"
+        "topic-kernels"
       ]
     },
     {
@@ -983,6 +1060,18 @@
       ]
     },
     {
+      "title": "v0.35.0rc0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
+      "publishedAt": "2026-12-01T18:27:20.000Z",
+      "summary": "[KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
       "title": "My recent talks on the state of post-training & open models",
       "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
       "publishedAt": "2026-11-30T14:15:28.000Z",
@@ -991,6 +1080,20 @@
       "sourceName": "Nathan Lambert",
       "kind": "engineer",
       "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "v0.34.1rc0: [Perf][Qwen4Exp] Add SM100 TP=2 and TP=8 skinny GEMM plans (#69529)",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0",
+      "publishedAt": "2026-11-24T06:01:41.000Z",
+      "summary": "Signed-off-by: Johnsonms lizhaofu@gmail.com Co-authored-by: vllm-agent claw@inferact.ai",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels",
+        "topic-inference",
         "topic-rl"
       ]
     },
@@ -1014,6 +1117,18 @@
       "sourceId": "meta-eng",
       "sourceName": "Engineering at Meta",
       "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "router-v0.1.0",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/router-v0.1.0",
+      "publishedAt": "2026-11-18T00:34:15.000Z",
+      "summary": "[CI] sgl-router: Release the router image and PyPI wheel from router-…",
+      "sourceId": "gh-sglang",
+      "sourceName": "SGLang Releases",
+      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
@@ -1043,6 +1158,103 @@
       ]
     },
     {
+      "title": "v0.5.23",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.23",
+      "publishedAt": "2026-11-02T22:14:10.000Z",
+      "summary": "Highlights 1007 PRs from 257 contributors. New models Model Type Cookbook Muse Spark Open LLM / VLM link Beam-1.0 LLM / VLM link MiniMax-M3.1-Flash LLM / VLM link MiniCPM-V 4.7 LLM / VLM link Kev LLM / VLM link Cosmos3-Nano-Sim (Bimanual, T",
+      "sourceId": "gh-sglang",
+      "sourceName": "SGLang Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Triton 3.9.0 Release Notes",
+      "url": "https://github.com/triton-lang/triton/releases/tag/v3.9.0",
+      "publishedAt": "2026-10-27T18:56:41.000Z",
+      "summary": "Triton 3.9.0 Release Notes Table of Contents Dialect &amp; Frontend Backend &amp; Compiler AMD/HIP Backend NVIDIA Backend Gluon &amp; Layout Improvements Kernels &amp; Benchmarks Proton Profiling Testing &amp; CI Build &amp; Infrastructure ",
+      "sourceId": "gh-triton",
+      "sourceName": "Triton Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels",
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "v0.5.22",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.22",
+      "publishedAt": "2026-10-19T05:55:53.000Z",
+      "summary": "Highlights 950 PRs from 245 contributors. New models Model Type Cookbook Clef / Clef Flash LLM / VLM link PPLX-Decider v1 / v1.1 LLM / VLM link EmbeddingGemma 2 LLM / VLM link LLaDA2.2 LLM / VLM HunyuanImage-3.0-Instruct Diffusion link Kand",
+      "sourceId": "gh-sglang",
+      "sourceName": "SGLang Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "gfx950-tutorial-v3.1",
+      "url": "https://github.com/triton-lang/triton/releases/tag/gfx950-tutorial-v3.1",
+      "publishedAt": "2026-10-11T22:47:19.000Z",
+      "summary": "gfx950 tutorial pin v3.1: upstream main at b575c0c (PR #12229 , the …",
+      "sourceId": "gh-triton",
+      "sourceName": "Triton Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "gfx950-tutorial-v3.0",
+      "url": "https://github.com/triton-lang/triton/releases/tag/gfx950-tutorial-v3.0",
+      "publishedAt": "2026-10-10T02:40:04.000Z",
+      "summary": "gfx950 tutorial pin v3.0: upstream main at 3b0c7f0 (PR #12209 , the …",
+      "sourceId": "gh-triton",
+      "sourceName": "Triton Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "v0.5.21",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.21",
+      "publishedAt": "2026-10-02T19:42:55.000Z",
+      "summary": "Highlights 779 PRs from 227 contributors. New models Model Type Cookbook DeepSeek-V4.1 Flash LLM / VLM link GigaChat 3.5 LLM / VLM link IQuest-Q1 LLM / VLM link MiMo-V2.6 / MiMo-V2.6-Pro LLM / VLM link Ling-3.0-flash-VL LLM / VLM link Diffu",
+      "sourceId": "gh-sglang",
+      "sourceName": "SGLang Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "gfx950-tutorial-v2.3",
+      "url": "https://github.com/triton-lang/triton/releases/tag/gfx950-tutorial-v2.3",
+      "publishedAt": "2026-09-29T05:22:03.000Z",
+      "summary": "Upstream triton main at d19d4ca (Revert \"[AMD][GFX9] Enable amdgpu-use-amdgpu-trackers LLVM flag\", #11763 ). Plain upstream: nothing is carried on top. What the gfx950 tutorial relies on at this commit: [LLVM] Always set the target machine ",
+      "sourceId": "gh-triton",
+      "sourceName": "Triton Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "gfx950-tutorial-v2.2",
+      "url": "https://github.com/triton-lang/triton/releases/tag/gfx950-tutorial-v2.2",
+      "publishedAt": "2026-09-26T05:15:03.000Z",
+      "summary": "Upstream triton main at 01c5d2a ([AMD][gfx950][Gluon] Add cd_regclass to mfma and mfma_scaled, #11792 ) plus two upstream PRs that are in review. No fork-only feature is carried any more. [LLVM] Always set the target machine when arch is sp",
+      "sourceId": "gh-triton",
+      "sourceName": "Triton Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
       "title": "dlab Open Source Week: Frontier AI on Your Own Hardware",
       "url": "https://timdettmers.com/2026/09/21/dlab-open-source-week/",
       "publishedAt": "2026-09-21T14:23:46.000Z",
@@ -1051,6 +1263,55 @@
       "sourceName": "Tim Dettmers",
       "kind": "engineer",
       "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "v0.5.20",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.20",
+      "publishedAt": "2026-09-18T22:41:33.000Z",
+      "summary": "Highlights 713 PRs from 237 contributors. New models in this release (see the cookbook for all supported models): Model Type PRs Cookbook GLM-5.3-Flash Autoregressive #36507 , #38621 link Hy4-Preview Autoregressive #36805 link Qwen3.8-Flash",
+      "sourceId": "gh-sglang",
+      "sourceName": "SGLang Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "v0.5.19",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.19",
+      "publishedAt": "2026-09-05T02:27:42.000Z",
+      "summary": "Highlights 786 PRs from 214 contributors. New models in this release (see the cookbook for all supported models): Model Type PRs Cookbook Qwen3.8 (2.4T-A95B) Autoregressive #35758 ⭐ link Qwen3.8-27B Autoregressive #34859 link dots3.note Aut",
+      "sourceId": "gh-sglang",
+      "sourceName": "SGLang Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "gfx950-tutorial-v2.1",
+      "url": "https://github.com/triton-lang/triton/releases/tag/gfx950-tutorial-v2.1",
+      "publishedAt": "2026-08-31T03:20:09.000Z",
+      "summary": "Rebases the tutorial pin onto current upstream triton main ( c349ce5 ), 340 commits ahead of the v1.1/v2.0 fork point. Two commits are carried; the warp-pipeline barrier commit from v2.0 is deliberately dropped (see below). [AMD] gfx950 tut",
+      "sourceId": "gh-triton",
+      "sourceName": "Triton Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "Triton 3.8.0 Release Notes",
+      "url": "https://github.com/triton-lang/triton/releases/tag/v3.8.0",
+      "publishedAt": "2026-08-31T00:12:12.000Z",
+      "summary": "Triton 3.8.0 Release Notes Table of Contents Dialect &amp; Frontend Backend &amp; Compiler AMD/HIP Backend NVIDIA Backend Gluon &amp; Layout Improvements Kernels &amp; Benchmarks Proton Profiling Testing &amp; CI Build &amp; Infrastructure ",
+      "sourceId": "gh-triton",
+      "sourceName": "Triton Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels",
         "topic-frameworks"
       ]
     },
