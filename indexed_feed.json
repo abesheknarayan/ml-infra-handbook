@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-17T18:49:09.876Z",
+  "lastSyncedAt": "2026-12-17T23:20:00.194Z",
   "totalItems": 126,
   "sources": [
     {
@@ -283,6 +283,30 @@
   ],
   "items": [
     {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "publishedAt": "2026-12-17T22:51:03.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "publishedAt": "2026-12-17T19:24:18.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
       "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
       "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
       "publishedAt": "2026-12-17T18:00:00.000Z",
@@ -307,6 +331,19 @@
       ]
     },
     {
+      "title": "viable/strict/1797546063: [cmake] Fix compiler launcher variables in nccl_ep.cmake (#209339)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797546063",
+      "publishedAt": "2026-12-17T17:45:54.000Z",
+      "summary": "Hi! I tried to rebuild pytorch today on my laptop, and hit an error because of a recent change in nccl_ep.cmake , introduced in #207248 . My agent found a fix with which I agree. BC-breaking? No. Summary (human written only) Basically, the ",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-rl"
+      ]
+    },
+    {
       "title": "Flexible Floating Point Precision and Analysis in CCCL",
       "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
       "publishedAt": "2026-12-17T17:39:15.000Z",
@@ -314,6 +351,18 @@
       "sourceId": "nvidia",
       "sourceName": "NVIDIA Tech Blog",
       "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797542402: [PT2] Reuse symbolic expression proxies for tensor metadata (#208491)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797542402",
+      "publishedAt": "2026-12-17T17:00:21.000Z",
+      "summary": "Summary: Equivalent symbolic tensor metadata can have different SymNode identities. Registering a fresh metadata node currently replaces the expression fallback with a new tensor dependency even when a proxy for that expression already exis",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
@@ -364,6 +413,18 @@
       "kind": "lab",
       "topics": [
         "topic-inference"
+      ]
+    },
+    {
+      "title": "viable/strict/1797537021",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797537021",
+      "publishedAt": "2026-12-17T15:58:20.000Z",
+      "summary": "Revert \"[inductor][rocm] Share the static launcher's static-LDS check…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
       ]
     },
     {
@@ -418,48 +479,24 @@
       ]
     },
     {
-      "title": "viable/strict/1797515395",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797515395",
-      "publishedAt": "2026-12-17T09:43:54.000Z",
-      "summary": "[CI] Add GB300 distributed tests (4 shards) to the unstable workflow …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "viable/strict/1797506432: [XPU] Re-enable Intel SYCL-TLA Inductor UT (#204028)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797506432",
-      "publishedAt": "2026-12-17T07:16:10.000Z",
-      "summary": "Pull Request resolved: #204028 Approved by: https://github.com/EikanWang , https://github.com/jansel",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797502841: [CI] Name the GB300 smoke test config smoke_gb300 (#209997)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797502841",
-      "publishedAt": "2026-12-17T06:04:37.000Z",
-      "summary": "The GB300 smoke jobs in trunk.yml and test-gb300.yml run on nv-l-arm64grace-16-200-gb300 but used config \"smoke_b200\", so they showed up as smoke_b200 even though they run on GB300. Add smoke_gb300 as an alias that runs the same test_python",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human",
+      "url": "https://epoch.ai/data-insights/slay-the-spire-2-dread-mode",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "GPT-6.3 Astra wins 17% of Dread Mode runs, against 35% for the best human player we found and 6.1% for a broader human sample. We break down AI and human play on Slay the Spire 2's hardest mode.",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI Institute",
       "kind": "lab",
       "topics": [
         "topic-frameworks"
@@ -737,12 +774,12 @@
       ]
     },
     {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "publishedAt": "2026-12-15T18:00:53.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
       "kind": "lab",
       "topics": [
         "topic-frameworks"
@@ -761,36 +798,12 @@
       ]
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "publishedAt": "2026-12-15T17:53:30.000Z",
       "summary": "",
       "sourceId": "deepmind",
       "sourceName": "Google DeepMind",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "publishedAt": "2026-12-15T15:47:52.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
       "kind": "lab",
       "topics": [
         "topic-frameworks"
@@ -1063,18 +1076,6 @@
       "topics": [
         "topic-inference",
         "topic-rl"
-      ]
-    },
-    {
-      "title": "AI can now learn from practice almost as much as humans on EBR-bench",
-      "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "On EBR-bench, Gemini 4 Neon, Gemini 4 Carbon, and Fable 5.2 are the first models to improve substantially over 10 board game playthroughs. Our breakdown of how frontier models learn from practice.",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI Institute",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
