@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-17T12:20:37.129Z",
+  "lastSyncedAt": "2026-12-17T18:49:09.876Z",
   "totalItems": 126,
   "sources": [
     {
@@ -232,20 +232,6 @@
       ]
     },
     {
-      "id": "paradigm-rl-factories",
-      "name": "Async RLVR & Sandboxed Agent Compute",
-      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-          "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
-          "sourceName": "NVIDIA Tech Blog",
-          "publishedAt": "2026-12-14T17:00:00.000Z"
-        }
-      ]
-    },
-    {
       "id": "paradigm-sub4bit",
       "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
       "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
@@ -286,9 +272,163 @@
       "description": "Training frontier models across geographically distributed clusters over standard internet links by synchronizing gradients infrequently.",
       "signalCount": 0,
       "items": []
+    },
+    {
+      "id": "paradigm-rl-factories",
+      "name": "Async RLVR & Sandboxed Agent Compute",
+      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
+      "signalCount": 0,
+      "items": []
     }
   ],
   "items": [
+    {
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "summary": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "publishedAt": "2026-12-17T17:52:43.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Flexible Floating Point Precision and Analysis in CCCL",
+      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+      "publishedAt": "2026-12-17T17:39:15.000Z",
+      "summary": "Choosing floating-point precision means balancing numerical accuracy and performance. But what if float isn’t precise enough, native double limits...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "summary": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment,...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "summary": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "viable/strict/1797529838",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797529838",
+      "publishedAt": "2026-12-17T12:55:29.000Z",
+      "summary": "[DevX] Install expecttest in nightly environments and remove redundan…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797524516: [Test][XPU] Enable pooling overflow error tests on XPU (#206802)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797524516",
+      "publishedAt": "2026-12-17T12:06:48.000Z",
+      "summary": "Linked issue or supporting maintainer Part of #185590 BC-breaking? No Summary (human written only) Remove the @skipXPUIf restriction from the following tests in test/nn/test_pooling.py so they also run on XPU: test_MaxPool3d_errors test_Max",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797522633: [inductor] Fix _sfdp_pattern_24 mixed-dtype bmm for bf16 (#208582)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797522633",
+      "publishedAt": "2026-12-17T11:37:05.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes intel/torch-xpu-ops#5711 BC-breaking? No. Summary (human written only) _sfdp_pattern_24 casts the post-softmax weights back only for torch.half . For bf16 q/k/v with an fp32 mask, check_fn re-trac",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-quantization"
+      ]
+    },
+    {
+      "title": "viable/strict/1797517260: [inductor] sdpa fusion for attention with learned sinks (#207581)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797517260",
+      "publishedAt": "2026-12-17T09:53:31.000Z",
+      "summary": "Linked issue or supporting maintainer Supported by @Isalia20 Summary (human written only) TODO: cross check why gpu and cpu pref are so different config: dtype=bfloat16 batch=1 heads=24 kv_heads=8 head_dim=128 iters=20 h100 disabled_sdp=Non",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus",
+        "topic-frameworks",
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "viable/strict/1797515395",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797515395",
+      "publishedAt": "2026-12-17T09:43:54.000Z",
+      "summary": "[CI] Add GB300 distributed tests (4 shards) to the unstable workflow …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
     {
       "title": "viable/strict/1797506432: [XPU] Re-enable Intel SYCL-TLA Inductor UT (#204028)",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797506432",
@@ -314,73 +454,36 @@
       ]
     },
     {
-      "title": "viable/strict/1797501006: [CUDA] Graphs: add rewrite_d2d_memcpys capture-end hook (#209845)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797501006",
-      "publishedAt": "2026-12-17T05:48:33.000Z",
-      "summary": "Adds an opt-in capture-end hook torch.cuda.graphs.rewrite_d2d_memcpys() that replaces intra-device 1-D device-to-device memcpy nodes in a captured CUDA graph with single-kernel copy nodes, preserving dependencies, edge data, and mark_kernel",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus",
-        "topic-kernels"
-      ]
-    },
-    {
-      "title": "viable/strict/1797490185",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797490185",
-      "publishedAt": "2026-12-17T01:51:28.000Z",
-      "summary": "[ROCm][CK] Honour use_deterministic_algorithms in mem-efficient SDPA …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797488880",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797488880",
-      "publishedAt": "2026-12-17T01:34:58.000Z",
-      "summary": "[Testcase Refactoring] Add HardwareClassification to test_control_pla…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797484852: [CI] Bump torchtitan pin to pick up tokenizers<1.0 fix (#209976)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797484852",
-      "publishedAt": "2026-12-17T01:10:04.000Z",
-      "summary": "Bumps .github/ci_commit_pins/torchtitan.txt from pytorch/torchtitan@ 29d2adb82 to pytorch/torchtitan@ f616b19c3 , the merge of pytorch/torchtitan#6839 . Why. torchtitan-test ( torchtitan_features_integration and torchtitan_models_integratio",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797483035: Use 64-CPU GB300 runner for distributed RDMA tests (#209975)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797483035",
-      "publishedAt": "2026-12-17T00:32:17.000Z",
-      "summary": "Please open this PR as a draft and mark it ready for review once the description and code are ready to be looked at. Before submitting, please review: PR lifecycle in the contributing guide AI-Assisted Development policy Go through the foll",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-distributed"
-      ]
-    },
-    {
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
       "kind": "lab",
       "topics": [
         "topic-frameworks"
@@ -466,18 +569,6 @@
       "summary": "",
       "sourceId": "deepmind",
       "sourceName": "Google DeepMind",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
-      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
       "kind": "lab",
       "topics": [
         "topic-frameworks"
@@ -682,18 +773,6 @@
       ]
     },
     {
-      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
-      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "publishedAt": "2026-12-15T17:53:30.000Z",
@@ -706,33 +785,9 @@
       ]
     },
     {
-      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "publishedAt": "2026-12-15T15:47:52.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "publishedAt": "2026-12-15T15:13:08.000Z",
       "summary": "",
       "sourceId": "huggingface",
       "sourceName": "Hugging Face Blog",
@@ -766,18 +821,6 @@
       ]
     },
     {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "v0.36.0rc0",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0",
       "publishedAt": "2026-12-15T07:03:10.000Z",
@@ -802,62 +845,12 @@
       ]
     },
     {
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
       "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
       "publishedAt": "2026-12-14T17:00:41.000Z",
       "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large li",
       "sourceId": "meta-eng",
       "sourceName": "Engineering at Meta",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "summary": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-inference",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
-      "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "summary": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
       "kind": "lab",
       "topics": [
         "topic-frameworks"
