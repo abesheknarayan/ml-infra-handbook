@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-17T23:20:00.194Z",
-  "totalItems": 126,
+  "lastSyncedAt": "2026-12-18T03:52:47.238Z",
+  "totalItems": 119,
   "sources": [
     {
       "id": "deepmind",
@@ -206,8 +206,9 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "HTTP 429",
+      "count": 0
     }
   ],
   "emergingParadigms": [
@@ -232,34 +233,6 @@
       ]
     },
     {
-      "id": "paradigm-sub4bit",
-      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
-      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps",
-          "url": "https://arxiv.org/abs/2612.26952v1",
-          "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-12-16T16:54:08.000Z"
-        }
-      ]
-    },
-    {
-      "id": "paradigm-non-ar",
-      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
-      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-          "url": "https://arxiv.org/abs/2612.27215v1",
-          "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-12-16T18:58:10.000Z"
-        }
-      ]
-    },
-    {
       "id": "paradigm-kernel-ai",
       "name": "Autonomous Kernel Synthesis & Discovery",
       "description": "RL-guided and evolutionary agents (AlphaEvolve, KernelBench) automatically writing, verifying, and optimizing CUDA, Triton, and PTX kernels.",
@@ -279,9 +252,108 @@
       "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
       "signalCount": 0,
       "items": []
+    },
+    {
+      "id": "paradigm-sub4bit",
+      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
+      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
+      "signalCount": 0,
+      "items": []
+    },
+    {
+      "id": "paradigm-non-ar",
+      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
+      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
+      "signalCount": 0,
+      "items": []
     }
   ],
   "items": [
+    {
+      "title": "trunk/300532a83ff00cb2d138f6c8ecdb219e8f52b282: [Inductor] Track symbols used in Scatter.output_indexer (#210066)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F300532a83ff00cb2d138f6c8ecdb219e8f52b282",
+      "publishedAt": "2026-12-18T02:59:55.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes #210059 BC-breaking? No Summary (human written only) Fix handling of symbolic int with scatter ops when graph partitioning is active with reduce-overhead Agent details (if applicable) With mode=\"r",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "trunk/8e1542dbf592635f3d8e559d5db599c0073cd11e: Enable tensor IPC support for accelerator (#203776)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8e1542dbf592635f3d8e559d5db599c0073cd11e",
+      "publishedAt": "2026-12-18T02:56:13.000Z",
+      "summary": "Motivation This PR generalizes rebuild_cuda_tensor to _rebuild_device_tensor and keep the original for BC because of the downstream libraries may monkey patch it. With this PR, reduce_tensor will work on all accelerators to support tensor I",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/3309e780d696446615644ed02d32dcbda654aeab: Replace CudaIPCTypes with generic IPCTypes (#203744)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3309e780d696446615644ed02d32dcbda654aeab",
+      "publishedAt": "2026-12-18T02:52:34.000Z",
+      "summary": "Motivation This PR generalizes torch/csrc/CudaIPCTypes.{h,cpp} into a device-agnostic DeviceIPC under aten/src/ATen/ ( ATen/DeviceIPC.{h,cpp} , namespace at::detail ). torch/csrc/CudaIPCTypes.h is still kept only as a thin shim that provide",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/594bbb75759ceb2778fd5f660d803c5e2cc8f41e",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F594bbb75759ceb2778fd5f660d803c5e2cc8f41e",
+      "publishedAt": "2026-12-18T02:52:34.000Z",
+      "summary": "Rename StorageImpl received_cuda to device-agnostic received_ipc ( #20 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/25dbd267c2f32327f76763e4ffc9b8e9e8589d14",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F25dbd267c2f32327f76763e4ffc9b8e9e8589d14",
+      "publishedAt": "2026-12-18T01:57:54.000Z",
+      "summary": "[Testcase Refactoring] Decouple test_analysis.py from CUDA-specific (…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "trunk/036087ff18d0b2367f159bd21a0eae66baeb5364",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F036087ff18d0b2367f159bd21a0eae66baeb5364",
+      "publishedAt": "2026-12-18T01:54:49.000Z",
+      "summary": "[Testcase Refactoring] Migrate test_kernel_benchmark to hw_classifica…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/8a82e3fc85a38e8cbf4b967f287acc7d31ec49db: [CI] Update dynamic CPU AMP-freezing graph-break baselines (#210083)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8a82e3fc85a38e8cbf4b967f287acc7d31ec49db",
+      "publishedAt": "2026-12-18T00:10:55.000Z",
+      "summary": "Agent details (AI-generated) #198962 enabled nested graph breaks in the benchmark runner. This patch updates the two dynamic CPU AMP-freezing CSVs to match the Dec 17 nightly . Only the 10 graph-break counts change; accuracy expectations ar",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-rl"
+      ]
+    },
     {
       "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
       "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -331,19 +403,6 @@
       ]
     },
     {
-      "title": "viable/strict/1797546063: [cmake] Fix compiler launcher variables in nccl_ep.cmake (#209339)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797546063",
-      "publishedAt": "2026-12-17T17:45:54.000Z",
-      "summary": "Hi! I tried to rebuild pytorch today on my laptop, and hit an error because of a recent change in nccl_ep.cmake , introduced in #207248 . My agent found a fix with which I agree. BC-breaking? No. Summary (human written only) Basically, the ",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-rl"
-      ]
-    },
-    {
       "title": "Flexible Floating Point Precision and Analysis in CCCL",
       "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
       "publishedAt": "2026-12-17T17:39:15.000Z",
@@ -351,18 +410,6 @@
       "sourceId": "nvidia",
       "sourceName": "NVIDIA Tech Blog",
       "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797542402: [PT2] Reuse symbolic expression proxies for tensor metadata (#208491)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797542402",
-      "publishedAt": "2026-12-17T17:00:21.000Z",
-      "summary": "Summary: Equivalent symbolic tensor metadata can have different SymNode identities. Registering a fresh metadata node currently replaces the expression fallback with a new tensor dependency even when a proxy for that expression already exis",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
@@ -413,69 +460,6 @@
       "kind": "lab",
       "topics": [
         "topic-inference"
-      ]
-    },
-    {
-      "title": "viable/strict/1797537021",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797537021",
-      "publishedAt": "2026-12-17T15:58:20.000Z",
-      "summary": "Revert \"[inductor][rocm] Share the static launcher's static-LDS check…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797529838",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797529838",
-      "publishedAt": "2026-12-17T12:55:29.000Z",
-      "summary": "[DevX] Install expecttest in nightly environments and remove redundan…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797524516: [Test][XPU] Enable pooling overflow error tests on XPU (#206802)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797524516",
-      "publishedAt": "2026-12-17T12:06:48.000Z",
-      "summary": "Linked issue or supporting maintainer Part of #185590 BC-breaking? No Summary (human written only) Remove the @skipXPUIf restriction from the following tests in test/nn/test_pooling.py so they also run on XPU: test_MaxPool3d_errors test_Max",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797522633: [inductor] Fix _sfdp_pattern_24 mixed-dtype bmm for bf16 (#208582)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797522633",
-      "publishedAt": "2026-12-17T11:37:05.000Z",
-      "summary": "Linked issue or supporting maintainer Fixes intel/torch-xpu-ops#5711 BC-breaking? No. Summary (human written only) _sfdp_pattern_24 casts the post-softmax weights back only for torch.half . For bf16 q/k/v with an fp32 mask, check_fn re-trac",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-quantization"
-      ]
-    },
-    {
-      "title": "viable/strict/1797517260: [inductor] sdpa fusion for attention with learned sinks (#207581)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797517260",
-      "publishedAt": "2026-12-17T09:53:31.000Z",
-      "summary": "Linked issue or supporting maintainer Supported by @Isalia20 Summary (human written only) TODO: cross check why gpu and cpu pref are so different config: dtype=bfloat16 batch=1 heads=24 kv_heads=8 head_dim=128 iters=20 h100 disabled_sdp=Non",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus",
-        "topic-frameworks",
-        "topic-attention"
       ]
     },
     {
@@ -539,18 +523,6 @@
       ]
     },
     {
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "url": "https://arxiv.org/abs/2612.27215v1",
-      "publishedAt": "2026-12-16T18:58:10.000Z",
-      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and la",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
       "title": "What We Shipped in 2026: AI Storage and Networking That Keeps Compute Fed",
       "url": "https://wf.coreweave.com/blog/what-we-shipped-in-2026-ai-storage-and-networking-that-keeps-compute-fed",
       "publishedAt": "2026-12-16T17:00:02.000Z",
@@ -587,19 +559,6 @@
       ]
     },
     {
-      "title": "Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps",
-      "url": "https://arxiv.org/abs/2612.26952v1",
-      "publishedAt": "2026-12-16T16:54:08.000Z",
-      "summary": "The same large language model (LLM), quantized to the same Microscaling (MX) floating-point format, produces different inference results on NVIDIA Hopper and Blackwell GPUs. Using cross-architecture emulation, we demonstrate that the matrix",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-inference"
-      ]
-    },
-    {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "publishedAt": "2026-12-16T16:00:35.000Z",
@@ -621,72 +580,6 @@
       "kind": "lab",
       "topics": [
         "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Filtered Gumbel Sampling: Accelerating Reproducible Token Selection in Large Language Models",
-      "url": "https://arxiv.org/abs/2612.26706v1",
-      "publishedAt": "2026-12-16T14:50:16.000Z",
-      "summary": "Replaying a language model can require the exact token it chose on each random draw. Standard Gumbel-Max sampling evaluates two nested logarithms for every token to select just one. We introduce Filtered Gumbel Sampling (FGS). One fast loga",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
-      "url": "https://arxiv.org/abs/2612.26616v1",
-      "publishedAt": "2026-12-16T14:04:34.000Z",
-      "summary": "Context Parallelism (CP) accelerates long-context MoE+MLA+DSA prefill by up to 2.26x at 128K by partitioning O(S^2) Indexer queries across ranks, but native CP replicates persistent KV caches across all N_cp ranks, creating cascading three-",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-distributed",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving",
-      "url": "https://arxiv.org/abs/2612.26615v1",
-      "publishedAt": "2026-12-16T14:03:21.000Z",
-      "summary": "Speculative decoding reduces large language model (LLM) inference latency by verifying multiple draft tokens in a single target-model pass. History-based variants adapt online by incorporating token sequences from live requests into a corpu",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving",
-      "url": "https://arxiv.org/abs/2612.26609v1",
-      "publishedAt": "2026-12-16T13:59:33.000Z",
-      "summary": "Under long-context multi-turn agentic workloads, static Mixture-of-Experts (MoE) weights compete with persistent Key-Value (KV) caches for high-bandwidth memory (HBM), making effective KV capacity, rather than FLOPs, the primary throughput ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-attention",
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language ModelsZuowei Zhang, Xiaotian Li, Siyuan Li, Te Sun, Shipeng Luo, Chenghao Sun, Hanbo Song",
-      "url": "https://arxiv.org/abs/2612.26528v1",
-      "publishedAt": "2026-12-16T13:05:44.000Z",
-      "summary": "Recurrent-depth (looped) language models reuse one block for $R$ loops, so every prefix token stores $R$ copies of its key-value (KV) cache and pays $R$ times the prefill compute, a cost that dominates long-context serving. A natural remedy",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference",
-        "topic-disagg"
       ]
     },
     {
@@ -774,10 +667,10 @@
       ]
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
@@ -786,10 +679,10 @@
       ]
     },
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
