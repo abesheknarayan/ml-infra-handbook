@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-18T03:52:47.238Z",
-  "totalItems": 119,
+  "lastSyncedAt": "2026-12-18T10:18:44.879Z",
+  "totalItems": 126,
   "sources": [
     {
       "id": "deepmind",
@@ -206,9 +206,8 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 7
     }
   ],
   "emergingParadigms": [
@@ -216,8 +215,20 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 2,
+      "signalCount": 4,
       "items": [
+        {
+          "title": "trunk/6493d77f8ffd6ae518a07ea210a41ecf53585ed3",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6493d77f8ffd6ae518a07ea210a41ecf53585ed3",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-18T05:00:41.000Z"
+        },
+        {
+          "title": "Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing",
+          "url": "https://arxiv.org/abs/2612.28972v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-12-17T15:49:08.000Z"
+        },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
@@ -270,6 +281,67 @@
   ],
   "items": [
     {
+      "title": "trunk/98992b77032b8a7d2168a2da47595c48da80faa7",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F98992b77032b8a7d2168a2da47595c48da80faa7",
+      "publishedAt": "2026-12-18T07:28:41.000Z",
+      "summary": "Fix matmul(vector, matrix, out=) resizing a correctly shaped out …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "viable/strict/1797585693",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797585693",
+      "publishedAt": "2026-12-18T05:04:18.000Z",
+      "summary": "[Testcase Refactoring] Label test_c10d_object_collectives and migrate…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/6493d77f8ffd6ae518a07ea210a41ecf53585ed3",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6493d77f8ffd6ae518a07ea210a41ecf53585ed3",
+      "publishedAt": "2026-12-18T05:00:41.000Z",
+      "summary": "[dynamo] Compare min()/max() items with CPython's rich comparison ord…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797580230: [pp] Coalesce same-peer P2P ops into one NCCL group (#207183)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797580230",
+      "publishedAt": "2026-12-18T03:53:01.000Z",
+      "summary": "Problem _batch_p2p issues homogeneous (all-send or all-recv) batches one op at a time, so ops to different peers can overlap ( #175712 ). Take a pipeline stage whose forward output is two tensors (for example a hidden state plus an auxiliar",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
+    {
       "title": "trunk/300532a83ff00cb2d138f6c8ecdb219e8f52b282: [Inductor] Track symbols used in Scatter.output_indexer (#210066)",
       "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F300532a83ff00cb2d138f6c8ecdb219e8f52b282",
       "publishedAt": "2026-12-18T02:59:55.000Z",
@@ -280,18 +352,6 @@
       "topics": [
         "topic-frameworks",
         "topic-rl"
-      ]
-    },
-    {
-      "title": "trunk/8e1542dbf592635f3d8e559d5db599c0073cd11e: Enable tensor IPC support for accelerator (#203776)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8e1542dbf592635f3d8e559d5db599c0073cd11e",
-      "publishedAt": "2026-12-18T02:56:13.000Z",
-      "summary": "Motivation This PR generalizes rebuild_cuda_tensor to _rebuild_device_tensor and keep the original for BC because of the downstream libraries may monkey patch it. With this PR, reduce_tensor will work on all accelerators to support tensor I",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -307,30 +367,6 @@
       ]
     },
     {
-      "title": "trunk/594bbb75759ceb2778fd5f660d803c5e2cc8f41e",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F594bbb75759ceb2778fd5f660d803c5e2cc8f41e",
-      "publishedAt": "2026-12-18T02:52:34.000Z",
-      "summary": "Rename StorageImpl received_cuda to device-agnostic received_ipc ( #20 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/25dbd267c2f32327f76763e4ffc9b8e9e8589d14",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F25dbd267c2f32327f76763e4ffc9b8e9e8589d14",
-      "publishedAt": "2026-12-18T01:57:54.000Z",
-      "summary": "[Testcase Refactoring] Decouple test_analysis.py from CUDA-specific (…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
       "title": "trunk/036087ff18d0b2367f159bd21a0eae66baeb5364",
       "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F036087ff18d0b2367f159bd21a0eae66baeb5364",
       "publishedAt": "2026-12-18T01:54:49.000Z",
@@ -338,30 +374,6 @@
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/8a82e3fc85a38e8cbf4b967f287acc7d31ec49db: [CI] Update dynamic CPU AMP-freezing graph-break baselines (#210083)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8a82e3fc85a38e8cbf4b967f287acc7d31ec49db",
-      "publishedAt": "2026-12-18T00:10:55.000Z",
-      "summary": "Agent details (AI-generated) #198962 enabled nested graph breaks in the benchmark runner. This patch updates the two dynamic CPU AMP-freezing CSVs to match the Dec 17 nightly . Only the 10 graph-break counts change; accuracy expectations ar",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "publishedAt": "2026-12-17T22:51:03.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
@@ -376,6 +388,44 @@
       "kind": "lab",
       "topics": [
         "topic-inference"
+      ]
+    },
+    {
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "url": "https://arxiv.org/abs/2612.29415v1",
+      "publishedAt": "2026-12-17T18:56:48.000Z",
+      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+      "url": "https://arxiv.org/abs/2612.29397v1",
+      "publishedAt": "2026-12-17T18:52:00.000Z",
+      "summary": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+      "url": "https://arxiv.org/abs/2612.29390v1",
+      "publishedAt": "2026-12-17T18:50:32.000Z",
+      "summary": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-inference",
+        "topic-disagg"
       ]
     },
     {
@@ -415,6 +465,18 @@
       ]
     },
     {
+      "title": "Building Agentic Inference Platforms: The Case for Storage",
+      "url": "https://arxiv.org/abs/2612.29155v1",
+      "publishedAt": "2026-12-17T17:06:47.000Z",
+      "summary": "Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively gene",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
       "publishedAt": "2026-12-17T17:00:00.000Z",
@@ -439,6 +501,18 @@
       ]
     },
     {
+      "title": "When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving",
+      "url": "https://arxiv.org/abs/2612.29041v1",
+      "publishedAt": "2026-12-17T16:13:45.000Z",
+      "summary": "In continuous batching, a server can change one request's answer simply by freezing another request that has finished. Such changes make evaluation runs hard to reproduce even when aggregate accuracy barely moves. In DiffusionGemma, freezin",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
       "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
       "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
       "publishedAt": "2026-12-17T16:00:00.000Z",
@@ -460,6 +534,31 @@
       "kind": "lab",
       "topics": [
         "topic-inference"
+      ]
+    },
+    {
+      "title": "Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing",
+      "url": "https://arxiv.org/abs/2612.28972v1",
+      "publishedAt": "2026-12-17T15:49:08.000Z",
+      "summary": "Although expert parallelism (EP) scales sparse Mixture-of-Experts (MoE) LLMs across GPUs, it remains bottlenecked by instantaneous straggler GPUs. Existing methods balance only the long-term average per-rank load, mitigating first-order mea",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
+      "url": "https://arxiv.org/abs/2612.28884v1",
+      "publishedAt": "2026-12-17T15:10:43.000Z",
+      "summary": "Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV caches, and long-context prefill. Because routers and KV caches hash these IDs, a tokenizer must be bit-f",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-disagg"
       ]
     },
     {
