@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-18T10:18:44.879Z",
+  "lastSyncedAt": "2026-12-18T17:21:49.258Z",
   "totalItems": 126,
   "sources": [
     {
@@ -215,13 +215,19 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 4,
+      "signalCount": 5,
       "items": [
         {
-          "title": "trunk/6493d77f8ffd6ae518a07ea210a41ecf53585ed3",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6493d77f8ffd6ae518a07ea210a41ecf53585ed3",
+          "title": "trunk/72644a96f7f264d8aaaf7ed07b7a610f0d8a0561",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F72644a96f7f264d8aaaf7ed07b7a610f0d8a0561",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-18T05:00:41.000Z"
+          "publishedAt": "2026-12-18T17:16:56.000Z"
+        },
+        {
+          "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+          "sourceName": "NVIDIA Tech Blog",
+          "publishedAt": "2026-12-18T17:00:00.000Z"
         },
         {
           "title": "Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing",
@@ -281,6 +287,69 @@
   ],
   "items": [
     {
+      "title": "trunk/72644a96f7f264d8aaaf7ed07b7a610f0d8a0561",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F72644a96f7f264d8aaaf7ed07b7a610f0d8a0561",
+      "publishedAt": "2026-12-18T17:16:56.000Z",
+      "summary": "[dynamo] Let a repeated del of an attribute raise AttributeError inst…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Tech Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks",
+        "topic-inference",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "v0.36.0rc1",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+      "publishedAt": "2026-12-18T13:18:22.000Z",
+      "summary": "[CI/Build] Backport CUDA release runtime locks and torch backend sele…",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "viable/strict/1797609016",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797609016",
+      "publishedAt": "2026-12-18T10:45:53.000Z",
+      "summary": "[XPU] Add backward_dtypesIfXPU to _flash_attention_forward OpInfo ( #2 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "trunk/98992b77032b8a7d2168a2da47595c48da80faa7",
       "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F98992b77032b8a7d2168a2da47595c48da80faa7",
       "publishedAt": "2026-12-18T07:28:41.000Z",
@@ -293,6 +362,18 @@
       ]
     },
     {
+      "title": "viable/strict/1797590999",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797590999",
+      "publishedAt": "2026-12-18T07:03:18.000Z",
+      "summary": "Revert \"[inductor] Release autotune subprocess memory once it goes id…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "viable/strict/1797585693",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797585693",
       "publishedAt": "2026-12-18T05:04:18.000Z",
@@ -302,19 +383,6 @@
       "kind": "release",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/6493d77f8ffd6ae518a07ea210a41ecf53585ed3",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6493d77f8ffd6ae518a07ea210a41ecf53585ed3",
-      "publishedAt": "2026-12-18T05:00:41.000Z",
-      "summary": "[dynamo] Compare min()/max() items with CPython's rich comparison ord…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
       ]
     },
     {
@@ -355,27 +423,15 @@
       ]
     },
     {
-      "title": "trunk/3309e780d696446615644ed02d32dcbda654aeab: Replace CudaIPCTypes with generic IPCTypes (#203744)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3309e780d696446615644ed02d32dcbda654aeab",
-      "publishedAt": "2026-12-18T02:52:34.000Z",
-      "summary": "Motivation This PR generalizes torch/csrc/CudaIPCTypes.{h,cpp} into a device-agnostic DeviceIPC under aten/src/ATen/ ( ATen/DeviceIPC.{h,cpp} , namespace at::detail ). torch/csrc/CudaIPCTypes.h is still kept only as a thin shim that provide",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
       "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/036087ff18d0b2367f159bd21a0eae66baeb5364",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F036087ff18d0b2367f159bd21a0eae66baeb5364",
-      "publishedAt": "2026-12-18T01:54:49.000Z",
-      "summary": "[Testcase Refactoring] Migrate test_kernel_benchmark to hw_classifica…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
+        "topic-rl"
       ]
     },
     {
@@ -646,18 +702,6 @@
       ]
     },
     {
-      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "summary": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Tech Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "publishedAt": "2026-12-16T16:00:35.000Z",
@@ -742,18 +786,6 @@
       ]
     },
     {
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Lyria 4: Evolving music generation into co-production",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "publishedAt": "2026-12-15T18:01:30.000Z",
@@ -766,10 +798,10 @@
       ]
     },
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
@@ -778,10 +810,10 @@
       ]
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
@@ -833,18 +865,6 @@
       "sourceId": "gh-vllm",
       "sourceName": "vLLM Releases",
       "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "publishedAt": "2026-12-15T06:00:00.000Z",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
@@ -1164,20 +1184,6 @@
       "sourceName": "Nathan Lambert",
       "kind": "engineer",
       "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "v0.34.1rc0: [Perf][Qwen4Exp] Add SM100 TP=2 and TP=8 skinny GEMM plans (#69529)",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0",
-      "publishedAt": "2026-11-24T06:01:41.000Z",
-      "summary": "Signed-off-by: Johnsonms lizhaofu@gmail.com Co-authored-by: vllm-agent claw@inferact.ai",
-      "sourceId": "gh-vllm",
-      "sourceName": "vLLM Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels",
-        "topic-inference",
         "topic-rl"
       ]
     },
