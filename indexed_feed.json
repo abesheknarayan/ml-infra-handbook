@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-19T07:26:19.706Z",
+  "lastSyncedAt": "2026-12-19T13:49:47.777Z",
   "totalItems": 126,
   "sources": [
     {
@@ -281,6 +281,30 @@
   ],
   "items": [
     {
+      "title": "trunk/90d27a71a448fc2790b4cdae028a64ba5da70e56",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F90d27a71a448fc2790b4cdae028a64ba5da70e56",
+      "publishedAt": "2026-12-19T07:58:28.000Z",
+      "summary": "[CUDA] Use explicit std::fma in tanh_backward for layout invariance (…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "viable/strict/1797679242",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797679242",
+      "publishedAt": "2026-12-19T06:07:24.000Z",
+      "summary": "[accelerator] Add get_allocator_settings and set_allocator_settings (…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "trunk/4255d0856895abd2da05f42ed7047179783fb703",
       "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F4255d0856895abd2da05f42ed7047179783fb703",
       "publishedAt": "2026-12-19T06:07:24.000Z",
@@ -302,30 +326,6 @@
       "kind": "release",
       "topics": [
         "topic-gpus"
-      ]
-    },
-    {
-      "title": "trunk/21ff1c792988a8a6a1e008435515126708cd8190",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F21ff1c792988a8a6a1e008435515126708cd8190",
-      "publishedAt": "2026-12-19T06:07:24.000Z",
-      "summary": "[c10] Parse device allocator config keys from key/value entries ( #209 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/9d0fc4608fe29356e1d64707c6340fb4282ff9f5: Update Metamates merge rule (#210317)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9d0fc4608fe29356e1d64707c6340fb4282ff9f5",
-      "publishedAt": "2026-12-19T04:27:40.000Z",
-      "summary": "This PR is auto-generated nightly by this action . Updates the Metamates merge rule with active team members. Pull Request resolved: #210317 Approved by: https://github.com/pytorchbot",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
