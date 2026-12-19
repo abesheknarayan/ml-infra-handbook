@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-19T18:04:39.344Z",
+  "lastSyncedAt": "2026-12-19T22:45:51.503Z",
   "totalItems": 126,
   "sources": [
     {
@@ -281,6 +281,56 @@
   ],
   "items": [
     {
+      "title": "viable/strict/1797718858: [custom_op] Call the PyObject dispatch fast path directly (#202585)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797718858",
+      "publishedAt": "2026-12-19T18:20:34.000Z",
+      "summary": "Linked issue or supporting maintainer Part of #139500 BC-breaking? No: calling a CustomOpDef works as before. These changes to call itself are visible, but aren't exercised in practice: an unbound CustomOpDef. call (op, x) raises; op. call ",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/377532c0ebb719b67a4d439fa78afc7d48a41ac7: [custom_op] Bump mutated arguments' versions in C++ (#202584)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F377532c0ebb719b67a4d439fa78afc7d48a41ac7",
+      "publishedAt": "2026-12-19T18:20:34.000Z",
+      "summary": "Linked issue or supporting maintainer Part of #139500 BC-breaking? No Summary (human written only) custom_ops with mutates_args bump version counters in a C++ ADInplaceOrView kernel instead of a Python one: ~5.3 to ~1.8 us per call. Agent d",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "viable/strict/1797715237",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797715237",
+      "publishedAt": "2026-12-19T17:09:32.000Z",
+      "summary": "[c10d] Keep TCPStore barrier counters out of the user key space ( #209 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797713385: [optim] Handle zero-element parameters across optimizers (#206968)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797713385",
+      "publishedAt": "2026-12-19T16:29:13.000Z",
+      "summary": "Fixes #205030 . For Adafactor, filter out empty entries. For LBFGS, also filter out empty flat grads. For Muon, skip compute if the inner dimension is 0. Agent details (if applicable) AI-generated Adafactor's RMS/factor calculations divide ",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-distributed",
+        "topic-rl"
+      ]
+    },
+    {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "publishedAt": "2026-12-19T14:24:43.000Z",
@@ -290,18 +340,6 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/90d27a71a448fc2790b4cdae028a64ba5da70e56",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F90d27a71a448fc2790b4cdae028a64ba5da70e56",
-      "publishedAt": "2026-12-19T07:58:28.000Z",
-      "summary": "[CUDA] Use explicit std::fma in tanh_backward for layout invariance (…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
       ]
     },
     {
@@ -329,46 +367,10 @@
       ]
     },
     {
-      "title": "trunk/23a2e68c567321787a1560d4663d5818c2acbf1b",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F23a2e68c567321787a1560d4663d5818c2acbf1b",
-      "publishedAt": "2026-12-19T06:07:24.000Z",
-      "summary": "[c10] Typed dict get/set for the CUDA and MPS allocator options ( #209 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "trunk/105cd3017cea06449ffefb3f430514c17d407ea4",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F105cd3017cea06449ffefb3f430514c17d407ea4",
-      "publishedAt": "2026-12-19T03:51:27.000Z",
-      "summary": "[xpu] Fix Remove expectedFailure for test_type_promotion on max/min o…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "trunk/1228aed680bd6ff6acc1d426b6d5911664d19e90",
       "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F1228aed680bd6ff6acc1d426b6d5911664d19e90",
       "publishedAt": "2026-12-19T01:29:08.000Z",
       "summary": "[PyObject dispatch] Hand calls to torch_function handlers directl…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/270d13e8c3b266bc56893f30e4b9000761888b95",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F270d13e8c3b266bc56893f30e4b9000761888b95",
-      "publishedAt": "2026-12-19T01:29:08.000Z",
-      "summary": "[custom_op][PyObject dispatch] Review follow-ups for #202579 - #202582 …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
