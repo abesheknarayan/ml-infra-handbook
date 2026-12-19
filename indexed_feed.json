@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-19T13:49:47.777Z",
+  "lastSyncedAt": "2026-12-19T18:04:39.344Z",
   "totalItems": 126,
   "sources": [
     {
@@ -280,6 +280,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "publishedAt": "2026-12-19T14:24:43.000Z",
+      "summary": "Dear Anthropic: Knowledge in your hands isn&#8217;t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+      "sourceId": "interconnects",
+      "sourceName": "Nathan Lambert",
+      "kind": "engineer",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
     {
       "title": "trunk/90d27a71a448fc2790b4cdae028a64ba5da70e56",
       "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F90d27a71a448fc2790b4cdae028a64ba5da70e56",
@@ -1224,18 +1236,6 @@
       "sourceId": "gh-sglang",
       "sourceName": "SGLang Releases",
       "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Open-source AI without Jensen",
-      "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
-      "publishedAt": "2026-11-14T12:23:15.000Z",
-      "summary": "A decapitation. It&#8217;s time to rebuild.",
-      "sourceId": "interconnects",
-      "sourceName": "Nathan Lambert",
-      "kind": "engineer",
       "topics": [
         "topic-frameworks"
       ]
