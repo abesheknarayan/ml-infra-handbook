@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-18T21:34:30.803Z",
-  "totalItems": 126,
+  "lastSyncedAt": "2026-12-19T01:00:26.097Z",
+  "totalItems": 119,
   "sources": [
     {
       "id": "deepmind",
@@ -206,8 +206,9 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "This operation was aborted",
+      "count": 0
     }
   ],
   "emergingParadigms": [
@@ -215,25 +216,13 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 5,
+      "signalCount": 3,
       "items": [
-        {
-          "title": "trunk/72644a96f7f264d8aaaf7ed07b7a610f0d8a0561",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F72644a96f7f264d8aaaf7ed07b7a610f0d8a0561",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-18T17:16:56.000Z"
-        },
         {
           "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
           "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
           "sourceName": "NVIDIA Tech Blog",
           "publishedAt": "2026-12-18T17:00:00.000Z"
-        },
-        {
-          "title": "Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing",
-          "url": "https://arxiv.org/abs/2612.28972v1",
-          "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-12-17T15:49:08.000Z"
         },
         {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
@@ -287,16 +276,103 @@
   ],
   "items": [
     {
-      "title": "trunk/72644a96f7f264d8aaaf7ed07b7a610f0d8a0561",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F72644a96f7f264d8aaaf7ed07b7a610f0d8a0561",
-      "publishedAt": "2026-12-18T17:16:56.000Z",
-      "summary": "[dynamo] Let a repeated del of an attribute raise AttributeError inst…",
+      "title": "v1.0.1",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+      "publishedAt": "2026-12-19T00:26:50.000Z",
+      "summary": "Bump to v1.0.1",
+      "sourceId": "gh-sglang",
+      "sourceName": "SGLang Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/210149",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210149",
+      "publishedAt": "2026-12-19T00:25:37.000Z",
+      "summary": "[inductor] Fix user Triton kernel kwargs, grid lookup, and math impor…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-frameworks",
-        "topic-disagg"
+        "topic-kernels",
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/209990",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F209990",
+      "publishedAt": "2026-12-19T00:19:56.000Z",
+      "summary": "update torchtitan commit hash",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/200313: Update",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F200313",
+      "publishedAt": "2026-12-19T00:19:56.000Z",
+      "summary": "[ghstack-poisoned]",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/210317",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210317",
+      "publishedAt": "2026-12-19T00:19:55.000Z",
+      "summary": "Update Metamates merge rule",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/203998",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F203998",
+      "publishedAt": "2026-12-19T00:19:35.000Z",
+      "summary": "update vllm commit hash",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "ciflow/torchtitan/210259: Use a single FMA for addcmul with value=-1 and align CPU rounding",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F210259",
+      "publishedAt": "2026-12-19T00:14:34.000Z",
+      "summary": "Summary: pointwise_op_impl special-cased alpha=1 as fma(tensor1, tensor2, input) , but alpha=-1 fell through to fma(alpha, tensor1 * tensor2, input) and rounded the product before subtracting it. This changes the shared CUDA helper to compu",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus",
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/202417: Gradcheck LogisticNormal samples in simplex coordinates",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F202417",
+      "publishedAt": "2026-12-19T00:00:18.000Z",
+      "summary": "Agent details: the current native CUDA slow-gradcheck gate fails on both the old and candidate Triton pins without any Triton compilation. An 80-digit reference verifies the analytical derivative; Cartesian finite differences near the simpl",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus",
+        "topic-kernels",
+        "topic-rl"
       ]
     },
     {
@@ -338,18 +414,6 @@
       ]
     },
     {
-      "title": "viable/strict/1797609016",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797609016",
-      "publishedAt": "2026-12-18T10:45:53.000Z",
-      "summary": "[XPU] Add backward_dtypesIfXPU to _flash_attention_forward OpInfo ( #2 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "How we built Intelligent UI in ChatGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "publishedAt": "2026-12-18T08:00:00.000Z",
@@ -374,42 +438,6 @@
       ]
     },
     {
-      "title": "trunk/98992b77032b8a7d2168a2da47595c48da80faa7",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F98992b77032b8a7d2168a2da47595c48da80faa7",
-      "publishedAt": "2026-12-18T07:28:41.000Z",
-      "summary": "Fix matmul(vector, matrix, out=) resizing a correctly shaped out …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels"
-      ]
-    },
-    {
-      "title": "viable/strict/1797590999",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797590999",
-      "publishedAt": "2026-12-18T07:03:18.000Z",
-      "summary": "Revert \"[inductor] Release autotune subprocess memory once it goes id…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797585693",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797585693",
-      "publishedAt": "2026-12-18T05:04:18.000Z",
-      "summary": "[Testcase Refactoring] Label test_c10d_object_collectives and migrate…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "publishedAt": "2026-12-18T05:00:13.000Z",
@@ -422,28 +450,27 @@
       ]
     },
     {
-      "title": "viable/strict/1797580230: [pp] Coalesce same-peer P2P ops into one NCCL group (#207183)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797580230",
-      "publishedAt": "2026-12-18T03:53:01.000Z",
-      "summary": "Problem _batch_p2p issues homogeneous (all-send or all-recv) batches one op at a time, so ops to different peers can overlap ( #175712 ). Take a pipeline stage whose forward output is two tensors (for example a hidden state plus an auxiliar",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
       "topics": [
-        "topic-distributed"
+        "topic-frameworks"
       ]
     },
     {
-      "title": "trunk/300532a83ff00cb2d138f6c8ecdb219e8f52b282: [Inductor] Track symbols used in Scatter.output_indexer (#210066)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F300532a83ff00cb2d138f6c8ecdb219e8f52b282",
-      "publishedAt": "2026-12-18T02:59:55.000Z",
-      "summary": "Linked issue or supporting maintainer Fixes #210059 BC-breaking? No Summary (human written only) Fix handling of symbolic int with scatter ops when graph partitioning is active with reduce-overhead Agent details (if applicable) With mode=\"r",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
       "topics": [
-        "topic-frameworks",
-        "topic-rl"
+        "topic-frameworks"
       ]
     },
     {
@@ -456,6 +483,19 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-kernels",
+        "topic-inference"
       ]
     },
     {
@@ -495,44 +535,6 @@
       ]
     },
     {
-      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-      "url": "https://arxiv.org/abs/2612.29415v1",
-      "publishedAt": "2026-12-17T18:56:48.000Z",
-      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
-      "url": "https://arxiv.org/abs/2612.29397v1",
-      "publishedAt": "2026-12-17T18:52:00.000Z",
-      "summary": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
-      "url": "https://arxiv.org/abs/2612.29390v1",
-      "publishedAt": "2026-12-17T18:50:32.000Z",
-      "summary": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-inference",
-        "topic-disagg"
-      ]
-    },
-    {
       "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
       "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
       "publishedAt": "2026-12-17T18:00:00.000Z",
@@ -569,30 +571,6 @@
       ]
     },
     {
-      "title": "Building Agentic Inference Platforms: The Case for Storage",
-      "url": "https://arxiv.org/abs/2612.29155v1",
-      "publishedAt": "2026-12-17T17:06:47.000Z",
-      "summary": "Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively gene",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
       "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
       "publishedAt": "2026-12-17T17:00:00.000Z",
@@ -602,18 +580,6 @@
       "kind": "lab",
       "topics": [
         "topic-rl"
-      ]
-    },
-    {
-      "title": "When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving",
-      "url": "https://arxiv.org/abs/2612.29041v1",
-      "publishedAt": "2026-12-17T16:13:45.000Z",
-      "summary": "In continuous batching, a server can change one request's answer simply by freezing another request that has finished. Such changes make evaluation runs hard to reproduce even when aggregate accuracy barely moves. In DiffusionGemma, freezin",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
       ]
     },
     {
@@ -638,43 +604,6 @@
       "kind": "lab",
       "topics": [
         "topic-inference"
-      ]
-    },
-    {
-      "title": "Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing",
-      "url": "https://arxiv.org/abs/2612.28972v1",
-      "publishedAt": "2026-12-17T15:49:08.000Z",
-      "summary": "Although expert parallelism (EP) scales sparse Mixture-of-Experts (MoE) LLMs across GPUs, it remains bottlenecked by instantaneous straggler GPUs. Existing methods balance only the long-term average per-rank load, mitigating first-order mea",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
-      "url": "https://arxiv.org/abs/2612.28884v1",
-      "publishedAt": "2026-12-17T15:10:43.000Z",
-      "summary": "Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV caches, and long-context prefill. Because routers and KV caches hash these IDs, a tokenizer must be bit-f",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -795,18 +724,6 @@
       "kind": "release",
       "topics": [
         "topic-inference"
-      ]
-    },
-    {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -1361,18 +1278,6 @@
       "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.20",
       "publishedAt": "2026-09-18T22:41:33.000Z",
       "summary": "Highlights 713 PRs from 237 contributors. New models in this release (see the cookbook for all supported models): Model Type PRs Cookbook GLM-5.3-Flash Autoregressive #36507 , #38621 link Hy4-Preview Autoregressive #36805 link Qwen3.8-Flash",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.5.19",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.19",
-      "publishedAt": "2026-09-05T02:27:42.000Z",
-      "summary": "Highlights 786 PRs from 214 contributors. New models in this release (see the cookbook for all supported models): Model Type PRs Cookbook Qwen3.8 (2.4T-A95B) Autoregressive #35758 ⭐ link Qwen3.8-27B Autoregressive #34859 link dots3.note Aut",
       "sourceId": "gh-sglang",
       "sourceName": "SGLang Releases",
       "kind": "release",
