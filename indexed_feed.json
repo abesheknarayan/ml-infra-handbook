@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-20T03:36:04.778Z",
-  "totalItems": 119,
+  "lastSyncedAt": "2026-12-20T09:54:29.834Z",
+  "totalItems": 126,
   "sources": [
     {
       "id": "deepmind",
@@ -206,9 +206,8 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "error",
-      "error": "This operation was aborted",
-      "count": 0
+      "status": "ok",
+      "count": 7
     }
   ],
   "emergingParadigms": [
@@ -216,11 +215,17 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 4,
+      "signalCount": 5,
       "items": [
         {
-          "title": "trunk/f73b3bdca76bace9ef962a474cec4f2fca4dade9",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Ff73b3bdca76bace9ef962a474cec4f2fca4dade9",
+          "title": "trunk/48626706d05ee2583f04bafe7aa271ccceef27d0: [dynamo] Support bytearray.reverse() and copy() (#209666)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F48626706d05ee2583f04bafe7aa271ccceef27d0",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-20T04:19:07.000Z"
+        },
+        {
+          "title": "viable/strict/1797753027",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797753027",
           "sourceName": "PyTorch Releases",
           "publishedAt": "2026-12-20T03:20:41.000Z"
         },
@@ -231,16 +236,16 @@
           "publishedAt": "2026-12-18T17:00:00.000Z"
         },
         {
+          "title": "Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing",
+          "url": "https://arxiv.org/abs/2612.28972v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-12-17T15:49:08.000Z"
+        },
+        {
           "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-09-16T17:38:01.000Z"
-        },
-        {
-          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
-          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -282,8 +287,58 @@
   ],
   "items": [
     {
-      "title": "trunk/f73b3bdca76bace9ef962a474cec4f2fca4dade9",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Ff73b3bdca76bace9ef962a474cec4f2fca4dade9",
+      "title": "trunk/7aac8ba0d6392bd59e4f1e015a3a84f2aece7e40",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F7aac8ba0d6392bd59e4f1e015a3a84f2aece7e40",
+      "publishedAt": "2026-12-20T09:42:49.000Z",
+      "summary": "[Inductor][Determinism] Order XBLOCK before num_warps in persistent r…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/fb2929be879bca008106d3e0e5dd46bc7b91f77c",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Ffb2929be879bca008106d3e0e5dd46bc7b91f77c",
+      "publishedAt": "2026-12-20T06:13:46.000Z",
+      "summary": "[aot_autograd] Remove the forward debug_assert on the number of mutat…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797758428: [torchtitan hash update] update the pinned torchtitan hash (#209990)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797758428",
+      "publishedAt": "2026-12-20T04:26:05.000Z",
+      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #209990 Approved by: https://github.com/pytorchbot",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/48626706d05ee2583f04bafe7aa271ccceef27d0: [dynamo] Support bytearray.reverse() and copy() (#209666)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F48626706d05ee2583f04bafe7aa271ccceef27d0",
+      "publishedAt": "2026-12-20T04:19:07.000Z",
+      "summary": "Linked issue or supporting maintainer Part of #192126 BC-breaking? No Summary (human written only) Adds copy and reverse to tp_methods for ByteArrayVariable. Agent details (if applicable) Claude Code wrote the code, the tests and the text i",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "viable/strict/1797753027",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797753027",
       "publishedAt": "2026-12-20T03:20:41.000Z",
       "summary": "[dynamo] Match CPython for tuple subscript errors and empty tuple con…",
       "sourceId": "gh-pytorch",
@@ -295,58 +350,10 @@
       ]
     },
     {
-      "title": "ciflow/trunk/210433: [INITIAL] Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210433",
-      "publishedAt": "2026-12-20T02:08:25.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/210430: [INITIAL] Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210430",
-      "publishedAt": "2026-12-20T02:07:34.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/210428: [INITIAL] Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210428",
-      "publishedAt": "2026-12-20T02:06:33.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/210426: [INITIAL] Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210426",
-      "publishedAt": "2026-12-20T02:05:28.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/210424: [INITIAL] Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210424",
-      "publishedAt": "2026-12-20T02:04:15.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "viable/strict/1797742229",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797742229",
+      "publishedAt": "2026-12-20T00:37:23.000Z",
+      "summary": "[FakeTensor] Use the symbolic binary fast path for ordered comparison…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -550,6 +557,44 @@
       ]
     },
     {
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "url": "https://arxiv.org/abs/2612.29415v1",
+      "publishedAt": "2026-12-17T18:56:48.000Z",
+      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+      "url": "https://arxiv.org/abs/2612.29397v1",
+      "publishedAt": "2026-12-17T18:52:00.000Z",
+      "summary": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+      "url": "https://arxiv.org/abs/2612.29390v1",
+      "publishedAt": "2026-12-17T18:50:32.000Z",
+      "summary": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-inference",
+        "topic-disagg"
+      ]
+    },
+    {
       "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
       "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
       "publishedAt": "2026-12-17T18:00:00.000Z",
@@ -586,6 +631,18 @@
       ]
     },
     {
+      "title": "Building Agentic Inference Platforms: The Case for Storage",
+      "url": "https://arxiv.org/abs/2612.29155v1",
+      "publishedAt": "2026-12-17T17:06:47.000Z",
+      "summary": "Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively gene",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
       "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
       "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
       "publishedAt": "2026-12-17T17:00:00.000Z",
@@ -595,6 +652,18 @@
       "kind": "lab",
       "topics": [
         "topic-rl"
+      ]
+    },
+    {
+      "title": "When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving",
+      "url": "https://arxiv.org/abs/2612.29041v1",
+      "publishedAt": "2026-12-17T16:13:45.000Z",
+      "summary": "In continuous batching, a server can change one request's answer simply by freezing another request that has finished. Such changes make evaluation runs hard to reproduce even when aggregate accuracy barely moves. In DiffusionGemma, freezin",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
       ]
     },
     {
@@ -619,6 +688,31 @@
       "kind": "lab",
       "topics": [
         "topic-inference"
+      ]
+    },
+    {
+      "title": "Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing",
+      "url": "https://arxiv.org/abs/2612.28972v1",
+      "publishedAt": "2026-12-17T15:49:08.000Z",
+      "summary": "Although expert parallelism (EP) scales sparse Mixture-of-Experts (MoE) LLMs across GPUs, it remains bottlenecked by instantaneous straggler GPUs. Existing methods balance only the long-term average per-rank load, mitigating first-order mea",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
+      "url": "https://arxiv.org/abs/2612.28884v1",
+      "publishedAt": "2026-12-17T15:10:43.000Z",
+      "summary": "Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV caches, and long-context prefill. Because routers and KV caches hash these IDs, a tokenizer must be bit-f",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-disagg"
       ]
     },
     {
