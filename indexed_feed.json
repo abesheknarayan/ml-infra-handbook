@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-20T15:32:39.359Z",
+  "lastSyncedAt": "2026-12-20T19:46:34.848Z",
   "totalItems": 126,
   "sources": [
     {
@@ -287,6 +287,18 @@
   ],
   "items": [
     {
+      "title": "viable/strict/1797792782: Fix PackageExporter.all_paths on multi-character module names (#210004)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797792782",
+      "publishedAt": "2026-12-20T13:44:47.000Z",
+      "summary": "Fixes #210001 DiGraph.forward_transitive_closure / backward_transitive_closure / all_paths seeded their working sets with set(src) and deque(src), iterating module-name strings character-by-character and crashing on the first successors() l",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "trunk/43085962b96497c21abfec267375777c49ba5f85",
       "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F43085962b96497c21abfec267375777c49ba5f85",
       "publishedAt": "2026-12-20T13:39:20.000Z",
@@ -353,18 +365,6 @@
     {
       "title": "viable/strict/1797742229",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797742229",
-      "publishedAt": "2026-12-20T00:37:23.000Z",
-      "summary": "[FakeTensor] Use the symbolic binary fast path for ordered comparison…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/859bf365afe2fe610a43baa39b41098fe7478d26",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F859bf365afe2fe610a43baa39b41098fe7478d26",
       "publishedAt": "2026-12-20T00:37:23.000Z",
       "summary": "[FakeTensor] Use the symbolic binary fast path for ordered comparison…",
       "sourceId": "gh-pytorch",
