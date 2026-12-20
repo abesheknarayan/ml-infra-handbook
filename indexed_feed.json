@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-20T19:46:34.848Z",
+  "lastSyncedAt": "2026-12-20T23:02:30.821Z",
   "totalItems": 126,
   "sources": [
     {
@@ -287,6 +287,18 @@
   ],
   "items": [
     {
+      "title": "viable/strict/1797805309",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797805309",
+      "publishedAt": "2026-12-20T18:20:05.000Z",
+      "summary": "[custom_op][PyObject dispatch] Review follow-ups for #210235 , #202583 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "viable/strict/1797792782: Fix PackageExporter.all_paths on multi-character module names (#210004)",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797792782",
       "publishedAt": "2026-12-20T13:44:47.000Z",
@@ -296,19 +308,6 @@
       "kind": "release",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/43085962b96497c21abfec267375777c49ba5f85",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F43085962b96497c21abfec267375777c49ba5f85",
-      "publishedAt": "2026-12-20T13:39:20.000Z",
-      "summary": "Fix range slice with zero step silently ignored under torch.compile (…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-distributed"
       ]
     },
     {
