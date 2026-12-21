@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-21T03:53:47.260Z",
+  "lastSyncedAt": "2026-12-21T11:29:56.677Z",
   "totalItems": 119,
   "sources": [
     {
@@ -182,8 +182,9 @@
       "name": "SGLang Releases",
       "kind": "release",
       "url": "https://github.com/sgl-project/sglang/releases.atom",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "This operation was aborted",
+      "count": 0
     },
     {
       "id": "gh-pytorch",
@@ -206,9 +207,8 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "error",
-      "error": "This operation was aborted",
-      "count": 0
+      "status": "ok",
+      "count": 7
     }
   ],
   "emergingParadigms": [
@@ -216,14 +216,8 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 5,
+      "signalCount": 4,
       "items": [
-        {
-          "title": "trunk/3c506be5a85915e6aee9fb55c04b1cfa44bf94d2",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3c506be5a85915e6aee9fb55c04b1cfa44bf94d2",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-21T03:00:10.000Z"
-        },
         {
           "title": "trunk/2343eec39647d425d4619143d45835ef25edce63: [XPU] Add missing XPU API entries to Dynamo trace rules (#206803)",
           "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F2343eec39647d425d4619143d45835ef25edce63",
@@ -288,23 +282,23 @@
   ],
   "items": [
     {
-      "title": "trunk/3c506be5a85915e6aee9fb55c04b1cfa44bf94d2",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3c506be5a85915e6aee9fb55c04b1cfa44bf94d2",
-      "publishedAt": "2026-12-21T03:00:10.000Z",
-      "summary": "[dynamo] Match CPython's _PyNumber_Index / PyNumber_Index for int sub…",
+      "title": "trunk/506a8d40adde3329da39e72cc5f4e3a13e47969e: [xpu] fix the privilege error from torch.xpu.utilization (#210574)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F506a8d40adde3329da39e72cc5f4e3a13e47969e",
+      "publishedAt": "2026-12-21T10:10:51.000Z",
+      "summary": "Motivation Fix the error from test_xpu.py::TestXpu::test_utilization_returns_float - RuntimeError: Can't get Level Zero Sysman GPU engine activity (rc=1879113728). Pull Request resolved: #210574 Approved by: https://github.com/pytorchgreenl",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-frameworks",
-        "topic-disagg"
+        "topic-gpus",
+        "topic-distributed"
       ]
     },
     {
-      "title": "trunk/6d3d763456c4b1a33ebbc0b7299117abe6490fcf",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6d3d763456c4b1a33ebbc0b7299117abe6490fcf",
-      "publishedAt": "2026-12-21T02:46:17.000Z",
-      "summary": "Revert \"[Headeronly] Migrate all of cpu/vec to headeronly except qint…",
+      "title": "trunk/9841e22c47153b9f82efc655085289ed6f09ab1b",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9841e22c47153b9f82efc655085289ed6f09ab1b",
+      "publishedAt": "2026-12-21T09:50:38.000Z",
+      "summary": "Fix PackageImporter.load_pickle for directory packages with tensors (…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -313,8 +307,32 @@
       ]
     },
     {
-      "title": "trunk/3c4f896e98b3c297f15b6ec1eefeaac05044b8fe",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3c4f896e98b3c297f15b6ec1eefeaac05044b8fe",
+      "title": "trunk/768fcc482fb96b5dc2623935dd2c1b50c4779130",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F768fcc482fb96b5dc2623935dd2c1b50c4779130",
+      "publishedAt": "2026-12-21T08:55:22.000Z",
+      "summary": "[BE] [MPS] Share host/kernel constants for multi-tensor-apply and RNG…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "viable/strict/1797845096",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797845096",
+      "publishedAt": "2026-12-21T05:17:11.000Z",
+      "summary": "Use mutable_data_ptr in cudnn/mkl/NNPACK/xnnpack/transformers kernels…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "viable/strict/1797837799",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797837799",
       "publishedAt": "2026-12-21T02:08:14.000Z",
       "summary": "[lint] Split the test linter allowlist into refactor_required and ski…",
       "sourceId": "gh-pytorch",
@@ -339,32 +357,8 @@
       ]
     },
     {
-      "title": "ciflow/xpu/209843: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F209843",
-      "publishedAt": "2026-12-21T01:38:20.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/ca9dfb0abab0ce3b40cf89923a486644972de92c",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fca9dfb0abab0ce3b40cf89923a486644972de92c",
-      "publishedAt": "2026-12-21T01:32:18.000Z",
-      "summary": "[inductor] test_torchinductor_strided_blocks: turn off dual_index_dty…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/ad0ef2065d6ad2babf418fb556098c96118c1aa4",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fad0ef2065d6ad2babf418fb556098c96118c1aa4",
+      "title": "viable/strict/1797832178",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797832178",
       "publishedAt": "2026-12-21T00:57:13.000Z",
       "summary": "[Inductor] Skip MultiKernelTestOnlyCuda when CUDA is not available (#…",
       "sourceId": "gh-pytorch",
@@ -388,15 +382,16 @@
       ]
     },
     {
-      "title": "v1.0.1",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
-      "publishedAt": "2026-12-19T00:26:50.000Z",
-      "summary": "Bump to v1.0.1",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
+      "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.31275v1",
+      "publishedAt": "2026-12-18T18:20:50.000Z",
+      "summary": "Autoregressive decoding generates one token at a time, limiting the speed of language model inference. In speculative decoding, a smaller model drafts tokens, and the target model verifies them in parallel. Acceptance and correction rules p",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks"
+        "topic-inference",
+        "topic-disagg"
       ]
     },
     {
@@ -414,6 +409,57 @@
       ]
     },
     {
+      "title": "Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.31111v1",
+      "publishedAt": "2026-12-18T16:33:40.000Z",
+      "summary": "In drafter-free speculative decoding, n-gram frequencies can rank continuations from the prompt, prior output or a datastore correctly yet misallocate the draft budget. We prove that a continuous, strictly increasing map of edge scores pres",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving",
+      "url": "https://arxiv.org/abs/2612.31105v1",
+      "publishedAt": "2026-12-18T16:31:53.000Z",
+      "summary": "Fixed-shape execution enables reproducible large language model (LLM) serving by maintaining consistent target-model execution conditions across varying batches. However, when the active batch is smaller than the fixed execution capacity, r",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-kernels",
+        "topic-inference",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions",
+      "url": "https://arxiv.org/abs/2612.31051v1",
+      "publishedAt": "2026-12-18T16:04:18.000Z",
+      "summary": "Protein-protein interactions (PPIs) govern essential biological processes, yet most protein language models (PLMs) are transformers trained on single sequences. Our goal is to encode the semantics of the interaction: we ask which architectu",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding",
+      "url": "https://arxiv.org/abs/2612.30841v1",
+      "publishedAt": "2026-12-18T14:19:51.000Z",
+      "summary": "A key-value (KV) cache stored remotely must be sent over links whose bandwidth differs between requests. Entropy-coded KV codecs such as CacheGen and KVTC fix their rate at encoding, so serving several rates means storing several copies. Em",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-inference"
+      ]
+    },
+    {
       "title": "v0.36.0rc1",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
       "publishedAt": "2026-12-18T13:18:22.000Z",
@@ -423,6 +469,30 @@
       "kind": "release",
       "topics": [
         "topic-gpus"
+      ]
+    },
+    {
+      "title": "OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos",
+      "url": "https://arxiv.org/abs/2612.30684v1",
+      "publishedAt": "2026-12-18T13:10:05.000Z",
+      "summary": "Unified omni-modal language models store dense audio streams and sparse video frames in a shared key-value (KV) cache. Existing training-free compressors only prune cached tokens and cannot recover missed visual details. Across three model ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Information-Enhanced Stackelberg Security Games: A Quantitative Information Flow Approach",
+      "url": "https://arxiv.org/abs/2612.30606v1",
+      "publishedAt": "2026-12-18T12:14:28.000Z",
+      "summary": "We introduce information-enhanced Stackelberg security games, a framework for choosing security controls using observations about an attacker's state. The defender commits to a sensor and a conditional plan for purchasing controls, while th",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
       ]
     },
     {
@@ -1045,18 +1115,6 @@
       ]
     },
     {
-      "title": "v1.0.0",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-      "publishedAt": "2026-12-04T23:33:38.000Z",
-      "summary": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings tha",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
       "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
       "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
       "publishedAt": "2026-12-04T18:56:54.000Z",
@@ -1153,18 +1211,6 @@
       ]
     },
     {
-      "title": "router-v0.1.0",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/router-v0.1.0",
-      "publishedAt": "2026-11-18T00:34:15.000Z",
-      "summary": "[CI] sgl-router: Release the router image and PyPI wheel from router-…",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
       "url": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/",
       "publishedAt": "2026-11-11T17:00:38.000Z",
@@ -1172,18 +1218,6 @@
       "sourceId": "meta-eng",
       "sourceName": "Engineering at Meta",
       "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.5.23",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.23",
-      "publishedAt": "2026-11-02T22:14:10.000Z",
-      "summary": "Highlights 1007 PRs from 257 contributors. New models Model Type Cookbook Muse Spark Open LLM / VLM link Beam-1.0 LLM / VLM link MiniMax-M3.1-Flash LLM / VLM link MiniCPM-V 4.7 LLM / VLM link Kev LLM / VLM link Cosmos3-Nano-Sim (Bimanual, T",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
@@ -1198,18 +1232,6 @@
       "kind": "release",
       "topics": [
         "topic-kernels",
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.5.22",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.22",
-      "publishedAt": "2026-10-19T05:55:53.000Z",
-      "summary": "Highlights 950 PRs from 245 contributors. New models Model Type Cookbook Clef / Clef Flash LLM / VLM link PPLX-Decider v1 / v1.1 LLM / VLM link EmbeddingGemma 2 LLM / VLM link LLaDA2.2 LLM / VLM HunyuanImage-3.0-Instruct Diffusion link Kand",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
         "topic-frameworks"
       ]
     },
@@ -1232,18 +1254,6 @@
       "summary": "gfx950 tutorial pin v3.0: upstream main at 3b0c7f0 (PR #12209 , the …",
       "sourceId": "gh-triton",
       "sourceName": "Triton Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.5.21",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.21",
-      "publishedAt": "2026-10-02T19:42:55.000Z",
-      "summary": "Highlights 779 PRs from 227 contributors. New models Model Type Cookbook DeepSeek-V4.1 Flash LLM / VLM link GigaChat 3.5 LLM / VLM link IQuest-Q1 LLM / VLM link MiMo-V2.6 / MiMo-V2.6-Pro LLM / VLM link Ling-3.0-flash-VL LLM / VLM link Diffu",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks"
@@ -1281,18 +1291,6 @@
       "sourceId": "tim-dettmers",
       "sourceName": "Tim Dettmers",
       "kind": "engineer",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.5.20",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.20",
-      "publishedAt": "2026-09-18T22:41:33.000Z",
-      "summary": "Highlights 713 PRs from 237 contributors. New models in this release (see the cookbook for all supported models): Model Type PRs Cookbook GLM-5.3-Flash Autoregressive #36507 , #38621 link Hy4-Preview Autoregressive #36805 link Qwen3.8-Flash",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
