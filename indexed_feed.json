@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-22T02:59:47.169Z",
+  "lastSyncedAt": "2026-12-22T10:58:50.595Z",
   "totalItems": 126,
   "sources": [
     {
@@ -218,8 +218,8 @@
       "signalCount": 5,
       "items": [
         {
-          "title": "trunk/1d160556f9829d4c2ea9d5163015ebaf26bc622b",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F1d160556f9829d4c2ea9d5163015ebaf26bc622b",
+          "title": "viable/strict/1797924080",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797924080",
           "sourceName": "PyTorch Releases",
           "publishedAt": "2026-12-22T02:00:41.000Z"
         },
@@ -228,6 +228,12 @@
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
           "sourceName": "CoreWeave Blog",
           "publishedAt": "2026-12-21T21:26:31.000Z"
+        },
+        {
+          "title": "StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains",
+          "url": "https://arxiv.org/abs/2612.35240v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-12-21T17:11:53.000Z"
         },
         {
           "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
@@ -240,12 +246,6 @@
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-09-16T17:38:01.000Z"
-        },
-        {
-          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
-          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -287,8 +287,80 @@
   ],
   "items": [
     {
-      "title": "trunk/1d160556f9829d4c2ea9d5163015ebaf26bc622b",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F1d160556f9829d4c2ea9d5163015ebaf26bc622b",
+      "title": "trunk/55107fb405059058a7519b1e66c637c215f2e682: [pytree] Make tree_is_leaf and tree_map_only cheaper (#210676)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F55107fb405059058a7519b1e66c637c215f2e682",
+      "publishedAt": "2026-12-22T08:57:15.000Z",
+      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: compiling a 16-layer Llama for training takes 3.0% fewer instructions with this PR alone. Tracing calls these two functions on near",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "trunk/863e8d3b46bb301cb7298eb42e6530ef97f9817f: [aot_autograd] Format training graphs only when they are read (#210677)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F863e8d3b46bb301cb7298eb42e6530ef97f9817f",
+      "publishedAt": "2026-12-22T08:57:15.000Z",
+      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: compiling a 16-layer Llama for training takes 7.1% fewer instructions with this PR alone, whenever the AOTAutograd cache isn't in u",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "v1.0.0",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-22T07:54:02.000Z",
+      "summary": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings tha",
+      "sourceId": "gh-sglang",
+      "sourceName": "SGLang Releases",
+      "kind": "release",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "v1.0.1",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+      "publishedAt": "2026-12-22T05:08:06.000Z",
+      "summary": "Highlights 2256 PRs from 485 contributors. New models Model Type Cookbook Qwen4-35B-A3B LLM / VLM link Mistral-Large-4 LLM / VLM link Inkling-2-Small LLM / VLM link Inkling-2-Mini LLM / VLM link Hy4 LLM / VLM link Hy4-flash LLM / VLM link A",
+      "sourceId": "gh-sglang",
+      "sourceName": "SGLang Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797932994",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797932994",
+      "publishedAt": "2026-12-22T04:14:24.000Z",
+      "summary": "[aoti] Use the proxy executor for _quantized ops without a C shim ( #1 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/466119bcb48b5129469644d96a001f2c538e847c",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F466119bcb48b5129469644d96a001f2c538e847c",
+      "publishedAt": "2026-12-22T04:14:23.000Z",
+      "summary": "[aoti] Clone outputs that alias a constant through a fallback view op…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797924080",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797924080",
       "publishedAt": "2026-12-22T02:00:41.000Z",
       "summary": "[dynamo] Serialize PGO state once per write across cache destinations…",
       "sourceId": "gh-pytorch",
@@ -297,18 +369,6 @@
       "topics": [
         "topic-frameworks",
         "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/64ad992d27e8e193c52ab9e1a97a8979ad7e09e7",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F64ad992d27e8e193c52ab9e1a97a8979ad7e09e7",
-      "publishedAt": "2026-12-22T01:58:03.000Z",
-      "summary": "[CUDA] Replace quadratic cudaGraphGetEdges with linear cudaGraphNodeG…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
       ]
     },
     {
@@ -324,46 +384,10 @@
       ]
     },
     {
-      "title": "trunk/df1df6fc4e4e3ed071cc4a5808237151c03b943f",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fdf1df6fc4e4e3ed071cc4a5808237151c03b943f",
-      "publishedAt": "2026-12-22T01:26:46.000Z",
-      "summary": "[Test][Distributed] Pass keep_alive_interval as seconds in dynamic_re…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-distributed"
-      ]
-    },
-    {
       "title": "trunk/6599fdb7d016935f224a0d99541548d6b525a3b1",
       "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6599fdb7d016935f224a0d99541548d6b525a3b1",
       "publishedAt": "2026-12-22T01:24:05.000Z",
       "summary": "[sentinel-oncall][inductor_autotuning_cache] Keep bundled autotune en…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/84ac2ed749bd387d9fac518230695dd549afadc7: [BE] Remove dead patterns from .lintrunner.toml (#210320)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F84ac2ed749bd387d9fac518230695dd549afadc7",
-      "publishedAt": "2026-12-22T00:25:20.000Z",
-      "summary": "BC-breaking? No Summary (human written only) This is an attempt at cleaning up the lintrunner config. It was triggered when I stumbled over the first example below ( cmake/cmake_uninstall.cmake.i ), which is a typo missing an n at the end. ",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/87eb9a2f79bd270bd16e132396cb123da7d8a513",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F87eb9a2f79bd270bd16e132396cb123da7d8a513",
-      "publishedAt": "2026-12-22T00:14:36.000Z",
-      "summary": "[triage] Tighten triage review escalation rules and suppress noisy mo…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -386,6 +410,56 @@
       ]
     },
     {
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "url": "https://arxiv.org/abs/2612.35527v1",
+      "publishedAt": "2026-12-21T18:59:57.000Z",
+      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-attention",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+      "url": "https://arxiv.org/abs/2612.35525v1",
+      "publishedAt": "2026-12-21T18:59:53.000Z",
+      "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantizatio",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "url": "https://arxiv.org/abs/2612.35519v1",
+      "publishedAt": "2026-12-21T18:59:27.000Z",
+      "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Statistical and numerical precision for scaling classical IQP training on GPUs",
+      "url": "https://arxiv.org/abs/2612.35464v1",
+      "publishedAt": "2026-12-21T18:47:43.000Z",
+      "summary": "Instantaneous quantum polynomial-time (IQP) circuits can be trained classically with the maximum mean discrepancy (MMD), even when sampling from them is conjectured to be hard. Each training step estimates the loss from two Monte Carlo aver",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "publishedAt": "2026-12-21T18:12:39.000Z",
@@ -398,6 +472,31 @@
       ]
     },
     {
+      "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
+      "url": "https://arxiv.org/abs/2612.35269v1",
+      "publishedAt": "2026-12-21T17:21:02.000Z",
+      "summary": "Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap abruptly between incompatible views. Frame-l",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains",
+      "url": "https://arxiv.org/abs/2612.35240v1",
+      "publishedAt": "2026-12-21T17:11:53.000Z",
+      "summary": "Large scale-up domains (e.g. NVIDIA's NVL72, AMD's Helios) are increasingly deployed for inference workloads, typically hosting multiple model replicas. Unfortunately, existing inference engines are designed so that each replica independent",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "publishedAt": "2026-12-21T17:08:49.000Z",
@@ -407,6 +506,18 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Keep Moving, Robot",
+      "url": "https://arxiv.org/abs/2612.35234v1",
+      "publishedAt": "2026-12-21T17:07:21.000Z",
+      "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
       ]
     },
     {
@@ -477,111 +588,6 @@
       "sourceId": "interconnects",
       "sourceName": "Nathan Lambert",
       "kind": "engineer",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "MonoKV: A SuperPOD-Native Unified KVCache Pool for Efficient LLM Serving",
-      "url": "https://arxiv.org/abs/2612.31925v1",
-      "publishedAt": "2026-12-19T04:10:17.000Z",
-      "summary": "LLM serving increasingly depends on effective KVCache capacity to retain reusable context and sustain concurrent requests. Existing systems maintain two host memory pools for distributed prefix caching and decoding-local offloading. Separat",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-distributed",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Sandglass: One Narrow Waist, Many GPU Sharing Policies",
-      "url": "https://arxiv.org/abs/2612.31910v1",
-      "publishedAt": "2026-12-19T03:47:10.000Z",
-      "summary": "GPU sharing requires adapting resource allocations to changing demands and performance targets, even during kernel execution. Existing systems often couple sharing policies to execution mechanisms, limiting policy reuse and runtime adaptati",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-kernels"
-      ]
-    },
-    {
-      "title": "Loose Bounds Move Bytes: Certifying Quantized KV Cache Reads",
-      "url": "https://arxiv.org/abs/2612.31856v1",
-      "publishedAt": "2026-12-19T02:41:41.000Z",
-      "summary": "Quantizing the key-value (KV) cache reduces GPU memory use. A conservative runtime certificate can still force the decoder to fetch original keys and values for reads whose attention error already meets the tolerance. Our method, KeyWi, sto",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "Portix: Efficient LLM Inference Rescheduling via Progressive KV Cache Migration",
-      "url": "https://arxiv.org/abs/2612.31839v1",
-      "publishedAt": "2026-12-19T02:12:03.000Z",
-      "summary": "In multi-instance large language model (LLM) serving, dynamic request arrivals and unpredictable autoregressive decoding can create runtime resource inefficiencies such as GPU external memory fragmentation and load imbalance, complicating l",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-attention",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
-      "url": "https://arxiv.org/abs/2612.31832v1",
-      "publishedAt": "2026-12-19T01:57:36.000Z",
-      "summary": "Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-kernels",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions",
-      "url": "https://arxiv.org/abs/2612.31818v1",
-      "publishedAt": "2026-12-19T01:13:34.000Z",
-      "summary": "Pathology Vision-Language Models (VLMs) are limited by the scarcity of high-quality image--caption pairs. Similarity-based pseudo-labeling transfers captions to unlabeled images, but visual proximity does not always reflect pathological sem",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ORAS: Opportunistic Runahead for Memory-Constrained Agent Serving",
-      "url": "https://arxiv.org/abs/2612.31797v1",
-      "publishedAt": "2026-12-19T00:43:38.000Z",
-      "summary": "LLM agents solve a task over many turns, and each turn's request must wait whenever GPU memory cannot hold the task's large key-value (KV) cache. Yet while requests wait, first-come-first-served admission can leave a substantial part of GPU",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-inference",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "v1.0.1",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
-      "publishedAt": "2026-12-19T00:26:50.000Z",
-      "summary": "Bump to v1.0.1",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
@@ -1132,18 +1138,6 @@
       "topics": [
         "topic-inference",
         "topic-rl"
-      ]
-    },
-    {
-      "title": "v1.0.0",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-      "publishedAt": "2026-12-04T23:33:38.000Z",
-      "summary": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings tha",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
-        "topic-inference"
       ]
     },
     {
