@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-21T20:46:51.948Z",
+  "lastSyncedAt": "2026-12-22T02:59:47.169Z",
   "totalItems": 126,
   "sources": [
     {
@@ -215,8 +215,20 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 3,
+      "signalCount": 5,
       "items": [
+        {
+          "title": "trunk/1d160556f9829d4c2ea9d5163015ebaf26bc622b",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F1d160556f9829d4c2ea9d5163015ebaf26bc622b",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-22T02:00:41.000Z"
+        },
+        {
+          "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
+          "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
+          "sourceName": "CoreWeave Blog",
+          "publishedAt": "2026-12-21T21:26:31.000Z"
+        },
         {
           "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
           "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
@@ -275,6 +287,105 @@
   ],
   "items": [
     {
+      "title": "trunk/1d160556f9829d4c2ea9d5163015ebaf26bc622b",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F1d160556f9829d4c2ea9d5163015ebaf26bc622b",
+      "publishedAt": "2026-12-22T02:00:41.000Z",
+      "summary": "[dynamo] Serialize PGO state once per write across cache destinations…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/64ad992d27e8e193c52ab9e1a97a8979ad7e09e7",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F64ad992d27e8e193c52ab9e1a97a8979ad7e09e7",
+      "publishedAt": "2026-12-22T01:58:03.000Z",
+      "summary": "[CUDA] Replace quadratic cudaGraphGetEdges with linear cudaGraphNodeG…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "trunk/4663760e67e6edf7317eaae0a6dbd10bb68f2e0f",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F4663760e67e6edf7317eaae0a6dbd10bb68f2e0f",
+      "publishedAt": "2026-12-22T01:42:46.000Z",
+      "summary": "[AOTAutograd] Honor custom autograd.Function backward for views of it…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/df1df6fc4e4e3ed071cc4a5808237151c03b943f",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fdf1df6fc4e4e3ed071cc4a5808237151c03b943f",
+      "publishedAt": "2026-12-22T01:26:46.000Z",
+      "summary": "[Test][Distributed] Pass keep_alive_interval as seconds in dynamic_re…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "trunk/6599fdb7d016935f224a0d99541548d6b525a3b1",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6599fdb7d016935f224a0d99541548d6b525a3b1",
+      "publishedAt": "2026-12-22T01:24:05.000Z",
+      "summary": "[sentinel-oncall][inductor_autotuning_cache] Keep bundled autotune en…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/84ac2ed749bd387d9fac518230695dd549afadc7: [BE] Remove dead patterns from .lintrunner.toml (#210320)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F84ac2ed749bd387d9fac518230695dd549afadc7",
+      "publishedAt": "2026-12-22T00:25:20.000Z",
+      "summary": "BC-breaking? No Summary (human written only) This is an attempt at cleaning up the lintrunner config. It was triggered when I stumbled over the first example below ( cmake/cmake_uninstall.cmake.i ), which is a typo missing an n at the end. ",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/87eb9a2f79bd270bd16e132396cb123da7d8a513",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F87eb9a2f79bd270bd16e132396cb123da7d8a513",
+      "publishedAt": "2026-12-22T00:14:36.000Z",
+      "summary": "[triage] Tighten triage review escalation rules and suppress noisy mo…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
+      "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
+      "publishedAt": "2026-12-21T21:26:31.000Z",
+      "summary": "CoreWeave compute in 2026: first production workloads on NVIDIA Vera Rubin NVL72, MLPerf and ClusterMAX leadership, up to 65% lower inference TCO, and putting agents to work.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus",
+        "topic-inference",
+        "topic-orchestration"
+      ]
+    },
+    {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "publishedAt": "2026-12-21T18:12:39.000Z",
@@ -299,18 +410,6 @@
       ]
     },
     {
-      "title": "viable/strict/1797882614",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797882614",
-      "publishedAt": "2026-12-21T14:19:37.000Z",
-      "summary": "[Testcase Refactoring][DTensor] Classify export tests by hardware ( #1 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
       "publishedAt": "2026-12-21T14:00:00.000Z",
@@ -318,54 +417,6 @@
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797875390: [Testcase Refactoring] fix test_dropout_align_random_eager (#192589)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797875390",
-      "publishedAt": "2026-12-21T11:34:36.000Z",
-      "summary": "Summary Migrate test/inductor/test_dropout_align_random_eager.py to the device-generic form and drop its stale test_linter_allowlist.json entry. Changes hw_classification = ACCELERATOR + instantiate_device_type_tests(..., except_for=\"cpu\", ",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797864631: [xpu] Clean up all privilege errors on telemetry API (#210575)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797864631",
-      "publishedAt": "2026-12-21T10:29:23.000Z",
-      "summary": "Motivation Clean up privilege error on telemetry API, caught by #210574 (comment) Pull Request resolved: #210575 Approved by: https://github.com/pytorchgreenlight ghstack dependencies: #210574",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797862894",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797862894",
-      "publishedAt": "2026-12-21T10:05:12.000Z",
-      "summary": "[Testcase Refactoring] Add hardware classification for test_fsdp_tp_c…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1797860999",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797860999",
-      "publishedAt": "2026-12-21T09:14:29.000Z",
-      "summary": "[dynamic shapes] cache free_symbols of explicit axioms in `_maybe_e…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
@@ -395,27 +446,27 @@
       ]
     },
     {
-      "title": "viable/strict/1797853823: [torchtitan hash update] update the pinned torchtitan hash (#210518)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797853823",
-      "publishedAt": "2026-12-21T05:34:21.000Z",
-      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #210518 Approved by: https://github.com/pytorchbot",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "viable/strict/1797845096",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797845096",
-      "publishedAt": "2026-12-21T05:17:11.000Z",
-      "summary": "Use mutable_data_ptr in cudnn/mkl/NNPACK/xnnpack/transformers kernels…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
       "topics": [
-        "topic-kernels"
+        "topic-frameworks"
       ]
     },
     {
@@ -431,6 +482,99 @@
       ]
     },
     {
+      "title": "MonoKV: A SuperPOD-Native Unified KVCache Pool for Efficient LLM Serving",
+      "url": "https://arxiv.org/abs/2612.31925v1",
+      "publishedAt": "2026-12-19T04:10:17.000Z",
+      "summary": "LLM serving increasingly depends on effective KVCache capacity to retain reusable context and sustain concurrent requests. Existing systems maintain two host memory pools for distributed prefix caching and decoding-local offloading. Separat",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-distributed",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "Sandglass: One Narrow Waist, Many GPU Sharing Policies",
+      "url": "https://arxiv.org/abs/2612.31910v1",
+      "publishedAt": "2026-12-19T03:47:10.000Z",
+      "summary": "GPU sharing requires adapting resource allocations to changing demands and performance targets, even during kernel execution. Existing systems often couple sharing policies to execution mechanisms, limiting policy reuse and runtime adaptati",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "Loose Bounds Move Bytes: Certifying Quantized KV Cache Reads",
+      "url": "https://arxiv.org/abs/2612.31856v1",
+      "publishedAt": "2026-12-19T02:41:41.000Z",
+      "summary": "Quantizing the key-value (KV) cache reduces GPU memory use. A conservative runtime certificate can still force the decoder to fetch original keys and values for reads whose attention error already meets the tolerance. Our method, KeyWi, sto",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "Portix: Efficient LLM Inference Rescheduling via Progressive KV Cache Migration",
+      "url": "https://arxiv.org/abs/2612.31839v1",
+      "publishedAt": "2026-12-19T02:12:03.000Z",
+      "summary": "In multi-instance large language model (LLM) serving, dynamic request arrivals and unpredictable autoregressive decoding can create runtime resource inefficiencies such as GPU external memory fragmentation and load imbalance, complicating l",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-attention",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+      "url": "https://arxiv.org/abs/2612.31832v1",
+      "publishedAt": "2026-12-19T01:57:36.000Z",
+      "summary": "Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-kernels",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions",
+      "url": "https://arxiv.org/abs/2612.31818v1",
+      "publishedAt": "2026-12-19T01:13:34.000Z",
+      "summary": "Pathology Vision-Language Models (VLMs) are limited by the scarcity of high-quality image--caption pairs. Similarity-based pseudo-labeling transfers captions to unlabeled images, but visual proximity does not always reflect pathological sem",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ORAS: Opportunistic Runahead for Memory-Constrained Agent Serving",
+      "url": "https://arxiv.org/abs/2612.31797v1",
+      "publishedAt": "2026-12-19T00:43:38.000Z",
+      "summary": "LLM agents solve a task over many turns, and each turn's request must wait whenever GPU memory cannot hold the task's large key-value (KV) cache. Yet while requests wait, first-come-first-served admission can leave a substantial part of GPU",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-inference",
+        "topic-rl"
+      ]
+    },
+    {
       "title": "v1.0.1",
       "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
       "publishedAt": "2026-12-19T00:26:50.000Z",
@@ -440,19 +584,6 @@
       "kind": "release",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.31275v1",
-      "publishedAt": "2026-12-18T18:20:50.000Z",
-      "summary": "Autoregressive decoding generates one token at a time, limiting the speed of language model inference. In speculative decoding, a smaller model drafts tokens, and the target model verifies them in parallel. Acceptance and correction rules p",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference",
-        "topic-disagg"
       ]
     },
     {
@@ -470,57 +601,6 @@
       ]
     },
     {
-      "title": "Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.31111v1",
-      "publishedAt": "2026-12-18T16:33:40.000Z",
-      "summary": "In drafter-free speculative decoding, n-gram frequencies can rank continuations from the prompt, prior output or a datastore correctly yet misallocate the draft budget. We prove that a continuous, strictly increasing map of edge scores pres",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving",
-      "url": "https://arxiv.org/abs/2612.31105v1",
-      "publishedAt": "2026-12-18T16:31:53.000Z",
-      "summary": "Fixed-shape execution enables reproducible large language model (LLM) serving by maintaining consistent target-model execution conditions across varying batches. However, when the active batch is smaller than the fixed execution capacity, r",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-kernels",
-        "topic-inference",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions",
-      "url": "https://arxiv.org/abs/2612.31051v1",
-      "publishedAt": "2026-12-18T16:04:18.000Z",
-      "summary": "Protein-protein interactions (PPIs) govern essential biological processes, yet most protein language models (PLMs) are transformers trained on single sequences. Our goal is to encode the semantics of the interaction: we ask which architectu",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding",
-      "url": "https://arxiv.org/abs/2612.30841v1",
-      "publishedAt": "2026-12-18T14:19:51.000Z",
-      "summary": "A key-value (KV) cache stored remotely must be sent over links whose bandwidth differs between requests. Entropy-coded KV codecs such as CacheGen and KVTC fix their rate at encoding, so serving several rates means storing several copies. Em",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-inference"
-      ]
-    },
-    {
       "title": "v0.36.0rc1",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
       "publishedAt": "2026-12-18T13:18:22.000Z",
@@ -530,30 +610,6 @@
       "kind": "release",
       "topics": [
         "topic-gpus"
-      ]
-    },
-    {
-      "title": "OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos",
-      "url": "https://arxiv.org/abs/2612.30684v1",
-      "publishedAt": "2026-12-18T13:10:05.000Z",
-      "summary": "Unified omni-modal language models store dense audio streams and sparse video frames in a shared key-value (KV) cache. Existing training-free compressors only prune cached tokens and cannot recover missed visual details. Across three model ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Information-Enhanced Stackelberg Security Games: A Quantitative Information Flow Approach",
-      "url": "https://arxiv.org/abs/2612.30606v1",
-      "publishedAt": "2026-12-18T12:14:28.000Z",
-      "summary": "We introduce information-enhanced Stackelberg security games, a framework for choosing security controls using observations about an attacker's state. The defender commits to a sensor and a conditional plan for purchasing controls, while th",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -573,30 +629,6 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "publishedAt": "2026-12-18T08:00:00.000Z",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
@@ -1049,18 +1081,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Engineered for Agentic AI: NVIDIA HGX B300 on CoreWeave Cloud",
-      "url": "https://wf.coreweave.com/blog/engineered-for-agentic-ai-nvidia-hgx-b300-on-coreweave-cloud",
-      "publishedAt": "2026-12-08T19:05:03.000Z",
-      "summary": "Unlock the performance of NVIDIA HGX B300 at scale on CoreWeave.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-orchestration"
       ]
     },
     {
