@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-22T10:58:50.595Z",
+  "lastSyncedAt": "2026-12-22T18:43:50.752Z",
   "totalItems": 126,
   "sources": [
     {
@@ -218,16 +218,16 @@
       "signalCount": 5,
       "items": [
         {
+          "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
+          "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
+          "sourceName": "CoreWeave Blog",
+          "publishedAt": "2026-12-22T15:51:20.000Z"
+        },
+        {
           "title": "viable/strict/1797924080",
           "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797924080",
           "sourceName": "PyTorch Releases",
           "publishedAt": "2026-12-22T02:00:41.000Z"
-        },
-        {
-          "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
-          "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
-          "sourceName": "CoreWeave Blog",
-          "publishedAt": "2026-12-21T21:26:31.000Z"
         },
         {
           "title": "StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains",
@@ -287,10 +287,60 @@
   ],
   "items": [
     {
-      "title": "trunk/55107fb405059058a7519b1e66c637c215f2e682: [pytree] Make tree_is_leaf and tree_map_only cheaper (#210676)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F55107fb405059058a7519b1e66c637c215f2e682",
+      "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
+      "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
+      "publishedAt": "2026-12-22T15:51:20.000Z",
+      "summary": "CoreWeave compute in 2026: first production workloads on NVIDIA Vera Rubin NVL72, MLPerf and ClusterMAX leadership, up to 65% lower inference TCO, and putting agents to work.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus",
+        "topic-inference",
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "kind": "lab",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "viable/strict/1797963746",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797963746",
+      "publishedAt": "2026-12-22T12:05:23.000Z",
+      "summary": "[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/425411918c6d88ef33bce1d6f49b10530714f442",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F425411918c6d88ef33bce1d6f49b10530714f442",
+      "publishedAt": "2026-12-22T11:59:46.000Z",
+      "summary": "[Inductor] Fix remaining free-symbol tracking gaps for Sort, Scan, bu…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1797945628: [fx] Make Node.is_impure cheaper (#210705)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797945628",
       "publishedAt": "2026-12-22T08:57:15.000Z",
-      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: compiling a 16-layer Llama for training takes 3.0% fewer instructions with this PR alone. Tracing calls these two functions on near",
+      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: compiling a 16-layer Llama for training takes 1.0% fewer instructions with this PR alone. Node.is_impure decides whether dead code ",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -299,15 +349,15 @@
       ]
     },
     {
-      "title": "trunk/863e8d3b46bb301cb7298eb42e6530ef97f9817f: [aot_autograd] Format training graphs only when they are read (#210677)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F863e8d3b46bb301cb7298eb42e6530ef97f9817f",
-      "publishedAt": "2026-12-22T08:57:15.000Z",
-      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: compiling a 16-layer Llama for training takes 7.1% fewer instructions with this PR alone, whenever the AOTAutograd cache isn't in u",
+      "title": "viable/strict/1797943814",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797943814",
+      "publishedAt": "2026-12-22T08:41:51.000Z",
+      "summary": "[Testcase Refactoring] Tag test_format_utils.py with hw_classificatio…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-rl"
+        "topic-frameworks"
       ]
     },
     {
@@ -347,18 +397,6 @@
       ]
     },
     {
-      "title": "trunk/466119bcb48b5129469644d96a001f2c538e847c",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F466119bcb48b5129469644d96a001f2c538e847c",
-      "publishedAt": "2026-12-22T04:14:23.000Z",
-      "summary": "[aoti] Clone outputs that alias a constant through a fallback view op…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "viable/strict/1797924080",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797924080",
       "publishedAt": "2026-12-22T02:00:41.000Z",
@@ -384,29 +422,15 @@
       ]
     },
     {
-      "title": "trunk/6599fdb7d016935f224a0d99541548d6b525a3b1",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6599fdb7d016935f224a0d99541548d6b525a3b1",
-      "publishedAt": "2026-12-22T01:24:05.000Z",
-      "summary": "[sentinel-oncall][inductor_autotuning_cache] Keep bundled autotune en…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
-      "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
-      "publishedAt": "2026-12-21T21:26:31.000Z",
-      "summary": "CoreWeave compute in 2026: first production workloads on NVIDIA Vera Rubin NVL72, MLPerf and ClusterMAX leadership, up to 65% lower inference TCO, and putting agents to work.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
       "kind": "lab",
       "topics": [
-        "topic-gpus",
-        "topic-inference",
-        "topic-orchestration"
+        "topic-frameworks"
       ]
     },
     {
@@ -628,18 +652,6 @@
       "kind": "lab",
       "topics": [
         "topic-rl"
-      ]
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
@@ -1075,18 +1087,6 @@
       "kind": "lab",
       "topics": [
         "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "publishedAt": "2026-12-10T17:06:40.000Z",
-      "summary": "",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
