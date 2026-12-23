@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-23T08:17:41.577Z",
+  "lastSyncedAt": "2026-12-23T16:59:59.386Z",
   "totalItems": 126,
   "sources": [
     {
@@ -215,8 +215,14 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 4,
+      "signalCount": 5,
       "items": [
+        {
+          "title": "viable/strict/1798037420",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798037420",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-23T10:48:07.000Z"
+        },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
@@ -281,10 +287,10 @@
   ],
   "items": [
     {
-      "title": "trunk/40769101ec3e1170ce9ecbda5a26c64edb2d8823",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F40769101ec3e1170ce9ecbda5a26c64edb2d8823",
-      "publishedAt": "2026-12-23T08:12:40.000Z",
-      "summary": "Avoid introducing input-output or output-output aliasing in joint_gra…",
+      "title": "viable/strict/1798039250: [inductor] fix cudagraph generation during backward (#209084)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798039250",
+      "publishedAt": "2026-12-23T11:29:12.000Z",
+      "summary": "Linked issue or supporting maintainer Supported by @Isalia20 Summary (human written only) found while checking graph breaks in inkling_mm, flex_attention, while training in reduce-overhead mode. in cudagraph every compiled graph shares one ",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -293,10 +299,35 @@
       ]
     },
     {
-      "title": "trunk/8015834eb8bfb4abfa1b1cb8ef932d6e8d1523ba",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8015834eb8bfb4abfa1b1cb8ef932d6e8d1523ba",
-      "publishedAt": "2026-12-23T04:17:04.000Z",
-      "summary": "[Testcase Refactoring] Add hardware classification labels to test_fsd…",
+      "title": "viable/strict/1798037420",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798037420",
+      "publishedAt": "2026-12-23T10:48:07.000Z",
+      "summary": "[dynamo] fix recompilations caused by 0/1 specialization of dynamic s…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "viable/strict/1798035764: [MPS] Extend gemv t2d to support multiple input rows (#207589)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798035764",
+      "publishedAt": "2026-12-23T10:04:23.000Z",
+      "summary": "Previously, gemv_t2d handled one row of A . With 2–4 rows and row-major B , mm and addmm used MPSGraph. This PR extends gemv_t2d to process up to four rows together, reusing each vector loaded from B across those rows. The kernel selects wi",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "viable/strict/1798032038",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798032038",
+      "publishedAt": "2026-12-23T09:16:29.000Z",
+      "summary": "[Titan][inductor] key the FX graph and AOTAutograd caches on custom o…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -305,10 +336,10 @@
       ]
     },
     {
-      "title": "viable/strict/1798010563",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798010563",
-      "publishedAt": "2026-12-23T03:16:16.000Z",
-      "summary": "[Testcase Refactoring] Add hw_classification to hop and package expor…",
+      "title": "viable/strict/1798021411: [XPU] Support nested fused SDPA on XPU (#205443)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798021411",
+      "publishedAt": "2026-12-23T06:07:50.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes intel/torch-xpu-ops#5896 BC-breaking? No Summary (human written only) Enable strided nested fused SDPA on XPU (companion to merged intel/torch-xpu-ops#6266 ) by registering NestedTensorXPU kernels",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -317,10 +348,10 @@
       ]
     },
     {
-      "title": "viable/strict/1798008690",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798008690",
-      "publishedAt": "2026-12-23T02:52:48.000Z",
-      "summary": "Revert \"[Test] Decouple unbacked SymInt tests from device selection (…",
+      "title": "viable/strict/1798019415",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798019415",
+      "publishedAt": "2026-12-23T05:51:27.000Z",
+      "summary": "[inductor][test] Raise the subprocess timeout in test_static_init_dlo…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -329,40 +360,27 @@
       ]
     },
     {
-      "title": "trunk/78029a51647fabe7c6520b3afb760dc0fc0f9497: [config] Look up the dirty flag once in _make_closure_patcher (#210810)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F78029a51647fabe7c6520b3afb760dc0fc0f9497",
-      "publishedAt": "2026-12-23T02:26:40.000Z",
-      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: calling a function compiled with dynamic=False takes 10.6% fewer instructions with this PR alone. This is the cost of every call, n",
+      "title": "viable/strict/1798015823",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798015823",
+      "publishedAt": "2026-12-23T04:36:31.000Z",
+      "summary": "[FSDP] Break cross-language ref cycle keeping FlatParameter alive ( #2 …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-rl"
+        "topic-distributed"
       ]
     },
     {
-      "title": "viable/strict/1798005025: [inductor] Forward maxnreg from template kernel_options (#209874)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798005025",
-      "publishedAt": "2026-12-23T01:32:53.000Z",
-      "summary": "Linked issue or supporting maintainer Fixes #209873 BC-breaking? No. Summary (human written only) flex_attention(..., kernel_options={\"maxnreg\": N}) is accepted but never reaches triton.compile : template kernels forward only the options in",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Will Nvidia’s Rubin accelerate the AI compute buildout?",
+      "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Epoch AI estimates Nvidia shipped around 200,000 Rubin GPUs in its first quarter on sale through October 2026, worth almost 1.8 million H100 equivalents, though benchmarks suggest Rubin could fall short of its on-paper edge over the GB300.",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI Institute",
+      "kind": "lab",
       "topics": [
-        "topic-kernels",
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798003301",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798003301",
-      "publishedAt": "2026-12-23T01:07:05.000Z",
-      "summary": "[Testcase Refactoring] Split DistributedPatternTests by HardwareClass…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
+        "topic-gpus"
       ]
     },
     {
@@ -992,18 +1010,6 @@
       "url": "https://epoch.ai/data-insights/ai-data-center-build-times",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "summary": "AI data centers take a median of 31 months to reach 100 MW of IT power, but our data spreads from 4 months of construction to nearly five years. Our breakdown of the build time of 65 sites.",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI Institute",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Chips smuggled to China are a shrinking share of global compute after peaking in early 2025",
-      "url": "https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "An analysis of customs records shows that smuggled AI chip imports into China fell from 9% of world compute supply in early 2025 to below 2% in 2026.",
       "sourceId": "epoch-ai",
       "sourceName": "Epoch AI Institute",
       "kind": "lab",
