@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-23T00:09:03.767Z",
-  "totalItems": 119,
+  "lastSyncedAt": "2026-12-23T08:17:41.577Z",
+  "totalItems": 126,
   "sources": [
     {
       "id": "deepmind",
@@ -206,9 +206,8 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "error",
-      "error": "This operation was aborted",
-      "count": 0
+      "status": "ok",
+      "count": 7
     }
   ],
   "emergingParadigms": [
@@ -216,14 +215,8 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 5,
+      "signalCount": 4,
       "items": [
-        {
-          "title": "viable/strict/1797970867",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797970867",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-22T15:54:02.000Z"
-        },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
@@ -288,10 +281,10 @@
   ],
   "items": [
     {
-      "title": "ciflow/trunk/210720: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F210720",
-      "publishedAt": "2026-12-23T00:01:56.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "trunk/40769101ec3e1170ce9ecbda5a26c64edb2d8823",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F40769101ec3e1170ce9ecbda5a26c64edb2d8823",
+      "publishedAt": "2026-12-23T08:12:40.000Z",
+      "summary": "Avoid introducing input-output or output-output aliasing in joint_gra…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -300,10 +293,10 @@
       ]
     },
     {
-      "title": "ciflow/torchtitan/210720: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F210720",
-      "publishedAt": "2026-12-23T00:01:56.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "trunk/8015834eb8bfb4abfa1b1cb8ef932d6e8d1523ba",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8015834eb8bfb4abfa1b1cb8ef932d6e8d1523ba",
+      "publishedAt": "2026-12-23T04:17:04.000Z",
+      "summary": "[Testcase Refactoring] Add hardware classification labels to test_fsd…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -312,10 +305,10 @@
       ]
     },
     {
-      "title": "ciflow/inductor/210720: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Finductor%2F210720",
-      "publishedAt": "2026-12-23T00:01:56.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "viable/strict/1798010563",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798010563",
+      "publishedAt": "2026-12-23T03:16:16.000Z",
+      "summary": "[Testcase Refactoring] Add hw_classification to hop and package expor…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -324,10 +317,47 @@
       ]
     },
     {
-      "title": "viable/strict/1797983437: [ROCm][CI] Mirror ROCm manywheel builders to GHCR (#206632)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797983437",
-      "publishedAt": "2026-12-22T19:32:51.000Z",
-      "summary": "Linked issue or supporting maintainer Supported by @jithunnair-amd BC-breaking? No Summary (human written only) Mirror the manywheel docker images for ROCm to ghcr.io, so ROCm runners can run manylinux tests using container: keyword, withou",
+      "title": "viable/strict/1798008690",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798008690",
+      "publishedAt": "2026-12-23T02:52:48.000Z",
+      "summary": "Revert \"[Test] Decouple unbacked SymInt tests from device selection (…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/78029a51647fabe7c6520b3afb760dc0fc0f9497: [config] Look up the dirty flag once in _make_closure_patcher (#210810)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F78029a51647fabe7c6520b3afb760dc0fc0f9497",
+      "publishedAt": "2026-12-23T02:26:40.000Z",
+      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: calling a function compiled with dynamic=False takes 10.6% fewer instructions with this PR alone. This is the cost of every call, n",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "viable/strict/1798005025: [inductor] Forward maxnreg from template kernel_options (#209874)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798005025",
+      "publishedAt": "2026-12-23T01:32:53.000Z",
+      "summary": "Linked issue or supporting maintainer Fixes #209873 BC-breaking? No. Summary (human written only) flex_attention(..., kernel_options={\"maxnreg\": N}) is accepted but never reaches triton.compile : template kernels forward only the options in",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels",
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798003301",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798003301",
+      "publishedAt": "2026-12-23T01:07:05.000Z",
+      "summary": "[Testcase Refactoring] Split DistributedPatternTests by HardwareClass…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -348,28 +378,93 @@
       ]
     },
     {
-      "title": "viable/strict/1797981650",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797981650",
-      "publishedAt": "2026-12-22T17:34:23.000Z",
-      "summary": "[Profiler] Upgrade Perfetto SDK to v60.0 stable and use sequence-inde…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.37709v1",
+      "publishedAt": "2026-12-22T18:51:19.000Z",
+      "summary": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target model itself to verif",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks"
+        "topic-disagg"
       ]
     },
     {
-      "title": "viable/strict/1797970867",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797970867",
-      "publishedAt": "2026-12-22T15:54:02.000Z",
-      "summary": "[Dynamo] Detect tensor mutations when reconstructing generators ( #185 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
+      "url": "https://arxiv.org/abs/2612.37657v1",
+      "publishedAt": "2026-12-22T18:25:03.000Z",
+      "summary": "Real-time robotic manipulation requires rapid action updates, yet the inference latency of vision-language-action (VLA) policies and world-action models (WAMs) constrains closed-loop responsiveness. To address this limitation, we propose Pi",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks",
-        "topic-disagg"
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+      "url": "https://arxiv.org/abs/2612.37607v1",
+      "publishedAt": "2026-12-22T18:01:23.000Z",
+      "summary": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is c",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "url": "https://arxiv.org/abs/2612.37545v1",
+      "publishedAt": "2026-12-22T17:32:39.000Z",
+      "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "Characterizing GPU Inter-SM Synchronization in Fused LLM Inference",
+      "url": "https://arxiv.org/abs/2612.37482v1",
+      "publishedAt": "2026-12-22T17:00:50.000Z",
+      "summary": "Thread block clusters and distributed shared memory let the streaming multiprocessors (SMs) of NVIDIA Hopper and Blackwell GPUs exchange data directly. With kernel fusion, LLM inference systems now pass results from SM to SM inside one kern",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-kernels",
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "Learning Bundle Auctions for KV-Cache Trading Across Handovers in Vehicular Edge LLM Services",
+      "url": "https://arxiv.org/abs/2612.37445v1",
+      "publishedAt": "2026-12-22T16:43:14.000Z",
+      "summary": "In vehicular edge large language model (LLM) services, retaining the key-value (KV) cache across conversation turns reduces the time to first token (TTFT). An edge computing provider must allocate and price scarce KV memory among competing ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers",
+      "url": "https://arxiv.org/abs/2612.37426v1",
+      "publishedAt": "2026-12-22T16:31:31.000Z",
+      "summary": "Compressing long prefix key-value (KV) caches into compact parametric operators promises $O(1)$-memory inference, as recently formulated by NTK-Attention (Liang et al., 2025). However, scaling static Neural Tangent Kernel (NTK) prefix opera",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-kernels",
+        "topic-attention",
+        "topic-inference"
       ]
     },
     {
@@ -396,18 +491,6 @@
       "kind": "lab",
       "topics": [
         "topic-rl"
-      ]
-    },
-    {
-      "title": "viable/strict/1797963746",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797963746",
-      "publishedAt": "2026-12-22T12:05:23.000Z",
-      "summary": "[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
