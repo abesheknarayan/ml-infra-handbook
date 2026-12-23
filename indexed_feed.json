@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-23T16:59:59.386Z",
+  "lastSyncedAt": "2026-12-23T22:33:11.299Z",
   "totalItems": 126,
   "sources": [
     {
@@ -287,6 +287,30 @@
   ],
   "items": [
     {
+      "title": "Building a Stronger Kenilworth Together",
+      "url": "https://wf.coreweave.com/blog/building-a-stronger-kenilworth-together",
+      "publishedAt": "2026-12-23T18:33:27.000Z",
+      "summary": "Data centers should earn their place in town. In Kenilworth, that looks like ~$29M in tax-equivalent payments and ~$26.7M in community benefits.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798048408",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798048408",
+      "publishedAt": "2026-12-23T13:46:20.000Z",
+      "summary": "[distributed] Skip signals missing on Windows before registering torc…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
+    {
       "title": "viable/strict/1798039250: [inductor] fix cudagraph generation during backward (#209084)",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798039250",
       "publishedAt": "2026-12-23T11:29:12.000Z",
@@ -360,15 +384,15 @@
       ]
     },
     {
-      "title": "viable/strict/1798015823",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798015823",
-      "publishedAt": "2026-12-23T04:36:31.000Z",
-      "summary": "[FSDP] Break cross-language ref cycle keeping FlatParameter alive ( #2 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
       "topics": [
-        "topic-distributed"
+        "topic-frameworks"
       ]
     },
     {
@@ -381,6 +405,18 @@
       "kind": "lab",
       "topics": [
         "topic-gpus"
+      ]
+    },
+    {
+      "title": "How US adults used AI for the 2026 midterms",
+      "url": "https://epoch.ai/publications/how-us-adults-used-ai-2026-midterms",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Half of voters who used AI to research the 2026 midterms say it likely changed how they voted, per a new Epoch AI/PF Global survey of 2,114 US adults.",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI Institute",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
       ]
     },
     {
@@ -636,18 +672,6 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "publishedAt": "2026-12-21T05:44:00.000Z",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
@@ -1006,18 +1030,6 @@
       ]
     },
     {
-      "title": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
-      "url": "https://epoch.ai/data-insights/ai-data-center-build-times",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "AI data centers take a median of 31 months to reach 100 MW of IT power, but our data spreads from 4 months of construction to nearly five years. Our breakdown of the build time of 65 sites.",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI Institute",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Reduce data exposure with enterprise inference security",
       "url": "https://wf.coreweave.com/blog/reduce-data-exposure-with-enterprise-inference-security",
       "publishedAt": "2026-12-11T22:13:18.000Z",
@@ -1078,18 +1090,6 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "AI Predictions for 2027: The year ahead",
-      "url": "https://wf.coreweave.com/blog/ai-predictions-for-2027-the-year-ahead",
-      "publishedAt": "2026-12-10T19:13:14.000Z",
-      "summary": "CoreWeave leaders predict what's next for AI in 2027, from agents with their own budgets to robots learning on the factory floor, and how trust and community will determine where AI gets built.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-orchestration"
       ]
     },
     {
