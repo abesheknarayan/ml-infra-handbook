@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-24T04:49:23.630Z",
-  "totalItems": 112,
+  "lastSyncedAt": "2026-12-24T13:12:50.459Z",
+  "totalItems": 119,
   "sources": [
     {
       "id": "deepmind",
@@ -182,17 +182,17 @@
       "name": "SGLang Releases",
       "kind": "release",
       "url": "https://github.com/sgl-project/sglang/releases.atom",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "This operation was aborted",
+      "count": 0
     },
     {
       "id": "gh-pytorch",
       "name": "PyTorch Releases",
       "kind": "release",
       "url": "https://github.com/pytorch/pytorch/releases.atom",
-      "status": "error",
-      "error": "This operation was aborted",
-      "count": 0
+      "status": "ok",
+      "count": 7
     },
     {
       "id": "gh-triton",
@@ -207,9 +207,8 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "error",
-      "error": "HTTP 429",
-      "count": 0
+      "status": "ok",
+      "count": 7
     }
   ],
   "emergingParadigms": [
@@ -246,6 +245,20 @@
       ]
     },
     {
+      "id": "paradigm-sub4bit",
+      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
+      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
+      "signalCount": 1,
+      "items": [
+        {
+          "title": "TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving",
+          "url": "https://arxiv.org/abs/2612.39491v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-12-23T16:50:37.000Z"
+        }
+      ]
+    },
+    {
       "id": "paradigm-kernel-ai",
       "name": "Autonomous Kernel Synthesis & Discovery",
       "description": "RL-guided and evolutionary agents (AlphaEvolve, KernelBench) automatically writing, verifying, and optimizing CUDA, Triton, and PTX kernels.",
@@ -267,13 +280,6 @@
       "items": []
     },
     {
-      "id": "paradigm-sub4bit",
-      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
-      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
-      "signalCount": 0,
-      "items": []
-    },
-    {
       "id": "paradigm-non-ar",
       "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
       "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
@@ -282,6 +288,116 @@
     }
   ],
   "items": [
+    {
+      "title": "trunk/b31190c6649f7fc4eae319ce660618b44cdeb6b6: Fix out-of-range shift counts on MPS (#202784)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fb31190c6649f7fc4eae319ce660618b44cdeb6b6",
+      "publishedAt": "2026-12-24T09:51:29.000Z",
+      "summary": "Go through the following checklist Passes lint ( spin fixlint ) Added/updated tests Updated documentation (if applicable) Included benchmark results (for PRs impacting perf) Linked issue or supporting maintainer ml-explore/mlx#4694 Summary ",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "v0.36.0rc2",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+      "publishedAt": "2026-12-24T09:14:36.000Z",
+      "summary": "[Bugfix][MiniMax-M3] Chunk eager vision tower forward to bound peak a…",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/71957e488ba4a630d700a4ce97d91f13da178de0",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F71957e488ba4a630d700a4ce97d91f13da178de0",
+      "publishedAt": "2026-12-24T07:48:26.000Z",
+      "summary": "[inductor] realize cpu flex attention captures before lowering score/…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "viable/strict/1798107781",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798107781",
+      "publishedAt": "2026-12-24T05:44:00.000Z",
+      "summary": "[dispatcher] Skip forward gradient lookups when no forward AD level i…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/84860e512ce541545e9ffd13d571a6f4c8c34672",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F84860e512ce541545e9ffd13d571a6f4c8c34672",
+      "publishedAt": "2026-12-24T05:44:00.000Z",
+      "summary": "[dispatcher] Skip copying the default saved tensor hook stack in Thre…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/852a893581aed6bc0f7f0b1e4851781260608652",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F852a893581aed6bc0f7f0b1e4851781260608652",
+      "publishedAt": "2026-12-24T05:44:00.000Z",
+      "summary": "[dispatcher] Skip forward gradient lookups when no forward AD level i…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/89e495d06ddf63722978a860b67cb167b4e52017: [dispatcher] Copy autocast dtypes in bulk in ThreadLocalState (#210697)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F89e495d06ddf63722978a860b67cb167b4e52017",
+      "publishedAt": "2026-12-24T05:44:00.000Z",
+      "summary": "Linked issue or supporting maintainer Supported by @aorenste BC-breaking? No Summary (human written only) Save and restore autocast dtypes as a single array instead of visiting each device type separately. This reduces the cost of installin",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/9361c9a2557d638bff598c23c0268984af38cca4",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9361c9a2557d638bff598c23c0268984af38cca4",
+      "publishedAt": "2026-12-24T02:36:11.000Z",
+      "summary": "[Testcase Refactoring] Decouple test_cpu_repro.py from CUDA-specific …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+      "url": "https://arxiv.org/abs/2612.39729v1",
+      "publishedAt": "2026-12-23T18:48:25.000Z",
+      "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurre",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-distributed",
+        "topic-inference"
+      ]
+    },
     {
       "title": "Building a Stronger Kenilworth Together",
       "url": "https://wf.coreweave.com/blog/building-a-stronger-kenilworth-together",
@@ -292,6 +408,82 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+      "url": "https://arxiv.org/abs/2612.39676v1",
+      "publishedAt": "2026-12-23T18:26:43.000Z",
+      "summary": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can i",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving",
+      "url": "https://arxiv.org/abs/2612.39579v1",
+      "publishedAt": "2026-12-23T17:32:51.000Z",
+      "summary": "Large language model serving systems use tiered key-value (KV) caches to reduce time to first token (TTFT). Fetching KV state from an SSD can be slower than recomputation. A prefetch timeout lets SGLang recompute missing KV state, but a blo",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-attention",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
+      "url": "https://arxiv.org/abs/2612.39531v1",
+      "publishedAt": "2026-12-23T17:13:50.000Z",
+      "summary": "Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs, yet single-grid task-token models hide hundreds of millions of per-puzzle embedding parameters and overfit few-shot demos, whil",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving",
+      "url": "https://arxiv.org/abs/2612.39491v1",
+      "publishedAt": "2026-12-23T16:50:37.000Z",
+      "summary": "Low-bit LLM serving increasingly targets W4A8 execution, where 4-bit weights reduce memory traffic while 8-bit activations retain a high-throughput Tensor Core path. NVFP4 is an attractive checkpoint format for this regime because its E2M1 ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-quantization",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "Before the Question Arrives: Causal Evidence Budgeting for Streaming Video Understanding",
+      "url": "https://arxiv.org/abs/2612.39466v1",
+      "publishedAt": "2026-12-23T16:32:58.000Z",
+      "summary": "Streaming video understanding is crucial for AI systems to interpret dynamic environments, yet providing accurate, real-time responses remains challenging. Models must process a growing visual history within limited context and memory budge",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.39449v1",
+      "publishedAt": "2026-12-23T16:23:43.000Z",
+      "summary": "Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in later turns. BatonKV allocates visual KV along the grouped-query attention (GQA) head dimension:",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
       ]
     },
     {
@@ -388,30 +580,6 @@
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v1.0.0",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-      "publishedAt": "2026-12-22T07:54:02.000Z",
-      "summary": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings tha",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "v1.0.1",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
-      "publishedAt": "2026-12-22T05:08:06.000Z",
-      "summary": "Highlights 2256 PRs from 485 contributors. New models Model Type Cookbook Qwen4-35B-A3B LLM / VLM link Mistral-Large-4 LLM / VLM link Inkling-2-Small LLM / VLM link Inkling-2-Mini LLM / VLM link Hy4 LLM / VLM link Hy4-flash LLM / VLM link A",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
@@ -1013,18 +1181,6 @@
       ]
     },
     {
-      "title": "v0.35.0rc0",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
-      "publishedAt": "2026-12-01T18:27:20.000Z",
-      "summary": "[KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…",
-      "sourceId": "gh-vllm",
-      "sourceName": "vLLM Releases",
-      "kind": "release",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
       "title": "My recent talks on the state of post-training & open models",
       "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
       "publishedAt": "2026-11-30T14:15:28.000Z",
@@ -1061,18 +1217,6 @@
       ]
     },
     {
-      "title": "router-v0.1.0",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/router-v0.1.0",
-      "publishedAt": "2026-11-18T00:34:15.000Z",
-      "summary": "[CI] sgl-router: Release the router image and PyPI wheel from router-…",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
       "url": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/",
       "publishedAt": "2026-11-11T17:00:38.000Z",
@@ -1080,18 +1224,6 @@
       "sourceId": "meta-eng",
       "sourceName": "Engineering at Meta",
       "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.5.23",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.23",
-      "publishedAt": "2026-11-02T22:14:10.000Z",
-      "summary": "Highlights 1007 PRs from 257 contributors. New models Model Type Cookbook Muse Spark Open LLM / VLM link Beam-1.0 LLM / VLM link MiniMax-M3.1-Flash LLM / VLM link MiniCPM-V 4.7 LLM / VLM link Kev LLM / VLM link Cosmos3-Nano-Sim (Bimanual, T",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
@@ -1106,18 +1238,6 @@
       "kind": "release",
       "topics": [
         "topic-kernels",
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.5.22",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.22",
-      "publishedAt": "2026-10-19T05:55:53.000Z",
-      "summary": "Highlights 950 PRs from 245 contributors. New models Model Type Cookbook Clef / Clef Flash LLM / VLM link PPLX-Decider v1 / v1.1 LLM / VLM link EmbeddingGemma 2 LLM / VLM link LLaDA2.2 LLM / VLM HunyuanImage-3.0-Instruct Diffusion link Kand",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
-      "topics": [
         "topic-frameworks"
       ]
     },
@@ -1140,18 +1260,6 @@
       "summary": "gfx950 tutorial pin v3.0: upstream main at 3b0c7f0 (PR #12209 , the …",
       "sourceId": "gh-triton",
       "sourceName": "Triton Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.5.21",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.21",
-      "publishedAt": "2026-10-02T19:42:55.000Z",
-      "summary": "Highlights 779 PRs from 227 contributors. New models Model Type Cookbook DeepSeek-V4.1 Flash LLM / VLM link GigaChat 3.5 LLM / VLM link IQuest-Q1 LLM / VLM link MiMo-V2.6 / MiMo-V2.6-Pro LLM / VLM link Ling-3.0-flash-VL LLM / VLM link Diffu",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks"
@@ -1189,18 +1297,6 @@
       "sourceId": "tim-dettmers",
       "sourceName": "Tim Dettmers",
       "kind": "engineer",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.5.20",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.20",
-      "publishedAt": "2026-09-18T22:41:33.000Z",
-      "summary": "Highlights 713 PRs from 237 contributors. New models in this release (see the cookbook for all supported models): Model Type PRs Cookbook GLM-5.3-Flash Autoregressive #36507 , #38621 link Hy4-Preview Autoregressive #36805 link Qwen3.8-Flash",
-      "sourceId": "gh-sglang",
-      "sourceName": "SGLang Releases",
-      "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
