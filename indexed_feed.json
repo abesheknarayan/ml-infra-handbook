@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-23T22:33:11.299Z",
-  "totalItems": 126,
+  "lastSyncedAt": "2026-12-24T04:49:23.630Z",
+  "totalItems": 112,
   "sources": [
     {
       "id": "deepmind",
@@ -190,8 +190,9 @@
       "name": "PyTorch Releases",
       "kind": "release",
       "url": "https://github.com/pytorch/pytorch/releases.atom",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "This operation was aborted",
+      "count": 0
     },
     {
       "id": "gh-triton",
@@ -206,8 +207,9 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "HTTP 429",
+      "count": 0
     }
   ],
   "emergingParadigms": [
@@ -215,14 +217,8 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 5,
+      "signalCount": 4,
       "items": [
-        {
-          "title": "viable/strict/1798037420",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798037420",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-23T10:48:07.000Z"
-        },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
@@ -299,95 +295,22 @@
       ]
     },
     {
-      "title": "viable/strict/1798048408",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798048408",
-      "publishedAt": "2026-12-23T13:46:20.000Z",
-      "summary": "[distributed] Skip signals missing on Windows before registering torc…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "viable/strict/1798039250: [inductor] fix cudagraph generation during backward (#209084)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798039250",
-      "publishedAt": "2026-12-23T11:29:12.000Z",
-      "summary": "Linked issue or supporting maintainer Supported by @Isalia20 Summary (human written only) found while checking graph breaks in inkling_mm, flex_attention, while training in reduce-overhead mode. in cudagraph every compiled graph shares one ",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798037420",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798037420",
-      "publishedAt": "2026-12-23T10:48:07.000Z",
-      "summary": "[dynamo] fix recompilations caused by 0/1 specialization of dynamic s…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "viable/strict/1798035764: [MPS] Extend gemv t2d to support multiple input rows (#207589)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798035764",
-      "publishedAt": "2026-12-23T10:04:23.000Z",
-      "summary": "Previously, gemv_t2d handled one row of A . With 2–4 rows and row-major B , mm and addmm used MPSGraph. This PR extends gemv_t2d to process up to four rows together, reusing each vector loaded from B across those rows. The kernel selects wi",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels"
-      ]
-    },
-    {
-      "title": "viable/strict/1798032038",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798032038",
-      "publishedAt": "2026-12-23T09:16:29.000Z",
-      "summary": "[Titan][inductor] key the FX graph and AOTAutograd caches on custom o…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798021411: [XPU] Support nested fused SDPA on XPU (#205443)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798021411",
-      "publishedAt": "2026-12-23T06:07:50.000Z",
-      "summary": "Linked issue or supporting maintainer Fixes intel/torch-xpu-ops#5896 BC-breaking? No Summary (human written only) Enable strided nested fused SDPA on XPU (companion to merged intel/torch-xpu-ops#6266 ) by registering NestedTensorXPU kernels",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798019415",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798019415",
-      "publishedAt": "2026-12-23T05:51:27.000Z",
-      "summary": "[inductor][test] Raise the subprocess timeout in test_static_init_dlo…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News & Research",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
@@ -429,96 +352,6 @@
       "kind": "lab",
       "topics": [
         "topic-rl"
-      ]
-    },
-    {
-      "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.37709v1",
-      "publishedAt": "2026-12-22T18:51:19.000Z",
-      "summary": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target model itself to verif",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
-      "url": "https://arxiv.org/abs/2612.37657v1",
-      "publishedAt": "2026-12-22T18:25:03.000Z",
-      "summary": "Real-time robotic manipulation requires rapid action updates, yet the inference latency of vision-language-action (VLA) policies and world-action models (WAMs) constrains closed-loop responsiveness. To address this limitation, we propose Pi",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
-      "url": "https://arxiv.org/abs/2612.37607v1",
-      "publishedAt": "2026-12-22T18:01:23.000Z",
-      "summary": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is c",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
-      "url": "https://arxiv.org/abs/2612.37545v1",
-      "publishedAt": "2026-12-22T17:32:39.000Z",
-      "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "Characterizing GPU Inter-SM Synchronization in Fused LLM Inference",
-      "url": "https://arxiv.org/abs/2612.37482v1",
-      "publishedAt": "2026-12-22T17:00:50.000Z",
-      "summary": "Thread block clusters and distributed shared memory let the streaming multiprocessors (SMs) of NVIDIA Hopper and Blackwell GPUs exchange data directly. With kernel fusion, LLM inference systems now pass results from SM to SM inside one kern",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-kernels",
-        "topic-distributed"
-      ]
-    },
-    {
-      "title": "Learning Bundle Auctions for KV-Cache Trading Across Handovers in Vehicular Edge LLM Services",
-      "url": "https://arxiv.org/abs/2612.37445v1",
-      "publishedAt": "2026-12-22T16:43:14.000Z",
-      "summary": "In vehicular edge large language model (LLM) services, retaining the key-value (KV) cache across conversation turns reduces the time to first token (TTFT). An edge computing provider must allocate and price scarce KV memory among competing ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers",
-      "url": "https://arxiv.org/abs/2612.37426v1",
-      "publishedAt": "2026-12-22T16:31:31.000Z",
-      "summary": "Compressing long prefix key-value (KV) caches into compact parametric operators promises $O(1)$-memory inference, as recently formulated by NTK-Attention (Liang et al., 2025). However, scaling static Neural Tangent Kernel (NTK) prefix opera",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-kernels",
-        "topic-attention",
-        "topic-inference"
       ]
     },
     {
@@ -660,18 +493,6 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "publishedAt": "2026-12-21T06:00:00.000Z",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News & Research",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "publishedAt": "2026-12-21T05:44:00.000Z",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "sourceId": "openai",
       "sourceName": "OpenAI News & Research",
       "kind": "lab",
