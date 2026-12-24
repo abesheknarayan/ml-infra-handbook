@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-24T19:46:04.591Z",
-  "totalItems": 119,
+  "lastSyncedAt": "2026-12-24T23:53:23.003Z",
+  "totalItems": 126,
   "sources": [
     {
       "id": "deepmind",
@@ -190,9 +190,8 @@
       "name": "PyTorch Releases",
       "kind": "release",
       "url": "https://github.com/pytorch/pytorch/releases.atom",
-      "status": "error",
-      "error": "This operation was aborted",
-      "count": 0
+      "status": "ok",
+      "count": 7
     },
     {
       "id": "gh-triton",
@@ -289,6 +288,43 @@
   ],
   "items": [
     {
+      "title": "v0.36.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "publishedAt": "2026-12-24T22:26:14.000Z",
+      "summary": "[CI/Build] Mirror release images to the Hugging Face container regist…",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/280456343ad815e7f63d8ca3d8619da981174d94: [CI] Load setup-linux from pytorch/test-infra (#211070)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F280456343ad815e7f63d8ca3d8619da981174d94",
+      "publishedAt": "2026-12-24T22:19:51.000Z",
+      "summary": "Linked issue or supporting maintainer Part of #210248 . Depends on pytorch/test-infra#9876 . BC-breaking? No Summary (human written only) Agent details (if applicable) Jobs keep failing in \"Set up job\" with 429 Too Many Requests from codelo",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "trunk/39036ee45f65f7c2676f5908e8c5998439f237f2: [inductor] port sym_sum to accept symints args (#210819)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F39036ee45f65f7c2676f5908e8c5998439f237f2",
+      "publishedAt": "2026-12-24T20:26:05.000Z",
+      "summary": "Linked issue or supporting maintainer Supported by @jansel Summary (human written only) as per title repro code: import torch def fn ( x , y ): return torch . sym_sum ([ x . shape [ 0 ], y . shape [ 0 ], 3 ]) torch . compile ( fn , dynamic ",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "Building a Stronger Kenilworth Together",
       "url": "https://wf.coreweave.com/blog/building-a-stronger-kenilworth-together",
       "publishedAt": "2026-12-24T15:36:30.000Z",
@@ -310,6 +346,67 @@
       "kind": "release",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/71957e488ba4a630d700a4ce97d91f13da178de0",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F71957e488ba4a630d700a4ce97d91f13da178de0",
+      "publishedAt": "2026-12-24T07:48:26.000Z",
+      "summary": "[inductor] realize cpu flex attention captures before lowering score/…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "viable/strict/1798107781",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798107781",
+      "publishedAt": "2026-12-24T05:44:00.000Z",
+      "summary": "[dispatcher] Skip forward gradient lookups when no forward AD level i…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/84860e512ce541545e9ffd13d571a6f4c8c34672",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F84860e512ce541545e9ffd13d571a6f4c8c34672",
+      "publishedAt": "2026-12-24T05:44:00.000Z",
+      "summary": "[dispatcher] Skip copying the default saved tensor hook stack in Thre…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/852a893581aed6bc0f7f0b1e4851781260608652",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F852a893581aed6bc0f7f0b1e4851781260608652",
+      "publishedAt": "2026-12-24T05:44:00.000Z",
+      "summary": "[dispatcher] Skip forward gradient lookups when no forward AD level i…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/9361c9a2557d638bff598c23c0268984af38cca4",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9361c9a2557d638bff598c23c0268984af38cca4",
+      "publishedAt": "2026-12-24T02:36:11.000Z",
+      "summary": "[Testcase Refactoring] Decouple test_cpu_repro.py from CUDA-specific …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
       ]
     },
     {
@@ -1081,18 +1178,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.35.0rc1",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
-      "publishedAt": "2026-12-04T17:25:36.000Z",
-      "summary": "[Dependency] Bump flashinfer-python to 0.7.6.post1 to restore SM90 AO…",
-      "sourceId": "gh-vllm",
-      "sourceName": "vLLM Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels"
       ]
     },
     {
