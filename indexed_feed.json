@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-24T23:53:23.003Z",
-  "totalItems": 126,
+  "lastSyncedAt": "2026-12-25T04:34:37.912Z",
+  "totalItems": 119,
   "sources": [
     {
       "id": "deepmind",
@@ -206,8 +206,9 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "This operation was aborted",
+      "count": 0
     }
   ],
   "emergingParadigms": [
@@ -215,8 +216,14 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 4,
+      "signalCount": 5,
       "items": [
+        {
+          "title": "trunk/5ddbbf288e2ce5d9b1ab7de3e336a00ac79e7273",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5ddbbf288e2ce5d9b1ab7de3e336a00ac79e7273",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-25T03:04:26.000Z"
+        },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
@@ -244,20 +251,6 @@
       ]
     },
     {
-      "id": "paradigm-sub4bit",
-      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
-      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving",
-          "url": "https://arxiv.org/abs/2612.39491v1",
-          "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-12-23T16:50:37.000Z"
-        }
-      ]
-    },
-    {
       "id": "paradigm-kernel-ai",
       "name": "Autonomous Kernel Synthesis & Discovery",
       "description": "RL-guided and evolutionary agents (AlphaEvolve, KernelBench) automatically writing, verifying, and optimizing CUDA, Triton, and PTX kernels.",
@@ -279,6 +272,13 @@
       "items": []
     },
     {
+      "id": "paradigm-sub4bit",
+      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
+      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
+      "signalCount": 0,
+      "items": []
+    },
+    {
       "id": "paradigm-non-ar",
       "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
       "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
@@ -288,37 +288,97 @@
   ],
   "items": [
     {
-      "title": "v0.36.0",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-      "publishedAt": "2026-12-24T22:26:14.000Z",
-      "summary": "[CI/Build] Mirror release images to the Hugging Face container regist…",
-      "sourceId": "gh-vllm",
-      "sourceName": "vLLM Releases",
+      "title": "trunk/c9a2c54cbe2506365db8e1aa34ea3eea6637f4fe",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fc9a2c54cbe2506365db8e1aa34ea3eea6637f4fe",
+      "publishedAt": "2026-12-25T04:29:10.000Z",
+      "summary": "[Spin] Skip lintrunner initialization when selected linters don't req…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "trunk/280456343ad815e7f63d8ca3d8619da981174d94: [CI] Load setup-linux from pytorch/test-infra (#211070)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F280456343ad815e7f63d8ca3d8619da981174d94",
-      "publishedAt": "2026-12-24T22:19:51.000Z",
-      "summary": "Linked issue or supporting maintainer Part of #210248 . Depends on pytorch/test-infra#9876 . BC-breaking? No Summary (human written only) Agent details (if applicable) Jobs keep failing in \"Set up job\" with 429 Too Many Requests from codelo",
+      "title": "ciflow/xpu/210482: [XPU] Move the n-1 Linux CI image to OMIX 0.5.0",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210482",
+      "publishedAt": "2026-12-25T03:25:33.000Z",
+      "summary": "Keep n-1 one OMIX release behind n, which this PR moves to 0.6.0. Test Plan: bash -n .ci/docker/build.sh git diff --check lintrunner .ci/docker/build.sh The n-1 image build is pending CI. Authored with AI assistance.",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/5ddbbf288e2ce5d9b1ab7de3e336a00ac79e7273",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5ddbbf288e2ce5d9b1ab7de3e336a00ac79e7273",
+      "publishedAt": "2026-12-25T03:04:26.000Z",
+      "summary": "[dynamo] Fix test_advanced_contextmanager_as_argument_error for the n…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks",
-        "topic-rl"
+        "topic-disagg"
       ]
     },
     {
-      "title": "trunk/39036ee45f65f7c2676f5908e8c5998439f237f2: [inductor] port sym_sum to accept symints args (#210819)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F39036ee45f65f7c2676f5908e8c5998439f237f2",
-      "publishedAt": "2026-12-24T20:26:05.000Z",
-      "summary": "Linked issue or supporting maintainer Supported by @jansel Summary (human written only) as per title repro code: import torch def fn ( x , y ): return torch . sym_sum ([ x . shape [ 0 ], y . shape [ 0 ], 3 ]) torch . compile ( fn , dynamic ",
+      "title": "trunk/f3e92a6baba950e95344b77289dd8ed36e8ddfff",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Ff3e92a6baba950e95344b77289dd8ed36e8ddfff",
+      "publishedAt": "2026-12-25T02:08:50.000Z",
+      "summary": "[XPU][Inductor] Skip AOT eager compatibility test pending XPUGraph RN…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/93a9956ec345279d30476acf559e2c773aeb744a",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F93a9956ec345279d30476acf559e2c773aeb744a",
+      "publishedAt": "2026-12-25T01:44:50.000Z",
+      "summary": "[BE] Replace scalar bit loop with std::popcnt in `_sobol_engine_scr…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/dcc4f6bf180b5b899bf875c2be6e3dcaee965ca0",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fdcc4f6bf180b5b899bf875c2be6e3dcaee965ca0",
+      "publishedAt": "2026-12-25T01:39:19.000Z",
+      "summary": "[serialization] Validate sparse results during weights-only unpicklin…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/978819e2a35313e448ca1ff46f2e83e5ed3d35f8",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F978819e2a35313e448ca1ff46f2e83e5ed3d35f8",
+      "publishedAt": "2026-12-25T01:21:44.000Z",
+      "summary": "Replace remaining std::vector erase-remove idioms with std::erase_if …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "v0.36.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "publishedAt": "2026-12-24T22:26:14.000Z",
+      "summary": "[CI/Build] Mirror release images to the Hugging Face container regist…",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks"
@@ -346,156 +406,6 @@
       "kind": "release",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/71957e488ba4a630d700a4ce97d91f13da178de0",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F71957e488ba4a630d700a4ce97d91f13da178de0",
-      "publishedAt": "2026-12-24T07:48:26.000Z",
-      "summary": "[inductor] realize cpu flex attention captures before lowering score/…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "viable/strict/1798107781",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798107781",
-      "publishedAt": "2026-12-24T05:44:00.000Z",
-      "summary": "[dispatcher] Skip forward gradient lookups when no forward AD level i…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/84860e512ce541545e9ffd13d571a6f4c8c34672",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F84860e512ce541545e9ffd13d571a6f4c8c34672",
-      "publishedAt": "2026-12-24T05:44:00.000Z",
-      "summary": "[dispatcher] Skip copying the default saved tensor hook stack in Thre…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/852a893581aed6bc0f7f0b1e4851781260608652",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F852a893581aed6bc0f7f0b1e4851781260608652",
-      "publishedAt": "2026-12-24T05:44:00.000Z",
-      "summary": "[dispatcher] Skip forward gradient lookups when no forward AD level i…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/9361c9a2557d638bff598c23c0268984af38cca4",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9361c9a2557d638bff598c23c0268984af38cca4",
-      "publishedAt": "2026-12-24T02:36:11.000Z",
-      "summary": "[Testcase Refactoring] Decouple test_cpu_repro.py from CUDA-specific …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
-      "url": "https://arxiv.org/abs/2612.39729v1",
-      "publishedAt": "2026-12-23T18:48:25.000Z",
-      "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurre",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-distributed",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
-      "url": "https://arxiv.org/abs/2612.39676v1",
-      "publishedAt": "2026-12-23T18:26:43.000Z",
-      "summary": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can i",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving",
-      "url": "https://arxiv.org/abs/2612.39579v1",
-      "publishedAt": "2026-12-23T17:32:51.000Z",
-      "summary": "Large language model serving systems use tiered key-value (KV) caches to reduce time to first token (TTFT). Fetching KV state from an SSD can be slower than recomputation. A prefetch timeout lets SGLang recompute missing KV state, but a blo",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-attention",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
-      "url": "https://arxiv.org/abs/2612.39531v1",
-      "publishedAt": "2026-12-23T17:13:50.000Z",
-      "summary": "Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs, yet single-grid task-token models hide hundreds of millions of per-puzzle embedding parameters and overfit few-shot demos, whil",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving",
-      "url": "https://arxiv.org/abs/2612.39491v1",
-      "publishedAt": "2026-12-23T16:50:37.000Z",
-      "summary": "Low-bit LLM serving increasingly targets W4A8 execution, where 4-bit weights reduce memory traffic while 8-bit activations retain a high-throughput Tensor Core path. NVFP4 is an attractive checkpoint format for this regime because its E2M1 ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-quantization",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Before the Question Arrives: Causal Evidence Budgeting for Streaming Video Understanding",
-      "url": "https://arxiv.org/abs/2612.39466v1",
-      "publishedAt": "2026-12-23T16:32:58.000Z",
-      "summary": "Streaming video understanding is crucial for AI systems to interpret dynamic environments, yet providing accurate, real-time responses remains challenging. Models must process a growing visual history within limited context and memory budge",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
-      "url": "https://arxiv.org/abs/2612.39449v1",
-      "publishedAt": "2026-12-23T16:23:43.000Z",
-      "summary": "Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in later turns. BatonKV allocates visual KV along the grouped-query attention (GQA) head dimension:",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
       ]
     },
     {
