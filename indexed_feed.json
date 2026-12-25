@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-25T13:01:27.486Z",
-  "totalItems": 119,
+  "lastSyncedAt": "2026-12-25T19:33:18.204Z",
+  "totalItems": 126,
   "sources": [
     {
       "id": "deepmind",
@@ -206,9 +206,8 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "error",
-      "error": "This operation was aborted",
-      "count": 0
+      "status": "ok",
+      "count": 7
     }
   ],
   "emergingParadigms": [
@@ -216,14 +215,8 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 5,
+      "signalCount": 4,
       "items": [
-        {
-          "title": "viable/strict/1798183309",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798183309",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-25T03:04:26.000Z"
-        },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
@@ -265,6 +258,20 @@
       ]
     },
     {
+      "id": "paradigm-non-ar",
+      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
+      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
+      "signalCount": 1,
+      "items": [
+        {
+          "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
+          "url": "https://arxiv.org/abs/2612.40980v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-12-24T13:40:31.000Z"
+        }
+      ]
+    },
+    {
       "id": "paradigm-kernel-ai",
       "name": "Autonomous Kernel Synthesis & Discovery",
       "description": "RL-guided and evolutionary agents (AlphaEvolve, KernelBench) automatically writing, verifying, and optimizing CUDA, Triton, and PTX kernels.",
@@ -284,16 +291,45 @@
       "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
       "signalCount": 0,
       "items": []
-    },
-    {
-      "id": "paradigm-non-ar",
-      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
-      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
-      "signalCount": 0,
-      "items": []
     }
   ],
   "items": [
+    {
+      "title": "viable/strict/1798217428",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798217428",
+      "publishedAt": "2026-12-25T12:49:09.000Z",
+      "summary": "[Testcase Refactoring][distributions] Reorganize test_transforms.py (…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798213794",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798213794",
+      "publishedAt": "2026-12-25T11:56:11.000Z",
+      "summary": "[Testcase Refactoring] Split test_c10d_spawn_gloo by hardware classif…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798212045",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798212045",
+      "publishedAt": "2026-12-25T11:01:15.000Z",
+      "summary": "[MPS] Fix index_copy_ silently skipping writes to strided singleton…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
     {
       "title": "v0.36.0",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
@@ -305,6 +341,42 @@
       "topics": [
         "topic-quantization",
         "topic-distributed"
+      ]
+    },
+    {
+      "title": "viable/strict/1798208411",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798208411",
+      "publishedAt": "2026-12-25T10:20:15.000Z",
+      "summary": "[Titan][inductor] Extend scatter_upon_const_tensor to single-index sc…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798206619",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798206619",
+      "publishedAt": "2026-12-25T09:40:47.000Z",
+      "summary": "[Testcase Refactoring] Classify test/test_torch.py for the test-case …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798204828",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798204828",
+      "publishedAt": "2026-12-25T08:59:00.000Z",
+      "summary": "[pr-review] Fall back to the hosted review when the sandbox never sta…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-rl"
       ]
     },
     {
@@ -320,76 +392,27 @@
       ]
     },
     {
-      "title": "viable/strict/1798199471",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798199471",
-      "publishedAt": "2026-12-25T07:33:41.000Z",
-      "summary": "[Inductor] Cache custom autograd.Function graphs in AOTAutogradCache …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.41283v1",
+      "publishedAt": "2026-12-24T17:16:04.000Z",
+      "summary": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation. Existing inter-layer hybrids retain expensiv",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks"
+        "topic-attention"
       ]
     },
     {
-      "title": "viable/strict/1798192190",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798192190",
-      "publishedAt": "2026-12-25T05:20:52.000Z",
-      "summary": "[precompile] Give a custom backend its options in a DynamoTracer capt…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.41143v1",
+      "publishedAt": "2026-12-24T15:39:52.000Z",
+      "summary": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a po",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798190510",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798190510",
-      "publishedAt": "2026-12-25T04:53:29.000Z",
-      "summary": "[Inductor] Add an opt-in pre-start sleep to autotune benchmarking and…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/848357865cbe5ff52b28c9cad15e27caecd409af",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F848357865cbe5ff52b28c9cad15e27caecd409af",
-      "publishedAt": "2026-12-25T04:50:46.000Z",
-      "summary": "[pr-review] Route opted-in authors to the sandbox whatever the percen…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "viable/strict/1798183309",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798183309",
-      "publishedAt": "2026-12-25T03:04:26.000Z",
-      "summary": "[dynamo] Fix test_advanced_contextmanager_as_argument_error for the n…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "viable/strict/1798180128",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798180128",
-      "publishedAt": "2026-12-25T02:08:50.000Z",
-      "summary": "[XPU][Inductor] Skip AOT eager compatibility test pending XPUGraph RN…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
+        "topic-attention"
       ]
     },
     {
@@ -402,6 +425,70 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing",
+      "url": "https://arxiv.org/abs/2612.41054v1",
+      "publishedAt": "2026-12-24T14:30:06.000Z",
+      "summary": "Reasoning language models often continue thinking after their answers have stabilized, yet convergence does not guarantee correctness, and generating trial answers to check whether to stop adds decoding overhead and complicates state restor",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://arxiv.org/abs/2612.41052v1",
+      "publishedAt": "2026-12-24T14:28:30.000Z",
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fi",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "REFORGE: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving",
+      "url": "https://arxiv.org/abs/2612.40988v1",
+      "publishedAt": "2026-12-24T13:46:23.000Z",
+      "summary": "Generative recommendation (GR) has emerged as a promising paradigm for ranking over long user interaction histories, but efficient serving still remains challenging. Existing systems mainly follow two paradigms: full recomputation incurs ex",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
+      "url": "https://arxiv.org/abs/2612.40980v1",
+      "publishedAt": "2026-12-24T13:40:31.000Z",
+      "summary": "State-space language models replace a growing KV cache with a fixed-size recurrent state, but this state can still become a substantial inference cost at scale. Recent state-pruning methods show that the recurrent state dimension can be red",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue",
+      "url": "https://arxiv.org/abs/2612.40932v1",
+      "publishedAt": "2026-12-24T12:55:30.000Z",
+      "summary": "Can a model answer spoken reasoning questions yet misunderstand \"What is your name?\" We adapted 14.95 million speech interface parameters on one RTX PRO 6000 Blackwell GPU, keeping a previously adapted Qwen4-35B-A3B frozen. SherryOmni 1.0 p",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-rl"
       ]
     },
     {
