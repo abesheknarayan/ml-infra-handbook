@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-25T04:34:37.912Z",
+  "lastSyncedAt": "2026-12-25T13:01:27.486Z",
   "totalItems": 119,
   "sources": [
     {
@@ -219,8 +219,8 @@
       "signalCount": 5,
       "items": [
         {
-          "title": "trunk/5ddbbf288e2ce5d9b1ab7de3e336a00ac79e7273",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5ddbbf288e2ce5d9b1ab7de3e336a00ac79e7273",
+          "title": "viable/strict/1798183309",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798183309",
           "sourceName": "PyTorch Releases",
           "publishedAt": "2026-12-25T03:04:26.000Z"
         },
@@ -251,6 +251,20 @@
       ]
     },
     {
+      "id": "paradigm-sub4bit",
+      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
+      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
+      "signalCount": 1,
+      "items": [
+        {
+          "title": "v0.36.0",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+          "sourceName": "vLLM Releases",
+          "publishedAt": "2026-12-25T10:21:27.000Z"
+        }
+      ]
+    },
+    {
       "id": "paradigm-kernel-ai",
       "name": "Autonomous Kernel Synthesis & Discovery",
       "description": "RL-guided and evolutionary agents (AlphaEvolve, KernelBench) automatically writing, verifying, and optimizing CUDA, Triton, and PTX kernels.",
@@ -272,13 +286,6 @@
       "items": []
     },
     {
-      "id": "paradigm-sub4bit",
-      "name": "Sub-Byte & Hardware Microscaling (NVFP4 / MXFP4 / 1.58-bit)",
-      "description": "Block-scaled 4-bit floating point and ternary weight representations designed directly into Blackwell/Rubin-class Tensor Cores.",
-      "signalCount": 0,
-      "items": []
-    },
-    {
       "id": "paradigm-non-ar",
       "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
       "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
@@ -288,10 +295,23 @@
   ],
   "items": [
     {
-      "title": "trunk/c9a2c54cbe2506365db8e1aa34ea3eea6637f4fe",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fc9a2c54cbe2506365db8e1aa34ea3eea6637f4fe",
-      "publishedAt": "2026-12-25T04:29:10.000Z",
-      "summary": "[Spin] Skip lintrunner initialization when selected linters don't req…",
+      "title": "v0.36.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "publishedAt": "2026-12-25T10:21:27.000Z",
+      "summary": "v0.36.0 Highlights This release features 1,055 commits from 427 contributors (107 new)! New models &amp; multimodal support : Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes ( #71659 , #71866 , #6065",
+      "sourceId": "gh-vllm",
+      "sourceName": "vLLM Releases",
+      "kind": "release",
+      "topics": [
+        "topic-quantization",
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "viable/strict/1798202985",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798202985",
+      "publishedAt": "2026-12-25T08:12:07.000Z",
+      "summary": "[Testcase Refactoring] Make test/test_nn.py pass the test-case linter…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -300,10 +320,10 @@
       ]
     },
     {
-      "title": "ciflow/xpu/210482: [XPU] Move the n-1 Linux CI image to OMIX 0.5.0",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210482",
-      "publishedAt": "2026-12-25T03:25:33.000Z",
-      "summary": "Keep n-1 one OMIX release behind n, which this PR moves to 0.6.0. Test Plan: bash -n .ci/docker/build.sh git diff --check lintrunner .ci/docker/build.sh The n-1 image build is pending CI. Authored with AI assistance.",
+      "title": "viable/strict/1798199471",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798199471",
+      "publishedAt": "2026-12-25T07:33:41.000Z",
+      "summary": "[Inductor] Cache custom autograd.Function graphs in AOTAutogradCache …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -312,8 +332,44 @@
       ]
     },
     {
-      "title": "trunk/5ddbbf288e2ce5d9b1ab7de3e336a00ac79e7273",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5ddbbf288e2ce5d9b1ab7de3e336a00ac79e7273",
+      "title": "viable/strict/1798192190",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798192190",
+      "publishedAt": "2026-12-25T05:20:52.000Z",
+      "summary": "[precompile] Give a custom backend its options in a DynamoTracer capt…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798190510",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798190510",
+      "publishedAt": "2026-12-25T04:53:29.000Z",
+      "summary": "[Inductor] Add an opt-in pre-start sleep to autotune benchmarking and…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/848357865cbe5ff52b28c9cad15e27caecd409af",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F848357865cbe5ff52b28c9cad15e27caecd409af",
+      "publishedAt": "2026-12-25T04:50:46.000Z",
+      "summary": "[pr-review] Route opted-in authors to the sandbox whatever the percen…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "viable/strict/1798183309",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798183309",
       "publishedAt": "2026-12-25T03:04:26.000Z",
       "summary": "[dynamo] Fix test_advanced_contextmanager_as_argument_error for the n…",
       "sourceId": "gh-pytorch",
@@ -325,60 +381,12 @@
       ]
     },
     {
-      "title": "trunk/f3e92a6baba950e95344b77289dd8ed36e8ddfff",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Ff3e92a6baba950e95344b77289dd8ed36e8ddfff",
+      "title": "viable/strict/1798180128",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798180128",
       "publishedAt": "2026-12-25T02:08:50.000Z",
       "summary": "[XPU][Inductor] Skip AOT eager compatibility test pending XPUGraph RN…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/93a9956ec345279d30476acf559e2c773aeb744a",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F93a9956ec345279d30476acf559e2c773aeb744a",
-      "publishedAt": "2026-12-25T01:44:50.000Z",
-      "summary": "[BE] Replace scalar bit loop with std::popcnt in `_sobol_engine_scr…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/dcc4f6bf180b5b899bf875c2be6e3dcaee965ca0",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fdcc4f6bf180b5b899bf875c2be6e3dcaee965ca0",
-      "publishedAt": "2026-12-25T01:39:19.000Z",
-      "summary": "[serialization] Validate sparse results during weights-only unpicklin…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/978819e2a35313e448ca1ff46f2e83e5ed3d35f8",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F978819e2a35313e448ca1ff46f2e83e5ed3d35f8",
-      "publishedAt": "2026-12-25T01:21:44.000Z",
-      "summary": "Replace remaining std::vector erase-remove idioms with std::erase_if …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "v0.36.0",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-      "publishedAt": "2026-12-24T22:26:14.000Z",
-      "summary": "[CI/Build] Mirror release images to the Hugging Face container regist…",
-      "sourceId": "gh-vllm",
-      "sourceName": "vLLM Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks"
