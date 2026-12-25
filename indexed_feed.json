@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-25T19:33:18.204Z",
+  "lastSyncedAt": "2026-12-25T23:40:56.627Z",
   "totalItems": 126,
   "sources": [
     {
@@ -295,6 +295,30 @@
   ],
   "items": [
     {
+      "title": "viable/strict/1798233649: [partitioner] Use all_input_nodes when extracting a graph (#211110)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798233649",
+      "publishedAt": "2026-12-25T16:58:53.000Z",
+      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: compiling a 16-layer Llama for training takes 0.8% fewer instructions with this PR alone. To split the joint graph into forward and",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "viable/strict/1798230048: [Inductor] Simplify the padded repeated-cat regression test (#209393)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798230048",
+      "publishedAt": "2026-12-25T15:09:10.000Z",
+      "summary": "Related to #204346 and #204347 Summary Replace test_nested_cat_chunk_values with a smaller reproducer for the layout bug fixed by #192575 . Pooling consumes the transposed sum before the repeated-input cat. Distinct integer-valued inputs ma",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "viable/strict/1798217428",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798217428",
       "publishedAt": "2026-12-25T12:49:09.000Z",
@@ -360,30 +384,6 @@
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798206619",
       "publishedAt": "2026-12-25T09:40:47.000Z",
       "summary": "[Testcase Refactoring] Classify test/test_torch.py for the test-case …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798204828",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798204828",
-      "publishedAt": "2026-12-25T08:59:00.000Z",
-      "summary": "[pr-review] Fall back to the hosted review when the sandbox never sta…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "viable/strict/1798202985",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798202985",
-      "publishedAt": "2026-12-25T08:12:07.000Z",
-      "summary": "[Testcase Refactoring] Make test/test_nn.py pass the test-case linter…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
