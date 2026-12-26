@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-26T12:24:22.649Z",
+  "lastSyncedAt": "2026-12-26T18:37:47.811Z",
   "totalItems": 126,
   "sources": [
     {
@@ -224,12 +224,6 @@
           "publishedAt": "2026-12-26T07:21:32.000Z"
         },
         {
-          "title": "trunk/3543237a2e233847966087354b9d985f5a94a083: [dynamo] Make the stack size analysis cheaper (#211166)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3543237a2e233847966087354b9d985f5a94a083",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-26T07:21:31.000Z"
-        },
-        {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
           "sourceName": "CoreWeave Blog",
@@ -246,6 +240,12 @@
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-09-16T17:38:01.000Z"
+        },
+        {
+          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
+          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -301,8 +301,32 @@
   ],
   "items": [
     {
-      "title": "trunk/49ce6559a1a31e42acdd94e9320db4ef73dced76",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F49ce6559a1a31e42acdd94e9320db4ef73dced76",
+      "title": "viable/strict/1798303795",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798303795",
+      "publishedAt": "2026-12-26T13:04:17.000Z",
+      "summary": "[Inductor][Determinism] Key persistent reduction tie-breaking on outp…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798298463",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798298463",
+      "publishedAt": "2026-12-26T11:22:41.000Z",
+      "summary": "[Testcase Refactoring] Add hw_classification labels to flight recorde…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798292983",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798292983",
       "publishedAt": "2026-12-26T10:01:38.000Z",
       "summary": "[Testcase Refactoring] Split test_functional_differentials by hardwar…",
       "sourceId": "gh-pytorch",
@@ -313,36 +337,10 @@
       ]
     },
     {
-      "title": "trunk/71b970bc905ec13a544318cee900b5d488f9fcfc",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F71b970bc905ec13a544318cee900b5d488f9fcfc",
-      "publishedAt": "2026-12-26T09:23:02.000Z",
-      "summary": "[Testcase Refactoring][FSDP] Decouple optimizer state tests from acce…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-distributed"
-      ]
-    },
-    {
       "title": "viable/strict/1798284016: [dynamo] Only look at submodules to find nested graphs (#211179)",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798284016",
       "publishedAt": "2026-12-26T07:21:32.000Z",
       "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: Dynamo's part of compiling a function with one operator takes 1.5% fewer instructions with this PR alone. After tracing, Dynamo add",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "trunk/3543237a2e233847966087354b9d985f5a94a083: [dynamo] Make the stack size analysis cheaper (#211166)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3543237a2e233847966087354b9d985f5a94a083",
-      "publishedAt": "2026-12-26T07:21:31.000Z",
-      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: compiling a function with 40 graph breaks takes 2.7% fewer instructions with this PR alone, and a function with 12 graph breaks 1.1",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
