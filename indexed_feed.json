@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-26T18:37:47.811Z",
+  "lastSyncedAt": "2026-12-26T23:23:11.393Z",
   "totalItems": 126,
   "sources": [
     {
@@ -301,6 +301,42 @@
   ],
   "items": [
     {
+      "title": "viable/strict/1798321817: Update torch-xpu-ops commit pin (#211057)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798321817",
+      "publishedAt": "2026-12-26T17:29:54.000Z",
+      "summary": "Update the torch-xpu-ops commit to intel/torch-xpu-ops@a4cd5a . Performance: Fuse LayerNorm backward dX and dgamma/dbeta into a single kernel Use SIMD32 and channel tiling in BatchNorm NCHW fused backward Lower foreach elements per work-ite",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "viable/strict/1798312847",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798312847",
+      "publishedAt": "2026-12-26T15:08:54.000Z",
+      "summary": "[Inductor][Windows] Add /bigobj and resolve SLEEF path when link_libt…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798311024",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798311024",
+      "publishedAt": "2026-12-26T15:06:13.000Z",
+      "summary": "[Testcase Refactoring] Add hardware classification labels to test_hsd…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "viable/strict/1798303795",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798303795",
       "publishedAt": "2026-12-26T13:04:17.000Z",
@@ -348,42 +384,6 @@
         "topic-frameworks",
         "topic-disagg",
         "topic-rl"
-      ]
-    },
-    {
-      "title": "viable/strict/1798276820: Update Metamates merge rule (#210834)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798276820",
-      "publishedAt": "2026-12-26T05:10:48.000Z",
-      "summary": "This PR is auto-generated nightly by this action . Updates the Metamates merge rule with active team members. Pull Request resolved: #210834 Approved by: https://github.com/pytorchbot",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798275025",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798275025",
-      "publishedAt": "2026-12-26T04:52:53.000Z",
-      "summary": "[Testcase Refactoring] Add hw_classification and instantiate TestDist…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798273279",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798273279",
-      "publishedAt": "2026-12-26T04:21:24.000Z",
-      "summary": "[Testcase Refactoring] Decouple accelerator tests in test_nan_check.p…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
