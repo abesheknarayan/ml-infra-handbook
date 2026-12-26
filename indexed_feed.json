@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-26T04:31:48.170Z",
-  "totalItems": 119,
+  "lastSyncedAt": "2026-12-26T12:24:22.649Z",
+  "totalItems": 126,
   "sources": [
     {
       "id": "deepmind",
@@ -206,9 +206,8 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "error",
-      "error": "This operation was aborted",
-      "count": 0
+      "status": "ok",
+      "count": 7
     }
   ],
   "emergingParadigms": [
@@ -216,8 +215,20 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 4,
+      "signalCount": 5,
       "items": [
+        {
+          "title": "viable/strict/1798284016: [dynamo] Only look at submodules to find nested graphs (#211179)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798284016",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-26T07:21:32.000Z"
+        },
+        {
+          "title": "trunk/3543237a2e233847966087354b9d985f5a94a083: [dynamo] Make the stack size analysis cheaper (#211166)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3543237a2e233847966087354b9d985f5a94a083",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-26T07:21:31.000Z"
+        },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
@@ -235,12 +246,6 @@
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-09-16T17:38:01.000Z"
-        },
-        {
-          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
-          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -255,6 +260,20 @@
           "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
           "sourceName": "vLLM Releases",
           "publishedAt": "2026-12-25T10:21:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "paradigm-non-ar",
+      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
+      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
+      "signalCount": 1,
+      "items": [
+        {
+          "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
+          "url": "https://arxiv.org/abs/2612.40980v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-12-24T13:40:31.000Z"
         }
       ]
     },
@@ -278,94 +297,90 @@
       "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
       "signalCount": 0,
       "items": []
-    },
-    {
-      "id": "paradigm-non-ar",
-      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
-      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
-      "signalCount": 0,
-      "items": []
     }
   ],
   "items": [
     {
-      "title": "trunk/d8a58b681ced56bd7ee4dbab82f295866a0675d9",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2Fd8a58b681ced56bd7ee4dbab82f295866a0675d9",
+      "title": "trunk/49ce6559a1a31e42acdd94e9320db4ef73dced76",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F49ce6559a1a31e42acdd94e9320db4ef73dced76",
+      "publishedAt": "2026-12-26T10:01:38.000Z",
+      "summary": "[Testcase Refactoring] Split test_functional_differentials by hardwar…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/71b970bc905ec13a544318cee900b5d488f9fcfc",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F71b970bc905ec13a544318cee900b5d488f9fcfc",
+      "publishedAt": "2026-12-26T09:23:02.000Z",
+      "summary": "[Testcase Refactoring][FSDP] Decouple optimizer state tests from acce…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-distributed"
+      ]
+    },
+    {
+      "title": "viable/strict/1798284016: [dynamo] Only look at submodules to find nested graphs (#211179)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798284016",
+      "publishedAt": "2026-12-26T07:21:32.000Z",
+      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: Dynamo's part of compiling a function with one operator takes 1.5% fewer instructions with this PR alone. After tracing, Dynamo add",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "trunk/3543237a2e233847966087354b9d985f5a94a083: [dynamo] Make the stack size analysis cheaper (#211166)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F3543237a2e233847966087354b9d985f5a94a083",
+      "publishedAt": "2026-12-26T07:21:31.000Z",
+      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: compiling a function with 40 graph breaks takes 2.7% fewer instructions with this PR alone, and a function with 12 graph breaks 1.1",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "viable/strict/1798276820: Update Metamates merge rule (#210834)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798276820",
+      "publishedAt": "2026-12-26T05:10:48.000Z",
+      "summary": "This PR is auto-generated nightly by this action . Updates the Metamates merge rule with active team members. Pull Request resolved: #210834 Approved by: https://github.com/pytorchbot",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798275025",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798275025",
+      "publishedAt": "2026-12-26T04:52:53.000Z",
+      "summary": "[Testcase Refactoring] Add hw_classification and instantiate TestDist…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798273279",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798273279",
       "publishedAt": "2026-12-26T04:21:24.000Z",
       "summary": "[Testcase Refactoring] Decouple accelerator tests in test_nan_check.p…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/27c61e26a6036b6ead2f3af7f056e09f75026b8d",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F27c61e26a6036b6ead2f3af7f056e09f75026b8d",
-      "publishedAt": "2026-12-26T03:04:44.000Z",
-      "summary": "[Inductor] Move grouped_mm Triton configs into template heuristics (#…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels",
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/211169: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211169",
-      "publishedAt": "2026-12-26T02:40:15.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/211168: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211168",
-      "publishedAt": "2026-12-26T02:40:06.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/211167: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211167",
-      "publishedAt": "2026-12-26T02:39:56.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/211166: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211166",
-      "publishedAt": "2026-12-26T02:39:48.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/211165: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211165",
-      "publishedAt": "2026-12-26T02:39:38.000Z",
-      "summary": "[ghstack-poisoned]",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -387,6 +402,30 @@
       ]
     },
     {
+      "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.41283v1",
+      "publishedAt": "2026-12-24T17:16:04.000Z",
+      "summary": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation. Existing inter-layer hybrids retain expensiv",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.41143v1",
+      "publishedAt": "2026-12-24T15:39:52.000Z",
+      "summary": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a po",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
       "title": "Building a Stronger Kenilworth Together",
       "url": "https://wf.coreweave.com/blog/building-a-stronger-kenilworth-together",
       "publishedAt": "2026-12-24T15:36:30.000Z",
@@ -396,6 +435,70 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing",
+      "url": "https://arxiv.org/abs/2612.41054v1",
+      "publishedAt": "2026-12-24T14:30:06.000Z",
+      "summary": "Reasoning language models often continue thinking after their answers have stabilized, yet convergence does not guarantee correctness, and generating trial answers to check whether to stop adds decoding overhead and complicates state restor",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://arxiv.org/abs/2612.41052v1",
+      "publishedAt": "2026-12-24T14:28:30.000Z",
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fi",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "REFORGE: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving",
+      "url": "https://arxiv.org/abs/2612.40988v1",
+      "publishedAt": "2026-12-24T13:46:23.000Z",
+      "summary": "Generative recommendation (GR) has emerged as a promising paradigm for ranking over long user interaction histories, but efficient serving still remains challenging. Existing systems mainly follow two paradigms: full recomputation incurs ex",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
+      "url": "https://arxiv.org/abs/2612.40980v1",
+      "publishedAt": "2026-12-24T13:40:31.000Z",
+      "summary": "State-space language models replace a growing KV cache with a fixed-size recurrent state, but this state can still become a substantial inference cost at scale. Recent state-pruning methods show that the recurrent state dimension can be red",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue",
+      "url": "https://arxiv.org/abs/2612.40932v1",
+      "publishedAt": "2026-12-24T12:55:30.000Z",
+      "summary": "Can a model answer spoken reasoning questions yet misunderstand \"What is your name?\" We adapted 14.95 million speech interface parameters on one RTX PRO 6000 Blackwell GPU, keeping a previously adapted Qwen4-35B-A3B frozen. SherryOmni 1.0 p",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-rl"
       ]
     },
     {
