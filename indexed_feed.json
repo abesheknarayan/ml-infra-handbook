@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-27T04:13:31.628Z",
+  "lastSyncedAt": "2026-12-27T12:39:08.510Z",
   "totalItems": 119,
   "sources": [
     {
@@ -117,8 +117,9 @@
       "name": "SemiAnalysis",
       "kind": "lab",
       "url": "https://www.semianalysis.com/feed",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "HTTP 403",
+      "count": 0
     },
     {
       "id": "lilian-weng",
@@ -206,9 +207,8 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "error",
-      "error": "This operation was aborted",
-      "count": 0
+      "status": "ok",
+      "count": 7
     }
   ],
   "emergingParadigms": [
@@ -218,6 +218,18 @@
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
       "signalCount": 4,
       "items": [
+        {
+          "title": "trunk/537b07d8d33a85f817495d4235e91008c4ecb7f2",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F537b07d8d33a85f817495d4235e91008c4ecb7f2",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-27T04:34:35.000Z"
+        },
+        {
+          "title": "trunk/6edd71f5dd4960269510f8afa1a5d9889d270ca2: [dynamo] Don't parse source files for a disabled log (#211233)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6edd71f5dd4960269510f8afa1a5d9889d270ca2",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-27T04:34:35.000Z"
+        },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
@@ -229,18 +241,6 @@
           "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
           "sourceName": "NVIDIA Tech Blog",
           "publishedAt": "2026-12-18T17:00:00.000Z"
-        },
-        {
-          "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
-          "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-09-16T17:38:01.000Z"
-        },
-        {
-          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
-          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -255,6 +255,20 @@
           "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
           "sourceName": "vLLM Releases",
           "publishedAt": "2026-12-25T10:21:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "paradigm-non-ar",
+      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
+      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
+      "signalCount": 1,
+      "items": [
+        {
+          "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
+          "url": "https://arxiv.org/abs/2612.40980v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-12-24T13:40:31.000Z"
         }
       ]
     },
@@ -278,33 +292,14 @@
       "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
       "signalCount": 0,
       "items": []
-    },
-    {
-      "id": "paradigm-non-ar",
-      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
-      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
-      "signalCount": 0,
-      "items": []
     }
   ],
   "items": [
     {
-      "title": "ciflow/xpu/210166",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210166",
-      "publishedAt": "2026-12-27T04:03:46.000Z",
-      "summary": "Compare in opmath in CUDA and MPS threshold kernels to match CPU ( #21 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/211240: Put the config decorator back on the existing test",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211240",
-      "publishedAt": "2026-12-27T01:04:13.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "trunk/40298dafa1fcb8c41e747b0f9503b154a8a681e0",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F40298dafa1fcb8c41e747b0f9503b154a8a681e0",
+      "publishedAt": "2026-12-27T12:06:17.000Z",
+      "summary": "Apply the index_put reinplace alias check to with_effects nodes ( #185 …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -313,10 +308,10 @@
       ]
     },
     {
-      "title": "ciflow/trunk/211239: Put the config decorator back on the existing test",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211239",
-      "publishedAt": "2026-12-27T01:04:12.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "viable/strict/1798359711",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798359711",
+      "publishedAt": "2026-12-27T04:34:36.000Z",
+      "summary": "[aot_autograd] Don't import Inductor's lowerings in the partitioner (…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -325,10 +320,10 @@
       ]
     },
     {
-      "title": "ciflow/trunk/211238: Put the config decorator back on the existing test",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211238",
-      "publishedAt": "2026-12-27T01:04:12.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "trunk/46732ab04d80d52c377974c6cdcfb906fb889a84",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F46732ab04d80d52c377974c6cdcfb906fb889a84",
+      "publishedAt": "2026-12-27T04:34:36.000Z",
+      "summary": "[aot_autograd] Don't import Inductor's lowerings in the partitioner (…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -337,10 +332,35 @@
       ]
     },
     {
-      "title": "ciflow/trunk/211237: Put the config decorator back on the existing test",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211237",
-      "publishedAt": "2026-12-27T01:04:11.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "trunk/50ee84d60a045df8272a376b9e5389eddbd06316: [partitioner] Don't search the list of inputs for every node (#211237)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F50ee84d60a045df8272a376b9e5389eddbd06316",
+      "publishedAt": "2026-12-27T04:34:36.000Z",
+      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: compiling a training step of an HRNet-W48 takes 4.2% fewer instructions, and of a ResNet-152 2.2%, both with aot_eager . For a mode",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "trunk/537b07d8d33a85f817495d4235e91008c4ecb7f2",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F537b07d8d33a85f817495d4235e91008c4ecb7f2",
+      "publishedAt": "2026-12-27T04:34:35.000Z",
+      "summary": "[dynamo] Check once per inlined call if a function allows nested grap…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/99bbb47698fbd3a88aa70075a0808153806c3ed3",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F99bbb47698fbd3a88aa70075a0808153806c3ed3",
+      "publishedAt": "2026-12-27T04:34:35.000Z",
+      "summary": "[symbolic shapes] Don't format skipped guards for a disabled log ( #21 …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -349,27 +369,17 @@
       ]
     },
     {
-      "title": "ciflow/trunk/211236: Put the config decorator back on the existing test",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211236",
-      "publishedAt": "2026-12-27T01:04:10.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "trunk/6edd71f5dd4960269510f8afa1a5d9889d270ca2: [dynamo] Don't parse source files for a disabled log (#211233)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6edd71f5dd4960269510f8afa1a5d9889d270ca2",
+      "publishedAt": "2026-12-27T04:34:35.000Z",
+      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: the first compile of a ViT-L in a process takes 663 M fewer instructions (3.3% of the total), and for a Swin-B it is 598 M (4.0%). ",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/211235: Put the config decorator back on the existing test",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211235",
-      "publishedAt": "2026-12-27T01:04:10.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
+        "topic-frameworks",
+        "topic-disagg",
+        "topic-rl"
       ]
     },
     {
@@ -386,6 +396,30 @@
       ]
     },
     {
+      "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.41283v1",
+      "publishedAt": "2026-12-24T17:16:04.000Z",
+      "summary": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation. Existing inter-layer hybrids retain expensiv",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.41143v1",
+      "publishedAt": "2026-12-24T15:39:52.000Z",
+      "summary": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a po",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
       "title": "Building a Stronger Kenilworth Together",
       "url": "https://wf.coreweave.com/blog/building-a-stronger-kenilworth-together",
       "publishedAt": "2026-12-24T15:36:30.000Z",
@@ -395,6 +429,70 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing",
+      "url": "https://arxiv.org/abs/2612.41054v1",
+      "publishedAt": "2026-12-24T14:30:06.000Z",
+      "summary": "Reasoning language models often continue thinking after their answers have stabilized, yet convergence does not guarantee correctness, and generating trial answers to check whether to stop adds decoding overhead and complicates state restor",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://arxiv.org/abs/2612.41052v1",
+      "publishedAt": "2026-12-24T14:28:30.000Z",
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fi",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "REFORGE: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving",
+      "url": "https://arxiv.org/abs/2612.40988v1",
+      "publishedAt": "2026-12-24T13:46:23.000Z",
+      "summary": "Generative recommendation (GR) has emerged as a promising paradigm for ranking over long user interaction histories, but efficient serving still remains challenging. Existing systems mainly follow two paradigms: full recomputation incurs ex",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
+      "url": "https://arxiv.org/abs/2612.40980v1",
+      "publishedAt": "2026-12-24T13:40:31.000Z",
+      "summary": "State-space language models replace a growing KV cache with a fixed-size recurrent state, but this state can still become a substantial inference cost at scale. Recent state-pruning methods show that the recurrent state dimension can be red",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue",
+      "url": "https://arxiv.org/abs/2612.40932v1",
+      "publishedAt": "2026-12-24T12:55:30.000Z",
+      "summary": "Can a model answer spoken reasoning questions yet misunderstand \"What is your name?\" We adapted 14.95 million speech interface parameters on one RTX PRO 6000 Blackwell GPU, keeping a previously adapted Qwen4-35B-A3B frozen. SherryOmni 1.0 p",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-rl"
       ]
     },
     {
@@ -1379,94 +1477,6 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
-      "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
-      "publishedAt": "2025-09-16T17:38:01.000Z",
-      "summary": "Much has been written about xAI’s Colossus 1. The Memphis build belongs in the history books: the largest AI training cluster, erected from scratch in 122 days. With roughly 200,000 H100/H200s and ~30,000 GB200 NVL72, it remains, today, the",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Another Giant Leap: The Rubin CPX Specialized Accelerator &#038; Rack",
-      "url": "https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/",
-      "publishedAt": "2025-09-10T19:57:18.000Z",
-      "summary": "Nvidia announced the Rubin CPX, a solution that is specifically designed to be optimized for the prefill phase, with the single-die Rubin CPX heavily emphasizing compute FLOPS over memory bandwidth. This is a game changer for inference, and",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-inference",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",
-      "url": "https://semianalysis.com/2025/09/08/huawei-ascend-production-ramp/",
-      "publishedAt": "2025-09-08T09:54:57.000Z",
-      "summary": "Compute is the lifeblood of AI. He who controls the spice controls the universe the compute will control the production of tokens and reap the benefits of AI. Without compute you do not have a seat at the table. The United States technology",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "Amazon’s AI Resurgence: AWS &#038; Anthropic&#8217;s Multi-Gigawatt Trainium Expansion",
-      "url": "https://semianalysis.com/2025/09/03/amazons-ai-resurgence-aws-anthropics-multi-gigawatt-trainium-expansion/",
-      "publishedAt": "2025-09-03T20:55:46.000Z",
-      "summary": "Two-and-a-half years ago, we flagged a looming “cloud crisis” at AWS. Today, the evidence has mounted. AWS is the crown jewel of the Amazon empire, generating ~60% of group profits, and dominating the lucrative Cloud Computing market. But i",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
-      "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
-      "publishedAt": "2025-08-20T04:56:35.000Z",
-      "summary": "Frontier model training has pushed GPUs and AI systems to their absolute limits, making cost, efficiency, power, performance per TCO, and reliability central to the discussion on effective training. The Hopper vs Blackwell comparisons are n",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "GPT-5 Set the Stage for Ad Monetization and the SuperApp",
-      "url": "https://semianalysis.com/2025/08/13/gpt-5-ad-monetization-and-the-superapp/",
-      "publishedAt": "2025-08-13T00:27:14.000Z",
-      "summary": "To many power users (Pro and Plus), GPT5 was a disappointing release. But with closer inspection, the real release is focused on the vast majority of ChatGPT’s users, which is the 700m+ free userbase that is growing rapidly. Power users sho",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Scaling the Memory Wall: The Rise and Roadmap of HBM",
-      "url": "https://semianalysis.com/2025/08/12/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm/",
-      "publishedAt": "2025-08-12T01:16:06.000Z",
-      "summary": "The first portion of this report will explain HBM, the manufacturing process, dynamics between vendors, KVCache offload, disaggregated prefill decode, and wide / high-rank EP. The rest of the report will dive deeply into the future of HBM. ",
-      "sourceId": "semianalysis",
-      "sourceName": "SemiAnalysis",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-disagg"
       ]
     },
     {
