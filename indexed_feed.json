@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-27T12:39:08.510Z",
-  "totalItems": 119,
+  "lastSyncedAt": "2026-12-27T18:42:16.606Z",
+  "totalItems": 126,
   "sources": [
     {
       "id": "deepmind",
@@ -117,9 +117,8 @@
       "name": "SemiAnalysis",
       "kind": "lab",
       "url": "https://www.semianalysis.com/feed",
-      "status": "error",
-      "error": "HTTP 403",
-      "count": 0
+      "status": "ok",
+      "count": 7
     },
     {
       "id": "lilian-weng",
@@ -216,19 +215,13 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 4,
+      "signalCount": 5,
       "items": [
         {
-          "title": "trunk/537b07d8d33a85f817495d4235e91008c4ecb7f2",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F537b07d8d33a85f817495d4235e91008c4ecb7f2",
+          "title": "trunk/55525147c433542faa7c00090fa1d9db890ea69f",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F55525147c433542faa7c00090fa1d9db890ea69f",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-27T04:34:35.000Z"
-        },
-        {
-          "title": "trunk/6edd71f5dd4960269510f8afa1a5d9889d270ca2: [dynamo] Don't parse source files for a disabled log (#211233)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6edd71f5dd4960269510f8afa1a5d9889d270ca2",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-27T04:34:35.000Z"
+          "publishedAt": "2026-12-27T14:25:05.000Z"
         },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
@@ -241,6 +234,18 @@
           "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
           "sourceName": "NVIDIA Tech Blog",
           "publishedAt": "2026-12-18T17:00:00.000Z"
+        },
+        {
+          "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
+          "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-09-16T17:38:01.000Z"
+        },
+        {
+          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
+          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -296,6 +301,67 @@
   ],
   "items": [
     {
+      "title": "trunk/627e55ec4dfa2c43035e3d3bfcded2f887e5ca29",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F627e55ec4dfa2c43035e3d3bfcded2f887e5ca29",
+      "publishedAt": "2026-12-27T15:29:04.000Z",
+      "summary": "[MPS] Add device and initialization APIs to fix checkpoint RNG preser…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "summary": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798395751",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798395751",
+      "publishedAt": "2026-12-27T14:29:29.000Z",
+      "summary": "[fx] Avoid quadratic subgraph name probing and nested nn.Module repat…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/55525147c433542faa7c00090fa1d9db890ea69f",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F55525147c433542faa7c00090fa1d9db890ea69f",
+      "publishedAt": "2026-12-27T14:25:05.000Z",
+      "summary": "[Dynamo] Use FrameAction.RUN_ONLY on eager_then_compile pass and skip…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "viable/strict/1798388457",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798388457",
+      "publishedAt": "2026-12-27T12:06:17.000Z",
+      "summary": "Apply the index_put reinplace alias check to with_effects nodes ( #185 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "trunk/40298dafa1fcb8c41e747b0f9503b154a8a681e0",
       "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F40298dafa1fcb8c41e747b0f9503b154a8a681e0",
       "publishedAt": "2026-12-27T12:06:17.000Z",
@@ -329,57 +395,6 @@
       "kind": "release",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/50ee84d60a045df8272a376b9e5389eddbd06316: [partitioner] Don't search the list of inputs for every node (#211237)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F50ee84d60a045df8272a376b9e5389eddbd06316",
-      "publishedAt": "2026-12-27T04:34:36.000Z",
-      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: compiling a training step of an HRNet-W48 takes 4.2% fewer instructions, and of a ResNet-152 2.2%, both with aot_eager . For a mode",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "trunk/537b07d8d33a85f817495d4235e91008c4ecb7f2",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F537b07d8d33a85f817495d4235e91008c4ecb7f2",
-      "publishedAt": "2026-12-27T04:34:35.000Z",
-      "summary": "[dynamo] Check once per inlined call if a function allows nested grap…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/99bbb47698fbd3a88aa70075a0808153806c3ed3",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F99bbb47698fbd3a88aa70075a0808153806c3ed3",
-      "publishedAt": "2026-12-27T04:34:35.000Z",
-      "summary": "[symbolic shapes] Don't format skipped guards for a disabled log ( #21 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/6edd71f5dd4960269510f8afa1a5d9889d270ca2: [dynamo] Don't parse source files for a disabled log (#211233)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6edd71f5dd4960269510f8afa1a5d9889d270ca2",
-      "publishedAt": "2026-12-27T04:34:35.000Z",
-      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). Win: the first compile of a ViT-L in a process takes 663 M fewer instructions (3.3% of the total), and for a Swin-B it is 598 M (4.0%). ",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg",
-        "topic-rl"
       ]
     },
     {
@@ -1103,18 +1118,6 @@
       ]
     },
     {
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "publishedAt": "2026-12-11T14:59:34.000Z",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Advice for new people in ML",
       "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
       "publishedAt": "2026-12-11T14:29:50.000Z",
@@ -1477,6 +1480,94 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
+      "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
+      "publishedAt": "2025-09-16T17:38:01.000Z",
+      "summary": "Much has been written about xAI’s Colossus 1. The Memphis build belongs in the history books: the largest AI training cluster, erected from scratch in 122 days. With roughly 200,000 H100/H200s and ~30,000 GB200 NVL72, it remains, today, the",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus",
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Another Giant Leap: The Rubin CPX Specialized Accelerator &#038; Rack",
+      "url": "https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/",
+      "publishedAt": "2025-09-10T19:57:18.000Z",
+      "summary": "Nvidia announced the Rubin CPX, a solution that is specifically designed to be optimized for the prefill phase, with the single-die Rubin CPX heavily emphasizing compute FLOPS over memory bandwidth. This is a game changer for inference, and",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus",
+        "topic-inference",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",
+      "url": "https://semianalysis.com/2025/09/08/huawei-ascend-production-ramp/",
+      "publishedAt": "2025-09-08T09:54:57.000Z",
+      "summary": "Compute is the lifeblood of AI. He who controls the spice controls the universe the compute will control the production of tokens and reap the benefits of AI. Without compute you do not have a seat at the table. The United States technology",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "Amazon’s AI Resurgence: AWS &#038; Anthropic&#8217;s Multi-Gigawatt Trainium Expansion",
+      "url": "https://semianalysis.com/2025/09/03/amazons-ai-resurgence-aws-anthropics-multi-gigawatt-trainium-expansion/",
+      "publishedAt": "2025-09-03T20:55:46.000Z",
+      "summary": "Two-and-a-half years ago, we flagged a looming “cloud crisis” at AWS. Today, the evidence has mounted. AWS is the crown jewel of the Amazon empire, generating ~60% of group profits, and dominating the lucrative Cloud Computing market. But i",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
+      "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
+      "publishedAt": "2025-08-20T04:56:35.000Z",
+      "summary": "Frontier model training has pushed GPUs and AI systems to their absolute limits, making cost, efficiency, power, performance per TCO, and reliability central to the discussion on effective training. The Hopper vs Blackwell comparisons are n",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "GPT-5 Set the Stage for Ad Monetization and the SuperApp",
+      "url": "https://semianalysis.com/2025/08/13/gpt-5-ad-monetization-and-the-superapp/",
+      "publishedAt": "2025-08-13T00:27:14.000Z",
+      "summary": "To many power users (Pro and Plus), GPT5 was a disappointing release. But with closer inspection, the real release is focused on the vast majority of ChatGPT’s users, which is the 700m+ free userbase that is growing rapidly. Power users sho",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Scaling the Memory Wall: The Rise and Roadmap of HBM",
+      "url": "https://semianalysis.com/2025/08/12/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm/",
+      "publishedAt": "2025-08-12T01:16:06.000Z",
+      "summary": "The first portion of this report will explain HBM, the manufacturing process, dynamics between vendors, KVCache offload, disaggregated prefill decode, and wide / high-rank EP. The rest of the report will dive deeply into the future of HBM. ",
+      "sourceId": "semianalysis",
+      "sourceName": "SemiAnalysis",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus",
+        "topic-disagg"
       ]
     },
     {
