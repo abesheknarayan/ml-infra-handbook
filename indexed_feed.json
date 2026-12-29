@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-29T09:04:32.733Z",
+  "lastSyncedAt": "2026-12-29T17:42:06.681Z",
   "totalItems": 126,
   "sources": [
     {
@@ -230,22 +230,22 @@
           "publishedAt": "2026-12-29T04:12:20.000Z"
         },
         {
-          "title": "viable/strict/1798523448",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798523448",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-29T02:11:25.000Z"
-        },
-        {
-          "title": "viable/strict/1798516801: [dynamo] Remove BaseListVariable (#210533)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798516801",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-29T00:06:15.000Z"
-        },
-        {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
           "sourceName": "CoreWeave Blog",
           "publishedAt": "2026-12-22T19:15:18.000Z"
+        },
+        {
+          "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+          "sourceName": "NVIDIA Tech Blog",
+          "publishedAt": "2026-12-18T17:00:00.000Z"
+        },
+        {
+          "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
+          "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-09-16T17:38:01.000Z"
         }
       ]
     },
@@ -294,6 +294,54 @@
   ],
   "items": [
     {
+      "title": "viable/strict/1798561336",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798561336",
+      "publishedAt": "2026-12-29T12:33:59.000Z",
+      "summary": "[Testcase Refactoring] Make test/test_nn.py pass the test-case linter…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798557766",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798557766",
+      "publishedAt": "2026-12-29T10:45:34.000Z",
+      "summary": "[Testcase Refactoring]Make test_binary_cmp device-generic and add hw_…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798550475",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798550475",
+      "publishedAt": "2026-12-29T09:46:45.000Z",
+      "summary": "[Testcase Refactoring] Refactor triton extension backend tests with h…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "viable/strict/1798545020",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798545020",
+      "publishedAt": "2026-12-29T07:40:43.000Z",
+      "summary": "[inductor] make lowerings accept SymInts args for tensor add/sub ( #21 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "viable/strict/1798532644",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798532644",
       "publishedAt": "2026-12-29T05:02:08.000Z",
@@ -329,56 +377,6 @@
       "kind": "release",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798523448",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798523448",
-      "publishedAt": "2026-12-29T02:11:25.000Z",
-      "summary": "[dynamo] Declare the per-thread state of compile metrics and events (…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "viable/strict/1798520168",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798520168",
-      "publishedAt": "2026-12-29T01:20:20.000Z",
-      "summary": "[Testcase Refactoring][quantization][core] Parameterize fused and per…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798518642: Harden URL lint. Propagate fails + handle new-ref comparisons (#206977)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798518642",
-      "publishedAt": "2026-12-29T00:24:51.000Z",
-      "summary": "Summary (human written only) My PR #205955 broke lint because a newer run failed to fetch the right URLs and reported success on the PR, which hid a lint failure that then appeared on main. This PR propagates git failures vs vacuously passi",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798516801: [dynamo] Remove BaseListVariable (#210533)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798516801",
-      "publishedAt": "2026-12-29T00:06:15.000Z",
-      "summary": "BaseListVariable is folded into ListVariable, its only remaining subclass. cls_for and cls_for_instance become the module-level sequence_cls_for, and the remaining isinstance(..., BaseListVariable) checks use ListVariable. Co-Authored-By: C",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
       ]
     },
     {
