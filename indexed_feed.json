@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-29T00:25:56.273Z",
+  "lastSyncedAt": "2026-12-29T09:04:32.733Z",
   "totalItems": 126,
   "sources": [
     {
@@ -218,34 +218,34 @@
       "signalCount": 5,
       "items": [
         {
-          "title": "trunk/2773c1ff5d45c5ea651ea9a439f900f8d928e4aa: [dynamo] Remove BaseListVariable (#210533)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F2773c1ff5d45c5ea651ea9a439f900f8d928e4aa",
+          "title": "viable/strict/1798532644",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798532644",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-29T00:06:15.000Z"
+          "publishedAt": "2026-12-29T05:02:08.000Z"
         },
         {
-          "title": "trunk/6ab80fcf97c591d8e3466194b66be9903a9898cd",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6ab80fcf97c591d8e3466194b66be9903a9898cd",
+          "title": "viable/strict/1798530613",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798530613",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-29T00:05:34.000Z"
+          "publishedAt": "2026-12-29T04:12:20.000Z"
+        },
+        {
+          "title": "viable/strict/1798523448",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798523448",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-29T02:11:25.000Z"
+        },
+        {
+          "title": "viable/strict/1798516801: [dynamo] Remove BaseListVariable (#210533)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798516801",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-29T00:06:15.000Z"
         },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
           "sourceName": "CoreWeave Blog",
-          "publishedAt": "2026-12-22T15:51:20.000Z"
-        },
-        {
-          "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
-          "sourceName": "NVIDIA Tech Blog",
-          "publishedAt": "2026-12-18T17:00:00.000Z"
-        },
-        {
-          "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
-          "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-09-16T17:38:01.000Z"
+          "publishedAt": "2026-12-22T19:15:18.000Z"
         }
       ]
     },
@@ -260,20 +260,6 @@
           "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
           "sourceName": "vLLM Releases",
           "publishedAt": "2026-12-25T10:21:27.000Z"
-        }
-      ]
-    },
-    {
-      "id": "paradigm-non-ar",
-      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
-      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
-          "url": "https://arxiv.org/abs/2612.40980v1",
-          "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-12-24T13:40:31.000Z"
         }
       ]
     },
@@ -297,14 +283,47 @@
       "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
       "signalCount": 0,
       "items": []
+    },
+    {
+      "id": "paradigm-non-ar",
+      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
+      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
+      "signalCount": 0,
+      "items": []
     }
   ],
   "items": [
     {
-      "title": "ciflow/trunk/206991",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F206991",
-      "publishedAt": "2026-12-29T00:13:50.000Z",
-      "summary": "update",
+      "title": "viable/strict/1798532644",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798532644",
+      "publishedAt": "2026-12-29T05:02:08.000Z",
+      "summary": "[dynamo] Share handlers of torch functions that work the same way, an…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "viable/strict/1798530613",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798530613",
+      "publishedAt": "2026-12-29T04:12:20.000Z",
+      "summary": "[dynamo] Move the context manager tests from test_misc.py to test_ctx…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "viable/strict/1798525739: [MPS] Migrate some event tests to `test_stream.py` (#206862)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798525739",
+      "publishedAt": "2026-12-29T02:54:02.000Z",
+      "summary": "BC breaking note: xpu.Event.elapsed_time error types have been changed from RuntimeError to ValueError, in cases where events were not recorded or were not created with enable_timing=True . This change was made in order to match the corresp",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -313,8 +332,45 @@
       ]
     },
     {
-      "title": "trunk/2773c1ff5d45c5ea651ea9a439f900f8d928e4aa: [dynamo] Remove BaseListVariable (#210533)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F2773c1ff5d45c5ea651ea9a439f900f8d928e4aa",
+      "title": "viable/strict/1798523448",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798523448",
+      "publishedAt": "2026-12-29T02:11:25.000Z",
+      "summary": "[dynamo] Declare the per-thread state of compile metrics and events (…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "viable/strict/1798520168",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798520168",
+      "publishedAt": "2026-12-29T01:20:20.000Z",
+      "summary": "[Testcase Refactoring][quantization][core] Parameterize fused and per…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798518642: Harden URL lint. Propagate fails + handle new-ref comparisons (#206977)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798518642",
+      "publishedAt": "2026-12-29T00:24:51.000Z",
+      "summary": "Summary (human written only) My PR #205955 broke lint because a newer run failed to fetch the right URLs and reported success on the PR, which hid a lint failure that then appeared on main. This PR propagates git failures vs vacuously passi",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798516801: [dynamo] Remove BaseListVariable (#210533)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798516801",
       "publishedAt": "2026-12-29T00:06:15.000Z",
       "summary": "BaseListVariable is folded into ListVariable, its only remaining subclass. cls_for and cls_for_instance become the module-level sequence_cls_for, and the remaining isinstance(..., BaseListVariable) checks use ListVariable. Co-Authored-By: C",
       "sourceId": "gh-pytorch",
@@ -326,64 +382,105 @@
       ]
     },
     {
-      "title": "trunk/6ab80fcf97c591d8e3466194b66be9903a9898cd",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6ab80fcf97c591d8e3466194b66be9903a9898cd",
-      "publishedAt": "2026-12-29T00:05:34.000Z",
-      "summary": "[dynamo] Move TupleVariable, DequeVariable and RangeVariable to their…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.45377v1",
+      "publishedAt": "2026-12-28T18:57:20.000Z",
+      "summary": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.45354v1",
+      "publishedAt": "2026-12-28T18:48:13.000Z",
+      "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restri",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
         "topic-disagg"
       ]
     },
     {
-      "title": "ciflow/xpu/206862: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F206862",
-      "publishedAt": "2026-12-29T00:02:09.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+      "url": "https://arxiv.org/abs/2612.45300v1",
+      "publishedAt": "2026-12-28T18:20:44.000Z",
+      "summary": "Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents waste GPU trials, whil",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-kernels",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.45239v1",
+      "publishedAt": "2026-12-28T17:47:35.000Z",
+      "summary": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared context and compounds noisy transcription erro",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "ciflow/xpu/205743: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F205743",
-      "publishedAt": "2026-12-29T00:02:08.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Building a Stronger Kenilworth Together",
+      "url": "https://wf.coreweave.com/blog/building-a-stronger-kenilworth-together",
+      "publishedAt": "2026-12-28T17:10:57.000Z",
+      "summary": "Data centers should earn their place in town. In Kenilworth, that looks like ~$29M in tax-equivalent payments and ~$26.7M in community benefits.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "ciflow/trunk/209648: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F209648",
-      "publishedAt": "2026-12-29T00:02:08.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving",
+      "url": "https://arxiv.org/abs/2612.45137v1",
+      "publishedAt": "2026-12-28T16:50:47.000Z",
+      "summary": "Within a year, agentic traffic has grown from a minority to most of the tokens served on large language model (LLM) platforms. A client handles each user request by sending several calls to an LLM. Together, these calls form a multi-agent t",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks"
+        "topic-attention",
+        "topic-inference",
+        "topic-rl"
       ]
     },
     {
-      "title": "ciflow/trunk/211602: Reword the error: use a CUPTI version that supports this GPU",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211602",
-      "publishedAt": "2026-12-29T00:01:33.000Z",
-      "summary": "[ghstack-poisoned]",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "SpliceServe: Making Position-Independent KV Caching Pay Off for Concurrent Reasoning",
+      "url": "https://arxiv.org/abs/2612.45125v1",
+      "publishedAt": "2026-12-28T16:39:53.000Z",
+      "summary": "Retrieved documents recur across reasoning requests in changing combinations and orders, so a prefix cache misses most reuse. Under concurrent long reasoning, batching amortizes decoding but not repeated prefill, which often dominates GPU t",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-gpus"
+        "topic-gpus",
+        "topic-inference",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "The Complexity of Exact Quantization with Scaled Codebooks",
+      "url": "https://arxiv.org/abs/2612.45115v1",
+      "publishedAt": "2026-12-28T16:34:23.000Z",
+      "summary": "We study squared-error quantization of an unsorted vector in $\\mathbb{R}^D$ using a fixed finite codebook of at least two levels scaled by a shared real gain, a basic subproblem in weight and KV-cache quantization, vector search, matrix app",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
       ]
     },
     {
@@ -409,106 +506,6 @@
       "topics": [
         "topic-quantization",
         "topic-distributed"
-      ]
-    },
-    {
-      "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
-      "url": "https://arxiv.org/abs/2612.41283v1",
-      "publishedAt": "2026-12-24T17:16:04.000Z",
-      "summary": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation. Existing inter-layer hybrids retain expensiv",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
-      "url": "https://arxiv.org/abs/2612.41143v1",
-      "publishedAt": "2026-12-24T15:39:52.000Z",
-      "summary": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a po",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "Building a Stronger Kenilworth Together",
-      "url": "https://wf.coreweave.com/blog/building-a-stronger-kenilworth-together",
-      "publishedAt": "2026-12-24T15:36:30.000Z",
-      "summary": "Data centers should earn their place in town. In Kenilworth, that looks like ~$29M in tax-equivalent payments and ~$26.7M in community benefits.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing",
-      "url": "https://arxiv.org/abs/2612.41054v1",
-      "publishedAt": "2026-12-24T14:30:06.000Z",
-      "summary": "Reasoning language models often continue thinking after their answers have stabilized, yet convergence does not guarantee correctness, and generating trial answers to check whether to stop adds decoding overhead and complicates state restor",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
-      "url": "https://arxiv.org/abs/2612.41052v1",
-      "publishedAt": "2026-12-24T14:28:30.000Z",
-      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fi",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-kernels"
-      ]
-    },
-    {
-      "title": "REFORGE: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving",
-      "url": "https://arxiv.org/abs/2612.40988v1",
-      "publishedAt": "2026-12-24T13:46:23.000Z",
-      "summary": "Generative recommendation (GR) has emerged as a promising paradigm for ranking over long user interaction histories, but efficient serving still remains challenging. Existing systems mainly follow two paradigms: full recomputation incurs ex",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
-      "url": "https://arxiv.org/abs/2612.40980v1",
-      "publishedAt": "2026-12-24T13:40:31.000Z",
-      "summary": "State-space language models replace a growing KV cache with a fixed-size recurrent state, but this state can still become a substantial inference cost at scale. Recent state-pruning methods show that the recurrent state dimension can be red",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue",
-      "url": "https://arxiv.org/abs/2612.40932v1",
-      "publishedAt": "2026-12-24T12:55:30.000Z",
-      "summary": "Can a model answer spoken reasoning questions yet misunderstand \"What is your name?\" We adapted 14.95 million speech interface parameters on one RTX PRO 6000 Blackwell GPU, keeping a previously adapted Qwen4-35B-A3B frozen. SherryOmni 1.0 p",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-rl"
       ]
     },
     {
@@ -572,6 +569,20 @@
       ]
     },
     {
+      "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
+      "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
+      "publishedAt": "2026-12-22T19:15:18.000Z",
+      "summary": "CoreWeave compute in 2026: first production workloads on NVIDIA Vera Rubin NVL72, MLPerf and ClusterMAX leadership, up to 65% lower inference TCO, and putting agents to work.",
+      "sourceId": "coreweave",
+      "sourceName": "CoreWeave Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-gpus",
+        "topic-inference",
+        "topic-orchestration"
+      ]
+    },
+    {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "publishedAt": "2026-12-22T19:00:00.000Z",
@@ -581,20 +592,6 @@
       "kind": "lab",
       "topics": [
         "topic-rl"
-      ]
-    },
-    {
-      "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
-      "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
-      "publishedAt": "2026-12-22T15:51:20.000Z",
-      "summary": "CoreWeave compute in 2026: first production workloads on NVIDIA Vera Rubin NVL72, MLPerf and ClusterMAX leadership, up to 65% lower inference TCO, and putting agents to work.",
-      "sourceId": "coreweave",
-      "sourceName": "CoreWeave Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-gpus",
-        "topic-inference",
-        "topic-orchestration"
       ]
     },
     {
