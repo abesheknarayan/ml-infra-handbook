@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-28T15:31:39.627Z",
+  "lastSyncedAt": "2026-12-29T00:25:56.273Z",
   "totalItems": 126,
   "sources": [
     {
@@ -215,8 +215,20 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 4,
+      "signalCount": 5,
       "items": [
+        {
+          "title": "trunk/2773c1ff5d45c5ea651ea9a439f900f8d928e4aa: [dynamo] Remove BaseListVariable (#210533)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F2773c1ff5d45c5ea651ea9a439f900f8d928e4aa",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-29T00:06:15.000Z"
+        },
+        {
+          "title": "trunk/6ab80fcf97c591d8e3466194b66be9903a9898cd",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6ab80fcf97c591d8e3466194b66be9903a9898cd",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-29T00:05:34.000Z"
+        },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
@@ -234,12 +246,6 @@
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-09-16T17:38:01.000Z"
-        },
-        {
-          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
-          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -295,10 +301,10 @@
   ],
   "items": [
     {
-      "title": "viable/strict/1798467736",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798467736",
-      "publishedAt": "2026-12-28T09:59:09.000Z",
-      "summary": "[Testcase Refactoring] Add hardware classification for test_local_ten…",
+      "title": "ciflow/trunk/206991",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F206991",
+      "publishedAt": "2026-12-29T00:13:50.000Z",
+      "summary": "update",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -307,75 +313,77 @@
       ]
     },
     {
-      "title": "viable/strict/1798464183",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798464183",
-      "publishedAt": "2026-12-28T09:23:47.000Z",
-      "summary": "[CUDA] Give torch.cuda.graph a default capture stream per device ( #21 …",
+      "title": "trunk/2773c1ff5d45c5ea651ea9a439f900f8d928e4aa: [dynamo] Remove BaseListVariable (#210533)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F2773c1ff5d45c5ea651ea9a439f900f8d928e4aa",
+      "publishedAt": "2026-12-29T00:06:15.000Z",
+      "summary": "BaseListVariable is folded into ListVariable, its only remaining subclass. cls_for and cls_for_instance become the module-level sequence_cls_for, and the remaining isinstance(..., BaseListVariable) checks use ListVariable. Co-Authored-By: C",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/6ab80fcf97c591d8e3466194b66be9903a9898cd",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6ab80fcf97c591d8e3466194b66be9903a9898cd",
+      "publishedAt": "2026-12-29T00:05:34.000Z",
+      "summary": "[dynamo] Move TupleVariable, DequeVariable and RangeVariable to their…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "ciflow/xpu/206862: Update",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F206862",
+      "publishedAt": "2026-12-29T00:02:09.000Z",
+      "summary": "[ghstack-poisoned]",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/xpu/205743: Update",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F205743",
+      "publishedAt": "2026-12-29T00:02:08.000Z",
+      "summary": "[ghstack-poisoned]",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/209648: Update",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F209648",
+      "publishedAt": "2026-12-29T00:02:08.000Z",
+      "summary": "[ghstack-poisoned]",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/211602: Reword the error: use a CUPTI version that supports this GPU",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211602",
+      "publishedAt": "2026-12-29T00:01:33.000Z",
+      "summary": "[ghstack-poisoned]",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
         "topic-gpus"
-      ]
-    },
-    {
-      "title": "viable/strict/1798453238",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798453238",
-      "publishedAt": "2026-12-28T06:26:37.000Z",
-      "summary": "[Testcase Refactoring]Make test_mem_tracker.py device-generic and add…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798449861",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798449861",
-      "publishedAt": "2026-12-28T05:26:55.000Z",
-      "summary": "[Testcase Refactoring][quantization][core] Parameterize observer and …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798446378: [torchtitan hash update] update the pinned torchtitan hash (#211312)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798446378",
-      "publishedAt": "2026-12-28T04:16:07.000Z",
-      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #211312 Approved by: https://github.com/pytorchbot",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798439814",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798439814",
-      "publishedAt": "2026-12-28T02:11:48.000Z",
-      "summary": "[pr-review] Allow sandbox Stage A to discover trusted REVIEW.md files…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "viable/strict/1798437033",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798437033",
-      "publishedAt": "2026-12-28T02:09:22.000Z",
-      "summary": "[inductor] Check first if two nodes are reductions before planning a …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
       ]
     },
     {
