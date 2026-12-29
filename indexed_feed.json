@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-29T17:42:06.681Z",
+  "lastSyncedAt": "2026-12-29T23:03:33.660Z",
   "totalItems": 126,
   "sources": [
     {
@@ -293,6 +293,18 @@
     }
   ],
   "items": [
+    {
+      "title": "2026 Interconnects year in review",
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "publishedAt": "2026-12-29T21:40:05.000Z",
+      "summary": "Four years writing every week about AI.",
+      "sourceId": "interconnects",
+      "sourceName": "Nathan Lambert",
+      "kind": "engineer",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
     {
       "title": "viable/strict/1798561336",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798561336",
@@ -1210,18 +1222,6 @@
       "kind": "lab",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "My recent talks on the state of post-training & open models",
-      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-      "publishedAt": "2026-11-30T14:15:28.000Z",
-      "summary": "Some things I&#8217;ve spent a lot of time on in the last few months.",
-      "sourceId": "interconnects",
-      "sourceName": "Nathan Lambert",
-      "kind": "engineer",
-      "topics": [
-        "topic-rl"
       ]
     },
     {
