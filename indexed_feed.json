@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-29T23:03:33.660Z",
-  "totalItems": 126,
+  "lastSyncedAt": "2026-12-30T04:52:31.240Z",
+  "totalItems": 119,
   "sources": [
     {
       "id": "deepmind",
@@ -206,8 +206,9 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "This operation was aborted",
+      "count": 0
     }
   ],
   "emergingParadigms": [
@@ -215,20 +216,8 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 5,
+      "signalCount": 4,
       "items": [
-        {
-          "title": "viable/strict/1798532644",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798532644",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-29T05:02:08.000Z"
-        },
-        {
-          "title": "viable/strict/1798530613",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798530613",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-29T04:12:20.000Z"
-        },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
@@ -246,6 +235,12 @@
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-09-16T17:38:01.000Z"
+        },
+        {
+          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
+          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -294,6 +289,90 @@
   ],
   "items": [
     {
+      "title": "ciflow/trunk/211897",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211897",
+      "publishedAt": "2026-12-30T04:37:54.000Z",
+      "summary": "[fx] Reuse downstream reachability in CapabilityBasedPartitioner ( #21 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/xpu/211113",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211113",
+      "publishedAt": "2026-12-30T03:44:40.000Z",
+      "summary": "Allowlist in-tree backends for unlinked fake device guard and clean u…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/xpu/211901: Update",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211901",
+      "publishedAt": "2026-12-30T02:20:17.000Z",
+      "summary": "[ghstack-poisoned]",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/xpu/211900",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211900",
+      "publishedAt": "2026-12-30T02:17:46.000Z",
+      "summary": "upgrade onednn v3.15",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/xpu/210166",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210166",
+      "publishedAt": "2026-12-30T01:47:08.000Z",
+      "summary": "Compare in opmath in CUDA and MPS threshold kernels to match CPU ( #21 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-gpus"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/211885",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211885",
+      "publishedAt": "2026-12-30T00:20:21.000Z",
+      "summary": "Update Metamates merge rule",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ciflow/trunk/211884",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211884",
+      "publishedAt": "2026-12-30T00:20:21.000Z",
+      "summary": "update torchtitan commit hash",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "2026 Interconnects year in review",
       "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
       "publishedAt": "2026-12-29T21:40:05.000Z",
@@ -306,142 +385,6 @@
       ]
     },
     {
-      "title": "viable/strict/1798561336",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798561336",
-      "publishedAt": "2026-12-29T12:33:59.000Z",
-      "summary": "[Testcase Refactoring] Make test/test_nn.py pass the test-case linter…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798557766",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798557766",
-      "publishedAt": "2026-12-29T10:45:34.000Z",
-      "summary": "[Testcase Refactoring]Make test_binary_cmp device-generic and add hw_…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798550475",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798550475",
-      "publishedAt": "2026-12-29T09:46:45.000Z",
-      "summary": "[Testcase Refactoring] Refactor triton extension backend tests with h…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels"
-      ]
-    },
-    {
-      "title": "viable/strict/1798545020",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798545020",
-      "publishedAt": "2026-12-29T07:40:43.000Z",
-      "summary": "[inductor] make lowerings accept SymInts args for tensor add/sub ( #21 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798532644",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798532644",
-      "publishedAt": "2026-12-29T05:02:08.000Z",
-      "summary": "[dynamo] Share handlers of torch functions that work the same way, an…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "viable/strict/1798530613",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798530613",
-      "publishedAt": "2026-12-29T04:12:20.000Z",
-      "summary": "[dynamo] Move the context manager tests from test_misc.py to test_ctx…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "viable/strict/1798525739: [MPS] Migrate some event tests to `test_stream.py` (#206862)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798525739",
-      "publishedAt": "2026-12-29T02:54:02.000Z",
-      "summary": "BC breaking note: xpu.Event.elapsed_time error types have been changed from RuntimeError to ValueError, in cases where events were not recorded or were not created with enable_timing=True . This change was made in order to match the corresp",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
-      "url": "https://arxiv.org/abs/2612.45377v1",
-      "publishedAt": "2026-12-28T18:57:20.000Z",
-      "summary": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.45354v1",
-      "publishedAt": "2026-12-28T18:48:13.000Z",
-      "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restri",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
-      "url": "https://arxiv.org/abs/2612.45300v1",
-      "publishedAt": "2026-12-28T18:20:44.000Z",
-      "summary": "Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents waste GPU trials, whil",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-kernels",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
-      "url": "https://arxiv.org/abs/2612.45239v1",
-      "publishedAt": "2026-12-28T17:47:35.000Z",
-      "summary": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared context and compounds noisy transcription erro",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
       "title": "Building a Stronger Kenilworth Together",
       "url": "https://wf.coreweave.com/blog/building-a-stronger-kenilworth-together",
       "publishedAt": "2026-12-28T17:10:57.000Z",
@@ -449,46 +392,6 @@
       "sourceId": "coreweave",
       "sourceName": "CoreWeave Blog",
       "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving",
-      "url": "https://arxiv.org/abs/2612.45137v1",
-      "publishedAt": "2026-12-28T16:50:47.000Z",
-      "summary": "Within a year, agentic traffic has grown from a minority to most of the tokens served on large language model (LLM) platforms. A client handles each user request by sending several calls to an LLM. Together, these calls form a multi-agent t",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-inference",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "SpliceServe: Making Position-Independent KV Caching Pay Off for Concurrent Reasoning",
-      "url": "https://arxiv.org/abs/2612.45125v1",
-      "publishedAt": "2026-12-28T16:39:53.000Z",
-      "summary": "Retrieved documents recur across reasoning requests in changing combinations and orders, so a prefix cache misses most reuse. Under concurrent long reasoning, batching amortizes decoding but not repeated prefill, which often dominates GPU t",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-inference",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "The Complexity of Exact Quantization with Scaled Codebooks",
-      "url": "https://arxiv.org/abs/2612.45115v1",
-      "publishedAt": "2026-12-28T16:34:23.000Z",
-      "summary": "We study squared-error quantization of an unsorted vector in $\\mathbb{R}^D$ using a fixed finite codebook of at least two levels scaled by a shared real gain, a basic subproblem in weight and KV-cache quantization, vector search, matrix app",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
       "topics": [
         "topic-frameworks"
       ]
