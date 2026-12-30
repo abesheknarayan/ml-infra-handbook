@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-30T04:52:31.240Z",
-  "totalItems": 119,
+  "lastSyncedAt": "2026-12-30T13:38:38.174Z",
+  "totalItems": 126,
   "sources": [
     {
       "id": "deepmind",
@@ -206,9 +206,8 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "error",
-      "error": "This operation was aborted",
-      "count": 0
+      "status": "ok",
+      "count": 7
     }
   ],
   "emergingParadigms": [
@@ -216,8 +215,14 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 4,
+      "signalCount": 5,
       "items": [
+        {
+          "title": "trunk/08e23a1149024696c79f7b78099ec8d92e3d5b3b",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F08e23a1149024696c79f7b78099ec8d92e3d5b3b",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-30T12:23:59.000Z"
+        },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
@@ -259,6 +264,20 @@
       ]
     },
     {
+      "id": "paradigm-non-ar",
+      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
+      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
+      "signalCount": 1,
+      "items": [
+        {
+          "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+          "url": "https://arxiv.org/abs/2612.47039v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-12-29T17:49:21.000Z"
+        }
+      ]
+    },
+    {
       "id": "paradigm-kernel-ai",
       "name": "Autonomous Kernel Synthesis & Discovery",
       "description": "RL-guided and evolutionary agents (AlphaEvolve, KernelBench) automatically writing, verifying, and optimizing CUDA, Triton, and PTX kernels.",
@@ -278,21 +297,27 @@
       "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
       "signalCount": 0,
       "items": []
-    },
-    {
-      "id": "paradigm-non-ar",
-      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
-      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
-      "signalCount": 0,
-      "items": []
     }
   ],
   "items": [
     {
-      "title": "ciflow/trunk/211897",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211897",
-      "publishedAt": "2026-12-30T04:37:54.000Z",
-      "summary": "[fx] Reuse downstream reachability in CapabilityBasedPartitioner ( #21 …",
+      "title": "trunk/08e23a1149024696c79f7b78099ec8d92e3d5b3b",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F08e23a1149024696c79f7b78099ec8d92e3d5b3b",
+      "publishedAt": "2026-12-30T12:23:59.000Z",
+      "summary": "[Testcase Refactoring] Add HardwareClassification.GENERIC to dynamo t…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/64f35ecaa7ddf477dc4890ef3997e8a5b7056fb2",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F64f35ecaa7ddf477dc4890ef3997e8a5b7056fb2",
+      "publishedAt": "2026-12-30T11:04:21.000Z",
+      "summary": "[pr-review] Encode the PR conversation so example credentials don't b…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -301,10 +326,10 @@
       ]
     },
     {
-      "title": "ciflow/xpu/211113",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211113",
-      "publishedAt": "2026-12-30T03:44:40.000Z",
-      "summary": "Allowlist in-tree backends for unlinked fake device guard and clean u…",
+      "title": "trunk/037e016241647a875de6fbe139ce2a004813a2c7: Eliminate a DtoH transfer in `Tensor.bincount` (#208673)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F037e016241647a875de6fbe139ce2a004813a2c7",
+      "publishedAt": "2026-12-30T11:01:45.000Z",
+      "summary": "Linked issue or supporting maintainer Supported by @eqy BC-breaking? No Summary (human written only) at::aminmax produces two tensors. bincount transfers both of them to the CPU by calling .cpu() and .item() on those tensors. This shows up ",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -313,10 +338,10 @@
       ]
     },
     {
-      "title": "ciflow/xpu/211901: Update",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211901",
-      "publishedAt": "2026-12-30T02:20:17.000Z",
-      "summary": "[ghstack-poisoned]",
+      "title": "trunk/52a7719f0c5e530d6077668789e9ff6adc2a010b",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F52a7719f0c5e530d6077668789e9ff6adc2a010b",
+      "publishedAt": "2026-12-30T11:00:14.000Z",
+      "summary": "[Testcase Refactoring] Make test_sharder device-generic and add hw_cl…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -325,10 +350,10 @@
       ]
     },
     {
-      "title": "ciflow/xpu/211900",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F211900",
-      "publishedAt": "2026-12-30T02:17:46.000Z",
-      "summary": "upgrade onednn v3.15",
+      "title": "trunk/366bbabd01996d29703ddd154e9a05631910a646",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F366bbabd01996d29703ddd154e9a05631910a646",
+      "publishedAt": "2026-12-30T10:59:38.000Z",
+      "summary": "Pass llvm-bolt flags to nvcc and restrict their scope to target ( #210 …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -337,22 +362,10 @@
       ]
     },
     {
-      "title": "ciflow/xpu/210166",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Fxpu%2F210166",
-      "publishedAt": "2026-12-30T01:47:08.000Z",
-      "summary": "Compare in opmath in CUDA and MPS threshold kernels to match CPU ( #21 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-gpus"
-      ]
-    },
-    {
-      "title": "ciflow/trunk/211885",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211885",
-      "publishedAt": "2026-12-30T00:20:21.000Z",
-      "summary": "Update Metamates merge rule",
+      "title": "trunk/5443800400e014ac2ceaac0a2d821999fee62f3a",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5443800400e014ac2ceaac0a2d821999fee62f3a",
+      "publishedAt": "2026-12-30T10:59:13.000Z",
+      "summary": "[test] Keep tau in [-2, 2] for householder_product OpInfo samples ( #2 …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -361,10 +374,10 @@
       ]
     },
     {
-      "title": "ciflow/trunk/211884",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F211884",
-      "publishedAt": "2026-12-30T00:20:21.000Z",
-      "summary": "update torchtitan commit hash",
+      "title": "trunk/9eae0747a5986de0613f33a9794bfa885aa29c08: [FakeTensor] Make constructing a FakeTensor cheaper (#202555)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9eae0747a5986de0613f33a9794bfa885aa29c08",
+      "publishedAt": "2026-12-30T10:58:56.000Z",
+      "summary": "Linked issue or supporting maintainer Supported by @aorenste BC-breaking? No. A new FakeTensor's __dict__ no longer stores unset memo/version/epoch entries until a memo is set; internal reconstruction already ignored them. Summary (human wr",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -382,6 +395,93 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
+      ]
+    },
+    {
+      "title": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
+      "url": "https://arxiv.org/abs/2612.47152v1",
+      "publishedAt": "2026-12-29T18:45:40.000Z",
+      "summary": "The AI-RAN paradigm envisions shared \\gpu infrastructure concurrently serving \\gls{ran} and \\gls{ai} workloads, unlocking new revenue streams and improving resource utilization. However, unregulated \\gpu sharing can compromise \\gls{ran} rel",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.47059v1",
+      "publishedAt": "2026-12-29T17:56:38.000Z",
+      "summary": "Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory-context trade-off: ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-inference",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+      "url": "https://arxiv.org/abs/2612.47041v1",
+      "publishedAt": "2026-12-29T17:50:29.000Z",
+      "summary": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed Mixtu",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+      "url": "https://arxiv.org/abs/2612.47039v1",
+      "publishedAt": "2026-12-29T17:49:21.000Z",
+      "summary": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spre",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-orchestration"
+      ]
+    },
+    {
+      "title": "Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention",
+      "url": "https://arxiv.org/abs/2612.46967v1",
+      "publishedAt": "2026-12-29T17:09:36.000Z",
+      "summary": "Encoding relative 3D camera motion in pose-separable bilinear attention faces a fundamental trilemma among (i) exact left-SE(3) invariance, (ii) write-once reusable key-value (KV) caches, and (iii) uniformly bounded pose-encoding operators.",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.46794v1",
+      "publishedAt": "2026-12-29T15:27:17.000Z",
+      "summary": "Looped language models reuse one block of layers many times per token, and every loop reads the whole key-value (K/V) cache again. At a 4K context, a model with 32 loops reads 11\\,GB to generate one token, and with 64 concurrent requests th",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "Draft Sparse Attention for Parallel Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.46644v1",
+      "publishedAt": "2026-12-29T14:05:02.000Z",
+      "summary": "Parallel speculative decoding accelerates autoregressive generation through drafting and verification. However, the drafting latency still increases with context length. Although the common solution, Sliding Window Attention, could address ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention",
+        "topic-disagg"
       ]
     },
     {
