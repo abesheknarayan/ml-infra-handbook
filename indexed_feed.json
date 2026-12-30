@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T13:38:38.174Z",
+  "lastSyncedAt": "2026-12-30T23:46:42.944Z",
   "totalItems": 126,
   "sources": [
     {
@@ -218,10 +218,16 @@
       "signalCount": 5,
       "items": [
         {
-          "title": "trunk/08e23a1149024696c79f7b78099ec8d92e3d5b3b",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F08e23a1149024696c79f7b78099ec8d92e3d5b3b",
+          "title": "viable/strict/1798671061",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798671061",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-30T12:23:59.000Z"
+          "publishedAt": "2026-12-30T18:57:55.000Z"
+        },
+        {
+          "title": "viable/strict/1798656608",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798656608",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-30T15:05:05.000Z"
         },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
@@ -240,12 +246,6 @@
           "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
           "sourceName": "SemiAnalysis",
           "publishedAt": "2025-09-16T17:38:01.000Z"
-        },
-        {
-          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
-          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -301,10 +301,10 @@
   ],
   "items": [
     {
-      "title": "trunk/08e23a1149024696c79f7b78099ec8d92e3d5b3b",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F08e23a1149024696c79f7b78099ec8d92e3d5b3b",
-      "publishedAt": "2026-12-30T12:23:59.000Z",
-      "summary": "[Testcase Refactoring] Add HardwareClassification.GENERIC to dynamo t…",
+      "title": "viable/strict/1798671061",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798671061",
+      "publishedAt": "2026-12-30T18:57:55.000Z",
+      "summary": "[dynamo] Share the save, load and compile boilerplate of the AOT comp…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -314,10 +314,10 @@
       ]
     },
     {
-      "title": "trunk/64f35ecaa7ddf477dc4890ef3997e8a5b7056fb2",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F64f35ecaa7ddf477dc4890ef3997e8a5b7056fb2",
-      "publishedAt": "2026-12-30T11:04:21.000Z",
-      "summary": "[pr-review] Encode the PR conversation so example credentials don't b…",
+      "title": "viable/strict/1798667397",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798667397",
+      "publishedAt": "2026-12-30T17:37:17.000Z",
+      "summary": "[Testcase Refactoring] Migrate test_fsdp_tp_integration to device-agn…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -326,10 +326,10 @@
       ]
     },
     {
-      "title": "trunk/037e016241647a875de6fbe139ce2a004813a2c7: Eliminate a DtoH transfer in `Tensor.bincount` (#208673)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F037e016241647a875de6fbe139ce2a004813a2c7",
-      "publishedAt": "2026-12-30T11:01:45.000Z",
-      "summary": "Linked issue or supporting maintainer Supported by @eqy BC-breaking? No Summary (human written only) at::aminmax produces two tensors. bincount transfers both of them to the CPU by calling .cpu() and .item() on those tensors. This shows up ",
+      "title": "viable/strict/1798665661",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798665661",
+      "publishedAt": "2026-12-30T17:21:44.000Z",
+      "summary": "[precompile] Add a type stub so that \"import torch.precompile\" type-c…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -338,10 +338,10 @@
       ]
     },
     {
-      "title": "trunk/52a7719f0c5e530d6077668789e9ff6adc2a010b",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F52a7719f0c5e530d6077668789e9ff6adc2a010b",
-      "publishedAt": "2026-12-30T11:00:14.000Z",
-      "summary": "[Testcase Refactoring] Make test_sharder device-generic and add hw_cl…",
+      "title": "viable/strict/1798660454: [docs] Drop CMAKE_PREFIX_PATH export from the Linux install (#210384)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798660454",
+      "publishedAt": "2026-12-30T16:00:39.000Z",
+      "summary": "BC-breaking? No Summary (human written only) This updates the docs to remove a step that has become unnecessary after recent build system updates. Namely, our cmake code now finds the right search paths for the active Python interpreter its",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -350,10 +350,23 @@
       ]
     },
     {
-      "title": "trunk/366bbabd01996d29703ddd154e9a05631910a646",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F366bbabd01996d29703ddd154e9a05631910a646",
-      "publishedAt": "2026-12-30T10:59:38.000Z",
-      "summary": "Pass llvm-bolt flags to nvcc and restrict their scope to target ( #210 …",
+      "title": "viable/strict/1798656608",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798656608",
+      "publishedAt": "2026-12-30T15:05:05.000Z",
+      "summary": "[dynamo] Check pytree registration once for tree_map and tree_map_wit…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "viable/strict/1798654975: [inductor] port mul and div to accept symints args (#211725)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798654975",
+      "publishedAt": "2026-12-30T14:18:02.000Z",
+      "summary": "Linked issue or supporting maintainer Supported by @jansel Summary (human written only) port mul and div to accept symints args and refactor tests no new guards are added earlier mul ), for more info run with TORCHDYNAMO_EXTENDED_DEBUG_CREA",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -362,22 +375,10 @@
       ]
     },
     {
-      "title": "trunk/5443800400e014ac2ceaac0a2d821999fee62f3a",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F5443800400e014ac2ceaac0a2d821999fee62f3a",
-      "publishedAt": "2026-12-30T10:59:13.000Z",
-      "summary": "[test] Keep tau in [-2, 2] for householder_product OpInfo samples ( #2 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/9eae0747a5986de0613f33a9794bfa885aa29c08: [FakeTensor] Make constructing a FakeTensor cheaper (#202555)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9eae0747a5986de0613f33a9794bfa885aa29c08",
-      "publishedAt": "2026-12-30T10:58:56.000Z",
-      "summary": "Linked issue or supporting maintainer Supported by @aorenste BC-breaking? No. A new FakeTensor's __dict__ no longer stores unset memo/version/epoch entries until a memo is set; internal reconstruction already ignored them. Summary (human wr",
+      "title": "viable/strict/1798651210",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798651210",
+      "publishedAt": "2026-12-30T13:30:39.000Z",
+      "summary": "[Inductor] Key custom-op effects, symmetric-memory args, and out vari…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
