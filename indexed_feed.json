@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T11:54:57.349Z",
+  "lastSyncedAt": "2026-12-31T19:29:27.855Z",
   "totalItems": 126,
   "sources": [
     {
@@ -218,34 +218,34 @@
       "signalCount": 5,
       "items": [
         {
+          "title": "trunk/51066287dbd9cc6ffbcae111051db823a2d73c05",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F51066287dbd9cc6ffbcae111051db823a2d73c05",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-31T16:07:30.000Z"
+        },
+        {
+          "title": "trunk/69240972e5e8f8e53af64c45a9e9a19690596683",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F69240972e5e8f8e53af64c45a9e9a19690596683",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-31T16:02:00.000Z"
+        },
+        {
+          "title": "trunk/70435346b699996c24b6f19beae08e9b7593a22d",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70435346b699996c24b6f19beae08e9b7593a22d",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-31T13:13:50.000Z"
+        },
+        {
           "title": "trunk/217456c097b888f1cd37e69f112ecd57435eb0e2: [dynamo] Split the accuracy check same into named steps (#212051)",
           "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F217456c097b888f1cd37e69f112ecd57435eb0e2",
           "sourceName": "PyTorch Releases",
           "publishedAt": "2026-12-31T01:58:17.000Z"
         },
         {
-          "title": "trunk/978a084cbad7e3605888455295f3ee124fd8fbfb",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F978a084cbad7e3605888455295f3ee124fd8fbfb",
+          "title": "trunk/9105bb9199269fbab781ccecb67a858cbcb9cf73",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9105bb9199269fbab781ccecb67a858cbcb9cf73",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-31T00:52:54.000Z"
-        },
-        {
-          "title": "trunk/471e547385c832713e6a1893859cd4537b13757d",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F471e547385c832713e6a1893859cd4537b13757d",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-31T00:52:54.000Z"
-        },
-        {
-          "title": "trunk/6563ffd3ab32ca02c56db640a4f273cc0204991c",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6563ffd3ab32ca02c56db640a4f273cc0204991c",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-31T00:46:11.000Z"
-        },
-        {
-          "title": "trunk/496c2c6a07253f69009e804d3e4a64a8a0c870c2: [dynamo] Move AutogradFunctionVariable out of misc.py (#212007)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F496c2c6a07253f69009e804d3e4a64a8a0c870c2",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-31T00:46:11.000Z"
+          "publishedAt": "2026-12-31T00:41:13.000Z"
         }
       ]
     },
@@ -301,6 +301,57 @@
   ],
   "items": [
     {
+      "title": "trunk/12740fb7bcde5b6b1d6e46ce21ee651a5a355555",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F12740fb7bcde5b6b1d6e46ce21ee651a5a355555",
+      "publishedAt": "2026-12-31T16:08:14.000Z",
+      "summary": "[control flow] Move TestHopSchema from test_control_flow.py into test…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/51066287dbd9cc6ffbcae111051db823a2d73c05",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F51066287dbd9cc6ffbcae111051db823a2d73c05",
+      "publishedAt": "2026-12-31T16:07:30.000Z",
+      "summary": "[dynamo] Move the first vmap tests from test_higher_order_ops.py into…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/69240972e5e8f8e53af64c45a9e9a19690596683",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F69240972e5e8f8e53af64c45a9e9a19690596683",
+      "publishedAt": "2026-12-31T16:02:00.000Z",
+      "summary": "[dynamo] Give the tracing step of _compile an explicit state and move…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/70435346b699996c24b6f19beae08e9b7593a22d",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70435346b699996c24b6f19beae08e9b7593a22d",
+      "publishedAt": "2026-12-31T13:13:50.000Z",
+      "summary": "[dynamo] Validate all except targets up front to match CPython check_…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
       "title": "trunk/217456c097b888f1cd37e69f112ecd57435eb0e2: [dynamo] Split the accuracy check same into named steps (#212051)",
       "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F217456c097b888f1cd37e69f112ecd57435eb0e2",
       "publishedAt": "2026-12-31T01:58:17.000Z",
@@ -324,59 +375,6 @@
       "kind": "release",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "trunk/978a084cbad7e3605888455295f3ee124fd8fbfb",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F978a084cbad7e3605888455295f3ee124fd8fbfb",
-      "publishedAt": "2026-12-31T00:52:54.000Z",
-      "summary": "[dynamo] Move the itertools tests from test_functions.py into test_it…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/471e547385c832713e6a1893859cd4537b13757d",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F471e547385c832713e6a1893859cd4537b13757d",
-      "publishedAt": "2026-12-31T00:52:54.000Z",
-      "summary": "[dynamo] Move the function wrapper tests from test_functions.py into …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/6563ffd3ab32ca02c56db640a4f273cc0204991c",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6563ffd3ab32ca02c56db640a4f273cc0204991c",
-      "publishedAt": "2026-12-31T00:46:11.000Z",
-      "summary": "[dynamo] Split AutogradFunctionVariable.call_apply into named steps (…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/496c2c6a07253f69009e804d3e4a64a8a0c870c2: [dynamo] Move AutogradFunctionVariable out of misc.py (#212007)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F496c2c6a07253f69009e804d3e4a64a8a0c870c2",
-      "publishedAt": "2026-12-31T00:46:11.000Z",
-      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). AutogradFunctionVariable , which traces a user's torch.autograd.Function subclass and its apply , is 528 lines of variables/misc.py , a ",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg",
-        "topic-rl"
       ]
     },
     {
@@ -481,6 +479,18 @@
         "topic-gpus",
         "topic-attention",
         "topic-inference"
+      ]
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "kind": "lab",
+      "topics": [
+        "topic-frameworks"
       ]
     },
     {
@@ -911,18 +921,6 @@
     {
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "kind": "lab",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "summary": "",
       "sourceId": "huggingface",
