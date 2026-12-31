@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-30T23:46:42.944Z",
-  "totalItems": 126,
+  "lastSyncedAt": "2026-12-31T02:08:15.468Z",
+  "totalItems": 119,
   "sources": [
     {
       "id": "deepmind",
@@ -206,8 +206,9 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "This operation was aborted",
+      "count": 0
     }
   ],
   "emergingParadigms": [
@@ -218,34 +219,34 @@
       "signalCount": 5,
       "items": [
         {
-          "title": "viable/strict/1798671061",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798671061",
+          "title": "trunk/217456c097b888f1cd37e69f112ecd57435eb0e2: [dynamo] Split the accuracy check same into named steps (#212051)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F217456c097b888f1cd37e69f112ecd57435eb0e2",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-30T18:57:55.000Z"
+          "publishedAt": "2026-12-31T01:58:17.000Z"
         },
         {
-          "title": "viable/strict/1798656608",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798656608",
+          "title": "trunk/978a084cbad7e3605888455295f3ee124fd8fbfb",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F978a084cbad7e3605888455295f3ee124fd8fbfb",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-30T15:05:05.000Z"
+          "publishedAt": "2026-12-31T00:52:54.000Z"
         },
         {
-          "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
-          "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
-          "sourceName": "CoreWeave Blog",
-          "publishedAt": "2026-12-22T19:15:18.000Z"
+          "title": "trunk/471e547385c832713e6a1893859cd4537b13757d",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F471e547385c832713e6a1893859cd4537b13757d",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-31T00:52:54.000Z"
         },
         {
-          "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
-          "sourceName": "NVIDIA Tech Blog",
-          "publishedAt": "2026-12-18T17:00:00.000Z"
+          "title": "trunk/6563ffd3ab32ca02c56db640a4f273cc0204991c",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6563ffd3ab32ca02c56db640a4f273cc0204991c",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-31T00:46:11.000Z"
         },
         {
-          "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
-          "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-09-16T17:38:01.000Z"
+          "title": "trunk/496c2c6a07253f69009e804d3e4a64a8a0c870c2: [dynamo] Move AutogradFunctionVariable out of misc.py (#212007)",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F496c2c6a07253f69009e804d3e4a64a8a0c870c2",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2026-12-31T00:46:11.000Z"
         }
       ]
     },
@@ -260,20 +261,6 @@
           "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
           "sourceName": "vLLM Releases",
           "publishedAt": "2026-12-25T10:21:27.000Z"
-        }
-      ]
-    },
-    {
-      "id": "paradigm-non-ar",
-      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
-      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
-          "url": "https://arxiv.org/abs/2612.47039v1",
-          "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-12-29T17:49:21.000Z"
         }
       ]
     },
@@ -297,14 +284,47 @@
       "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
       "signalCount": 0,
       "items": []
+    },
+    {
+      "id": "paradigm-non-ar",
+      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
+      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
+      "signalCount": 0,
+      "items": []
     }
   ],
   "items": [
     {
-      "title": "viable/strict/1798671061",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798671061",
-      "publishedAt": "2026-12-30T18:57:55.000Z",
-      "summary": "[dynamo] Share the save, load and compile boilerplate of the AOT comp…",
+      "title": "trunk/217456c097b888f1cd37e69f112ecd57435eb0e2: [dynamo] Split the accuracy check same into named steps (#212051)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F217456c097b888f1cd37e69f112ecd57435eb0e2",
+      "publishedAt": "2026-12-31T01:58:17.000Z",
+      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). same in torch/_dynamo/utils.py decides whether a result matches a reference, for the accuracy checks of the benchmarks and many tests. I",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "trunk/12040fc25f1f9f16c622cbcd82dbd74f3938f3ba: [lint] Update to clang-tidy 23.1.8 (#211660)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F12040fc25f1f9f16c622cbcd82dbd74f3938f3ba",
+      "publishedAt": "2026-12-31T01:00:28.000Z",
+      "summary": "clang-tidy 23 skips system headers, which makes it faster on most files. Benchmark details for 40 random files (same files both times, gathered with Claude): Per file (40 files) 21.1.0 23.1.8 Change Mean CPU time 36.2 s 17.3 s -52% Median C",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "trunk/978a084cbad7e3605888455295f3ee124fd8fbfb",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F978a084cbad7e3605888455295f3ee124fd8fbfb",
+      "publishedAt": "2026-12-31T00:52:54.000Z",
+      "summary": "[dynamo] Move the itertools tests from test_functions.py into test_it…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -314,46 +334,10 @@
       ]
     },
     {
-      "title": "viable/strict/1798667397",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798667397",
-      "publishedAt": "2026-12-30T17:37:17.000Z",
-      "summary": "[Testcase Refactoring] Migrate test_fsdp_tp_integration to device-agn…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798665661",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798665661",
-      "publishedAt": "2026-12-30T17:21:44.000Z",
-      "summary": "[precompile] Add a type stub so that \"import torch.precompile\" type-c…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798660454: [docs] Drop CMAKE_PREFIX_PATH export from the Linux install (#210384)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798660454",
-      "publishedAt": "2026-12-30T16:00:39.000Z",
-      "summary": "BC-breaking? No Summary (human written only) This updates the docs to remove a step that has become unnecessary after recent build system updates. Namely, our cmake code now finds the right search paths for the active Python interpreter its",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798656608",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798656608",
-      "publishedAt": "2026-12-30T15:05:05.000Z",
-      "summary": "[dynamo] Check pytree registration once for tree_map and tree_map_wit…",
+      "title": "trunk/471e547385c832713e6a1893859cd4537b13757d",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F471e547385c832713e6a1893859cd4537b13757d",
+      "publishedAt": "2026-12-31T00:52:54.000Z",
+      "summary": "[dynamo] Move the function wrapper tests from test_functions.py into …",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -363,27 +347,43 @@
       ]
     },
     {
-      "title": "viable/strict/1798654975: [inductor] port mul and div to accept symints args (#211725)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798654975",
-      "publishedAt": "2026-12-30T14:18:02.000Z",
-      "summary": "Linked issue or supporting maintainer Supported by @jansel Summary (human written only) port mul and div to accept symints args and refactor tests no new guards are added earlier mul ), for more info run with TORCHDYNAMO_EXTENDED_DEBUG_CREA",
+      "title": "trunk/6563ffd3ab32ca02c56db640a4f273cc0204991c",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F6563ffd3ab32ca02c56db640a4f273cc0204991c",
+      "publishedAt": "2026-12-31T00:46:11.000Z",
+      "summary": "[dynamo] Split AutogradFunctionVariable.call_apply into named steps (…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-frameworks"
+        "topic-frameworks",
+        "topic-disagg"
       ]
     },
     {
-      "title": "viable/strict/1798651210",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798651210",
-      "publishedAt": "2026-12-30T13:30:39.000Z",
-      "summary": "[Inductor] Key custom-op effects, symmetric-memory args, and out vari…",
+      "title": "trunk/496c2c6a07253f69009e804d3e4a64a8a0c870c2: [dynamo] Move AutogradFunctionVariable out of misc.py (#212007)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F496c2c6a07253f69009e804d3e4a64a8a0c870c2",
+      "publishedAt": "2026-12-31T00:46:11.000Z",
+      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). AutogradFunctionVariable , which traces a user's torch.autograd.Function subclass and its apply , is 528 lines of variables/misc.py , a ",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-frameworks"
+        "topic-frameworks",
+        "topic-disagg",
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "trunk/9105bb9199269fbab781ccecb67a858cbcb9cf73",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9105bb9199269fbab781ccecb67a858cbcb9cf73",
+      "publishedAt": "2026-12-31T00:41:13.000Z",
+      "summary": "[dynamo] Split BuiltinVariable.call_isinstance into three named steps…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
       ]
     },
     {
@@ -396,93 +396,6 @@
       "kind": "engineer",
       "topics": [
         "topic-frameworks"
-      ]
-    },
-    {
-      "title": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
-      "url": "https://arxiv.org/abs/2612.47152v1",
-      "publishedAt": "2026-12-29T18:45:40.000Z",
-      "summary": "The AI-RAN paradigm envisions shared \\gpu infrastructure concurrently serving \\gls{ran} and \\gls{ai} workloads, unlocking new revenue streams and improving resource utilization. However, unregulated \\gpu sharing can compromise \\gls{ran} rel",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.47059v1",
-      "publishedAt": "2026-12-29T17:56:38.000Z",
-      "summary": "Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory-context trade-off: ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
-      "url": "https://arxiv.org/abs/2612.47041v1",
-      "publishedAt": "2026-12-29T17:50:29.000Z",
-      "summary": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed Mixtu",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
-      "url": "https://arxiv.org/abs/2612.47039v1",
-      "publishedAt": "2026-12-29T17:49:21.000Z",
-      "summary": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spre",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-orchestration"
-      ]
-    },
-    {
-      "title": "Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention",
-      "url": "https://arxiv.org/abs/2612.46967v1",
-      "publishedAt": "2026-12-29T17:09:36.000Z",
-      "summary": "Encoding relative 3D camera motion in pose-separable bilinear attention faces a fundamental trilemma among (i) exact left-SE(3) invariance, (ii) write-once reusable key-value (KV) caches, and (iii) uniformly bounded pose-encoding operators.",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention"
-      ]
-    },
-    {
-      "title": "Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models",
-      "url": "https://arxiv.org/abs/2612.46794v1",
-      "publishedAt": "2026-12-29T15:27:17.000Z",
-      "summary": "Looped language models reuse one block of layers many times per token, and every loop reads the whole key-value (K/V) cache again. At a 4K context, a model with 32 loops reads 11\\,GB to generate one token, and with 64 concurrent requests th",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "Draft Sparse Attention for Parallel Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.46644v1",
-      "publishedAt": "2026-12-29T14:05:02.000Z",
-      "summary": "Parallel speculative decoding accelerates autoregressive generation through drafting and verification. However, the drafting latency still increases with context length. Although the common solution, Sliding Window Attention, could address ",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-attention",
-        "topic-disagg"
       ]
     },
     {
