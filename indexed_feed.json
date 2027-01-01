@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-31T19:29:27.855Z",
-  "totalItems": 126,
+  "lastSyncedAt": "2027-01-01T01:11:10.664Z",
+  "totalItems": 119,
   "sources": [
     {
       "id": "deepmind",
@@ -206,8 +206,9 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "ok",
-      "count": 7
+      "status": "error",
+      "error": "This operation was aborted",
+      "count": 0
     }
   ],
   "emergingParadigms": [
@@ -215,37 +216,31 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 5,
+      "signalCount": 4,
       "items": [
         {
-          "title": "trunk/51066287dbd9cc6ffbcae111051db823a2d73c05",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F51066287dbd9cc6ffbcae111051db823a2d73c05",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-31T16:07:30.000Z"
+          "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
+          "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
+          "sourceName": "CoreWeave Blog",
+          "publishedAt": "2026-12-22T19:15:18.000Z"
         },
         {
-          "title": "trunk/69240972e5e8f8e53af64c45a9e9a19690596683",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F69240972e5e8f8e53af64c45a9e9a19690596683",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-31T16:02:00.000Z"
+          "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+          "sourceName": "NVIDIA Tech Blog",
+          "publishedAt": "2026-12-18T17:00:00.000Z"
         },
         {
-          "title": "trunk/70435346b699996c24b6f19beae08e9b7593a22d",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70435346b699996c24b6f19beae08e9b7593a22d",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-31T13:13:50.000Z"
+          "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
+          "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-09-16T17:38:01.000Z"
         },
         {
-          "title": "trunk/217456c097b888f1cd37e69f112ecd57435eb0e2: [dynamo] Split the accuracy check same into named steps (#212051)",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F217456c097b888f1cd37e69f112ecd57435eb0e2",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-31T01:58:17.000Z"
-        },
-        {
-          "title": "trunk/9105bb9199269fbab781ccecb67a858cbcb9cf73",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9105bb9199269fbab781ccecb67a858cbcb9cf73",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2026-12-31T00:41:13.000Z"
+          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
+          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-08-20T04:56:35.000Z"
         }
       ]
     },
@@ -260,20 +255,6 @@
           "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
           "sourceName": "vLLM Releases",
           "publishedAt": "2026-12-25T10:21:27.000Z"
-        }
-      ]
-    },
-    {
-      "id": "paradigm-non-ar",
-      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
-      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
-      "signalCount": 1,
-      "items": [
-        {
-          "title": "MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference",
-          "url": "https://arxiv.org/abs/2612.48579v1",
-          "sourceName": "arXiv ML Systems",
-          "publishedAt": "2026-12-30T14:53:54.000Z"
         }
       ]
     },
@@ -297,14 +278,21 @@
       "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
       "signalCount": 0,
       "items": []
+    },
+    {
+      "id": "paradigm-non-ar",
+      "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
+      "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
+      "signalCount": 0,
+      "items": []
     }
   ],
   "items": [
     {
-      "title": "trunk/12740fb7bcde5b6b1d6e46ce21ee651a5a355555",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F12740fb7bcde5b6b1d6e46ce21ee651a5a355555",
-      "publishedAt": "2026-12-31T16:08:14.000Z",
-      "summary": "[control flow] Move TestHopSchema from test_control_flow.py into test…",
+      "title": "ciflow/torchtitan/210285",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F210285",
+      "publishedAt": "2027-01-01T00:48:59.000Z",
+      "summary": "[UPDATE] Deduplicate tensor checks, reuse schema facts within a walk,…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -313,63 +301,35 @@
       ]
     },
     {
-      "title": "trunk/51066287dbd9cc6ffbcae111051db823a2d73c05",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F51066287dbd9cc6ffbcae111051db823a2d73c05",
-      "publishedAt": "2026-12-31T16:07:30.000Z",
-      "summary": "[dynamo] Move the first vmap tests from test_higher_order_ops.py into…",
+      "title": "ciflow/trunk/203998",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F203998",
+      "publishedAt": "2027-01-01T00:23:40.000Z",
+      "summary": "update vllm commit hash",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-inference"
+      ]
+    },
+    {
+      "title": "ciflow/inductor/203998",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Finductor%2F203998",
+      "publishedAt": "2027-01-01T00:23:40.000Z",
+      "summary": "update vllm commit hash",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks",
-        "topic-disagg"
+        "topic-inference"
       ]
     },
     {
-      "title": "trunk/69240972e5e8f8e53af64c45a9e9a19690596683",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F69240972e5e8f8e53af64c45a9e9a19690596683",
-      "publishedAt": "2026-12-31T16:02:00.000Z",
-      "summary": "[dynamo] Give the tracing step of _compile an explicit state and move…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/70435346b699996c24b6f19beae08e9b7593a22d",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F70435346b699996c24b6f19beae08e9b7593a22d",
-      "publishedAt": "2026-12-31T13:13:50.000Z",
-      "summary": "[dynamo] Validate all except targets up front to match CPython check_…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/217456c097b888f1cd37e69f112ecd57435eb0e2: [dynamo] Split the accuracy check same into named steps (#212051)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F217456c097b888f1cd37e69f112ecd57435eb0e2",
-      "publishedAt": "2026-12-31T01:58:17.000Z",
-      "summary": "BC-breaking? No Summary (human written only) Agent details Authored with an AI assistant (Claude Code). same in torch/_dynamo/utils.py decides whether a result matches a reference, for the accuracy checks of the benchmarks and many tests. I",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "trunk/12040fc25f1f9f16c622cbcd82dbd74f3938f3ba: [lint] Update to clang-tidy 23.1.8 (#211660)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F12040fc25f1f9f16c622cbcd82dbd74f3938f3ba",
-      "publishedAt": "2026-12-31T01:00:28.000Z",
-      "summary": "clang-tidy 23 skips system headers, which makes it faster on most files. Benchmark details for 40 random files (same files both times, gathered with Claude): Per file (40 files) 21.1.0 23.1.8 Change Mean CPU time 36.2 s 17.3 s -52% Median C",
+      "title": "ciflow/trunk/212213",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F212213",
+      "publishedAt": "2027-01-01T00:23:35.000Z",
+      "summary": "update torchtitan commit hash",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -378,107 +338,39 @@
       ]
     },
     {
-      "title": "trunk/9105bb9199269fbab781ccecb67a858cbcb9cf73",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F9105bb9199269fbab781ccecb67a858cbcb9cf73",
-      "publishedAt": "2026-12-31T00:41:13.000Z",
-      "summary": "[dynamo] Split BuiltinVariable.call_isinstance into three named steps…",
+      "title": "ciflow/torchtitan/212213",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F212213",
+      "publishedAt": "2027-01-01T00:23:35.000Z",
+      "summary": "update torchtitan commit hash",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "Learning When to Forget at Long Contexts",
-      "url": "https://arxiv.org/abs/2612.49109v1",
-      "publishedAt": "2026-12-30T18:49:49.000Z",
-      "summary": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.49068v1",
-      "publishedAt": "2026-12-30T18:37:51.000Z",
-      "summary": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
+      "title": "ciflow/inductor/212213",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Finductor%2F212213",
+      "publishedAt": "2027-01-01T00:23:35.000Z",
+      "summary": "update torchtitan commit hash",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
       "topics": [
-        "topic-disagg",
-        "topic-rl"
+        "topic-frameworks"
       ]
     },
     {
-      "title": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
-      "url": "https://arxiv.org/abs/2612.49014v1",
-      "publishedAt": "2026-12-30T18:08:29.000Z",
-      "summary": "The key-value (KV) cache dominates the memory of long-context inference and is increasingly stored and shared across memory tiers. We present FaP, a training-free transform coder for the KV cache. Tokens of different kinds, such as attentio",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
+      "title": "viable/strict/1798765094",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798765094",
+      "publishedAt": "2026-12-31T21:09:10.000Z",
+      "summary": "[dispatcher] Fast-path scalar arguments in generated ATen bindings an…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
       "topics": [
-        "topic-attention",
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation",
-      "url": "https://arxiv.org/abs/2612.48955v1",
-      "publishedAt": "2026-12-30T17:42:32.000Z",
-      "summary": "Spacetime autoregressive video models combine multiscale spatial generation within each clip with temporal autoregression across clips, avoiding repeated full-resolution denoising while enabling previously generated visual states to be reus",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference"
-      ]
-    },
-    {
-      "title": "InvariKV: A Fast, Bit-Reproducible Inference System for Long Reasoning Chains",
-      "url": "https://arxiv.org/abs/2612.48839v1",
-      "publishedAt": "2026-12-30T16:48:42.000Z",
-      "summary": "Serving engines now offer reproducible inference: a request and seed give the same output at any load. It matters most on long reasoning chains, where load alone moves a 4B model's AIME score in vLLM between 38 and 47 of 60, but it costs sp",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-inference",
-        "topic-rl"
-      ]
-    },
-    {
-      "title": "GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs",
-      "url": "https://arxiv.org/abs/2612.48743v1",
-      "publishedAt": "2026-12-30T16:09:42.000Z",
-      "summary": "Quantized GGUF checkpoints are widely used to deploy open-weight large language models (LLMs), yet single-stream autoregressive decoding remains memory-bandwidth-bound by per-token weight reads. Speculative decoding amortizes this cost acro",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-quantization",
-        "topic-inference",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference",
-      "url": "https://arxiv.org/abs/2612.48579v1",
-      "publishedAt": "2026-12-30T14:53:54.000Z",
-      "summary": "Hybrid language models reduce KV cache growth through recurrent layers, yet per-request recurrent states can dominate GPU memory in large-batch serving. State quantization reduces storage but can discard small updates through repeated round",
-      "sourceId": "arxiv-mlsys",
-      "sourceName": "arXiv ML Systems",
-      "kind": "paper",
-      "topics": [
-        "topic-gpus",
-        "topic-attention",
-        "topic-inference"
+        "topic-frameworks"
       ]
     },
     {
