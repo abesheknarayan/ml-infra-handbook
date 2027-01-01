@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2027-01-01T01:11:10.664Z",
-  "totalItems": 119,
+  "lastSyncedAt": "2027-01-01T09:16:59.832Z",
+  "totalItems": 126,
   "sources": [
     {
       "id": "deepmind",
@@ -206,9 +206,8 @@
       "name": "arXiv ML Systems",
       "kind": "paper",
       "url": "https://export.arxiv.org/api/query?search_query=all:(FlashAttention+OR+vLLM+OR+SGLang+OR+%22KV+cache%22+OR+%22speculative+decoding%22+OR+%22distributed+training%22+OR+Triton+OR+Blackwell+OR+DiLoCo+OR+%22kernel+generation%22)&sortBy=submittedDate&sortOrder=descending&max_results=15",
-      "status": "error",
-      "error": "This operation was aborted",
-      "count": 0
+      "status": "ok",
+      "count": 7
     }
   ],
   "emergingParadigms": [
@@ -216,8 +215,26 @@
       "id": "paradigm-disagg-moe",
       "name": "Wide-EP MoE & Disaggregated Serving Fabrics",
       "description": "Splitting prefill and decode across specialized GPU pools while routing fine-grained Mixture-of-Experts across rack-scale NVLink/RDMA domains.",
-      "signalCount": 4,
+      "signalCount": 5,
       "items": [
+        {
+          "title": "viable/strict/1798784978",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798784978",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2027-01-01T02:17:49.000Z"
+        },
+        {
+          "title": "viable/strict/1798780935",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798780935",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2027-01-01T01:23:02.000Z"
+        },
+        {
+          "title": "trunk/833b415e10b628e9a5df5706916e13e3ad89d095",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F833b415e10b628e9a5df5706916e13e3ad89d095",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2027-01-01T01:23:02.000Z"
+        },
         {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
@@ -229,18 +246,20 @@
           "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
           "sourceName": "NVIDIA Tech Blog",
           "publishedAt": "2026-12-18T17:00:00.000Z"
-        },
+        }
+      ]
+    },
+    {
+      "id": "paradigm-rl-factories",
+      "name": "Async RLVR & Sandboxed Agent Compute",
+      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
+      "signalCount": 1,
+      "items": [
         {
-          "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
-          "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-09-16T17:38:01.000Z"
-        },
-        {
-          "title": "H100 vs GB200 NVL72 Training Benchmarks &#8211; Power, TCO, and Reliability Analysis, Software Improvement Over Time",
-          "url": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-08-20T04:56:35.000Z"
+          "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+          "url": "https://arxiv.org/abs/2612.51096v1",
+          "sourceName": "arXiv ML Systems",
+          "publishedAt": "2026-12-31T18:32:32.000Z"
         }
       ]
     },
@@ -273,13 +292,6 @@
       "items": []
     },
     {
-      "id": "paradigm-rl-factories",
-      "name": "Async RLVR & Sandboxed Agent Compute",
-      "description": "Merging high-throughput serving engines with fleets of ephemeral microVM sandboxes for verifiable-reward reinforcement learning.",
-      "signalCount": 0,
-      "items": []
-    },
-    {
       "id": "paradigm-non-ar",
       "name": "Beyond Standard Attention (MLA, Linear/Hybrid SSMs & Diffusion LLMs)",
       "description": "New architectures co-designed for hardware efficiency: Multi-Head Latent Attention, Mamba/hybrid state-space layers, and parallel diffusion decoding.",
@@ -289,10 +301,10 @@
   ],
   "items": [
     {
-      "title": "ciflow/torchtitan/210285",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F210285",
-      "publishedAt": "2027-01-01T00:48:59.000Z",
-      "summary": "[UPDATE] Deduplicate tensor checks, reuse schema facts within a walk,…",
+      "title": "viable/strict/1798793416: Fix remove_identity crash on keyword-form Identity call (#195693)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798793416",
+      "publishedAt": "2027-01-01T04:51:30.000Z",
+      "summary": "Fixes #195569 . remove_identity assumed a single positional arg. TorchInductor can also call the module with input= as a kwarg, which hit the assert. Handled both forms and added a regression test for the kwarg case. Debugged and fixed by m",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -301,76 +313,166 @@
       ]
     },
     {
-      "title": "ciflow/trunk/203998",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F203998",
-      "publishedAt": "2027-01-01T00:23:40.000Z",
-      "summary": "update vllm commit hash",
+      "title": "trunk/93dabb2f2c47e29aedbe3f73448f5840c4651a80: Fix remove_identity crash on keyword-form Identity call (#195693)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F93dabb2f2c47e29aedbe3f73448f5840c4651a80",
+      "publishedAt": "2027-01-01T04:51:30.000Z",
+      "summary": "Fixes #195569 . remove_identity assumed a single positional arg. TorchInductor can also call the module with input= as a kwarg, which hit the assert. Handled both forms and added a regression test for the kwarg case. Debugged and fixed by m",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
-        "topic-inference"
+        "topic-frameworks"
       ]
     },
     {
-      "title": "ciflow/inductor/203998",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Finductor%2F203998",
-      "publishedAt": "2027-01-01T00:23:40.000Z",
-      "summary": "update vllm commit hash",
+      "title": "trunk/73e7c12ea1a4f46d23d866094550083a4f2bd0b7",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F73e7c12ea1a4f46d23d866094550083a4f2bd0b7",
+      "publishedAt": "2027-01-01T04:45:22.000Z",
+      "summary": "[fx] Move the opaque object branch of set_proxy_slot into a named ste…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798788099",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798788099",
+      "publishedAt": "2027-01-01T03:45:41.000Z",
+      "summary": "[inductor][cpu] Use launcher def_args and GridExpr in CPU Triton AOTI…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels",
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798784978",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798784978",
+      "publishedAt": "2027-01-01T02:17:49.000Z",
+      "summary": "[dynamo] Deprecate torch.compile(...).aot_compile() and take torch.pr…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "viable/strict/1798780935",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798780935",
+      "publishedAt": "2027-01-01T01:23:02.000Z",
+      "summary": "[dynamo] Keep pytest from rewriting the asserts in test_repros_dynami…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/833b415e10b628e9a5df5706916e13e3ad89d095",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F833b415e10b628e9a5df5706916e13e3ad89d095",
+      "publishedAt": "2027-01-01T01:23:02.000Z",
+      "summary": "[dynamo] Keep pytest from rewriting the asserts in test_repros_dynami…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+      "url": "https://arxiv.org/abs/2612.51096v1",
+      "publishedAt": "2026-12-31T18:32:32.000Z",
+      "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learnin",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-rl"
+      ]
+    },
+    {
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "url": "https://arxiv.org/abs/2612.51084v1",
+      "publishedAt": "2026-12-31T18:28:11.000Z",
+      "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We an",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-gpus",
         "topic-inference"
       ]
     },
     {
-      "title": "ciflow/trunk/212213",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftrunk%2F212213",
-      "publishedAt": "2027-01-01T00:23:35.000Z",
-      "summary": "update torchtitan commit hash",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Cut without warning: long inputs erase safety rules in local language model programs",
+      "url": "https://arxiv.org/abs/2612.50961v1",
+      "publishedAt": "2026-12-31T17:28:42.000Z",
+      "summary": "Developers who run language models locally put their safety rules in the system prompt, at the start of the input. When the input is longer than the context window, some programs cut the start off and answer anyway. We test what six local p",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
         "topic-frameworks"
       ]
     },
     {
-      "title": "ciflow/torchtitan/212213",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Ftorchtitan%2F212213",
-      "publishedAt": "2027-01-01T00:23:35.000Z",
-      "summary": "update torchtitan commit hash",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Securing Explicit Lossy Verification in Speculative Decoding: Regimes, Post-Refusal Pivots, and Probability Floors",
+      "url": "https://arxiv.org/abs/2612.50822v1",
+      "publishedAt": "2026-12-31T16:26:12.000Z",
+      "summary": "Speculative decoding accelerates language model serving by pairing a lightweight draft model with a larger aligned target. While mainstream serving stacks default to lossless speculative sampling and remain unaffected, opt-in lossy verifica",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks"
+        "topic-inference",
+        "topic-disagg"
       ]
     },
     {
-      "title": "ciflow/inductor/212213",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/ciflow%2Finductor%2F212213",
-      "publishedAt": "2027-01-01T00:23:35.000Z",
-      "summary": "update torchtitan commit hash",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "LoopDive: Cross-Depth Coupling for Speculative Decoding in Looped Transformers",
+      "url": "https://arxiv.org/abs/2612.50820v1",
+      "publishedAt": "2026-12-31T16:24:28.000Z",
+      "summary": "Looped language models reuse the same layers across depth, allowing a speculative decoder to verify one block while drafting the next. Starting early requires anticipating how many proposals the verifier will accept and which token it will ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks"
+        "topic-disagg",
+        "topic-rl"
       ]
     },
     {
-      "title": "viable/strict/1798765094",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798765094",
-      "publishedAt": "2026-12-31T21:09:10.000Z",
-      "summary": "[dispatcher] Fast-path scalar arguments in generated ATen bindings an…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
+      "title": "Encoding Is Not Control: Which System-Prompt Rules Do Hybrid LLMs Read from Their Recurrent State?",
+      "url": "https://arxiv.org/abs/2612.50760v1",
+      "publishedAt": "2026-12-31T15:57:18.000Z",
+      "summary": "Hybrid language models keep a KV cache in only a few attention layers and summarise the rest of the context in a fixed-size recurrent state, which makes it tempting to evict old tokens, including the system prompt, from the attention cache ",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
       "topics": [
-        "topic-frameworks"
+        "topic-attention"
+      ]
+    },
+    {
+      "title": "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
+      "url": "https://arxiv.org/abs/2612.50662v1",
+      "publishedAt": "2026-12-31T15:09:33.000Z",
+      "summary": "We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling baseline (FrameSamp+Modul) retained a relevant evidence frame in 356 of",
+      "sourceId": "arxiv-mlsys",
+      "sourceName": "arXiv ML Systems",
+      "kind": "paper",
+      "topics": [
+        "topic-attention"
       ]
     },
     {
