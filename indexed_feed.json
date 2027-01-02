@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T12:58:56.454Z",
+  "lastSyncedAt": "2027-01-02T19:13:14.855Z",
   "totalItems": 126,
   "sources": [
     {
@@ -230,12 +230,6 @@
           "publishedAt": "2027-01-02T05:46:41.000Z"
         },
         {
-          "title": "viable/strict/1798876201",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798876201",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2027-01-02T03:46:14.000Z"
-        },
-        {
           "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
           "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
           "sourceName": "CoreWeave Blog",
@@ -246,6 +240,12 @@
           "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
           "sourceName": "NVIDIA Tech Blog",
           "publishedAt": "2026-12-18T17:00:00.000Z"
+        },
+        {
+          "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
+          "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
+          "sourceName": "SemiAnalysis",
+          "publishedAt": "2025-09-16T17:38:01.000Z"
         }
       ]
     },
@@ -301,6 +301,30 @@
   ],
   "items": [
     {
+      "title": "viable/strict/1798914078",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798914078",
+      "publishedAt": "2027-01-02T14:08:23.000Z",
+      "summary": "[optim] Fix uninitialized momentum buffers after a skipped first fuse…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798906837: [MPS][Inductor] Skip redundant rescaling in FlexAttention (#212417)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798906837",
+      "publishedAt": "2027-01-02T12:29:31.000Z",
+      "summary": "When the running maximum stays unchanged, online softmax multiplies every accumulated output by 1. Skip that loop instead. Q len = 256, KV same length, each row averages speedups equally across nine K/V lengths ( S ) of 128, 256, 512, 1,024",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
       "title": "viable/strict/1798894231",
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798894231",
       "publishedAt": "2027-01-02T09:00:53.000Z",
@@ -354,31 +378,6 @@
       "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798881619",
       "publishedAt": "2027-01-02T05:46:41.000Z",
       "summary": "[dynamo] Move the tests of resuming after a graph break from test_rep…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "viable/strict/1798879800: [torchtitan hash update] update the pinned torchtitan hash (#212299)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798879800",
-      "publishedAt": "2027-01-02T05:00:16.000Z",
-      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #212299 Approved by: https://github.com/pytorchbot",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798876201",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798876201",
-      "publishedAt": "2027-01-02T03:46:14.000Z",
-      "summary": "[dynamo] Move the remaining IsolateRecompilesTests tests into test_re…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
