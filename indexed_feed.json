@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T04:47:50.359Z",
+  "lastSyncedAt": "2027-01-02T12:58:56.454Z",
   "totalItems": 126,
   "sources": [
     {
@@ -218,34 +218,34 @@
       "signalCount": 5,
       "items": [
         {
-          "title": "trunk/91504c75a8208f18f9fe2464bdbb6caca0e08c28",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F91504c75a8208f18f9fe2464bdbb6caca0e08c28",
+          "title": "viable/strict/1798887021",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798887021",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2027-01-02T04:32:17.000Z"
+          "publishedAt": "2027-01-02T07:03:06.000Z"
         },
         {
-          "title": "trunk/252ae3f3b23148ec0141efbce3d5467be5a45681",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F252ae3f3b23148ec0141efbce3d5467be5a45681",
+          "title": "viable/strict/1798881619",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798881619",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2027-01-02T05:46:41.000Z"
+        },
+        {
+          "title": "viable/strict/1798876201",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798876201",
           "sourceName": "PyTorch Releases",
           "publishedAt": "2027-01-02T03:46:14.000Z"
         },
         {
-          "title": "trunk/57660a49c847290a789cbf45666dc4a319216969",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F57660a49c847290a789cbf45666dc4a319216969",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2027-01-02T03:25:04.000Z"
+          "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
+          "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
+          "sourceName": "CoreWeave Blog",
+          "publishedAt": "2026-12-22T19:15:18.000Z"
         },
         {
-          "title": "trunk/83d2f50e1b4d964ea25f9209ae50964001af899c",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F83d2f50e1b4d964ea25f9209ae50964001af899c",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2027-01-02T03:25:04.000Z"
-        },
-        {
-          "title": "trunk/8de082dd0fe72d7420f8938d34bb86758b424610",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8de082dd0fe72d7420f8938d34bb86758b424610",
-          "sourceName": "PyTorch Releases",
-          "publishedAt": "2027-01-02T02:50:11.000Z"
+          "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+          "sourceName": "NVIDIA Tech Blog",
+          "publishedAt": "2026-12-18T17:00:00.000Z"
         }
       ]
     },
@@ -301,10 +301,46 @@
   ],
   "items": [
     {
-      "title": "trunk/91504c75a8208f18f9fe2464bdbb6caca0e08c28",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F91504c75a8208f18f9fe2464bdbb6caca0e08c28",
-      "publishedAt": "2027-01-02T04:32:17.000Z",
-      "summary": "[dynamo] Move the dict and OrderedDict tests from test_misc.py into t…",
+      "title": "viable/strict/1798894231",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798894231",
+      "publishedAt": "2027-01-02T09:00:53.000Z",
+      "summary": "[MPS][Inductor] Freeze FlexAttention input layouts before reading str…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798892604",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798892604",
+      "publishedAt": "2027-01-02T07:41:01.000Z",
+      "summary": "[AOTAutograd][HOP] Fix silent gradient drop when reusing effectful in…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798890585",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798890585",
+      "publishedAt": "2027-01-02T07:27:41.000Z",
+      "summary": "[aot_autograd] Split the forward walk of wrap_all_sync_nodes_with_con…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798887021",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798887021",
+      "publishedAt": "2027-01-02T07:03:06.000Z",
+      "summary": "[dynamo] Move the AOT backward graph copy of compiled autograd's prox…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -314,8 +350,33 @@
       ]
     },
     {
-      "title": "trunk/252ae3f3b23148ec0141efbce3d5467be5a45681",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F252ae3f3b23148ec0141efbce3d5467be5a45681",
+      "title": "viable/strict/1798881619",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798881619",
+      "publishedAt": "2027-01-02T05:46:41.000Z",
+      "summary": "[dynamo] Move the tests of resuming after a graph break from test_rep…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "viable/strict/1798879800: [torchtitan hash update] update the pinned torchtitan hash (#212299)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798879800",
+      "publishedAt": "2027-01-02T05:00:16.000Z",
+      "summary": "This PR is auto-generated nightly by this action . Update the pinned torchtitan hash. Pull Request resolved: #212299 Approved by: https://github.com/pytorchbot",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks"
+      ]
+    },
+    {
+      "title": "viable/strict/1798876201",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798876201",
       "publishedAt": "2027-01-02T03:46:14.000Z",
       "summary": "[dynamo] Move the remaining IsolateRecompilesTests tests into test_re…",
       "sourceId": "gh-pytorch",
@@ -324,69 +385,6 @@
       "topics": [
         "topic-frameworks",
         "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/57660a49c847290a789cbf45666dc4a319216969",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F57660a49c847290a789cbf45666dc4a319216969",
-      "publishedAt": "2027-01-02T03:25:04.000Z",
-      "summary": "[dynamo] Move the tests for events recorded after an input mutation i…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/83d2f50e1b4d964ea25f9209ae50964001af899c",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F83d2f50e1b4d964ea25f9209ae50964001af899c",
-      "publishedAt": "2027-01-02T03:25:04.000Z",
-      "summary": "[dynamo] Remove the two streams tests whose body is only pass ( #212 …",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/8de082dd0fe72d7420f8938d34bb86758b424610",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8de082dd0fe72d7420f8938d34bb86758b424610",
-      "publishedAt": "2027-01-02T02:50:11.000Z",
-      "summary": "[dynamo] Stop TagSafetyChecks from leaving use_recursive_dict_tags_fo…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-disagg"
-      ]
-    },
-    {
-      "title": "trunk/599d7561f1aa7d672d60199c43e3d558eccf9ee8",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F599d7561f1aa7d672d60199c43e3d558eccf9ee8",
-      "publishedAt": "2027-01-02T01:22:19.000Z",
-      "summary": "[sdpa] Make the _efficient_attention_backward meta kernel return cont…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels"
-      ]
-    },
-    {
-      "title": "trunk/0658d792bee34bfca5c662451c04901c9c08831e",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F0658d792bee34bfca5c662451c04901c9c08831e",
-      "publishedAt": "2027-01-02T01:16:22.000Z",
-      "summary": "[ATen] cuDNN/MIOpen convolution backward: produce grads in the backen…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels"
       ]
     },
     {
