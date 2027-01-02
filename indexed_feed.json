@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T23:15:13.753Z",
+  "lastSyncedAt": "2027-01-02T04:47:50.359Z",
   "totalItems": 126,
   "sources": [
     {
@@ -218,34 +218,34 @@
       "signalCount": 5,
       "items": [
         {
-          "title": "viable/strict/1798784978",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798784978",
+          "title": "trunk/91504c75a8208f18f9fe2464bdbb6caca0e08c28",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F91504c75a8208f18f9fe2464bdbb6caca0e08c28",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2027-01-01T02:17:49.000Z"
+          "publishedAt": "2027-01-02T04:32:17.000Z"
         },
         {
-          "title": "viable/strict/1798780935",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798780935",
+          "title": "trunk/252ae3f3b23148ec0141efbce3d5467be5a45681",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F252ae3f3b23148ec0141efbce3d5467be5a45681",
           "sourceName": "PyTorch Releases",
-          "publishedAt": "2027-01-01T01:23:02.000Z"
+          "publishedAt": "2027-01-02T03:46:14.000Z"
         },
         {
-          "title": "CoreWeave Compute in 2026: How AI Teams Shipped Faster, Cut Inference Costs, and Put Agents to Work",
-          "url": "https://wf.coreweave.com/blog/coreweave-compute-in-2026-how-ai-teams-shipped-faster-cut-inference-costs-by-up-to-65-and-put-agents-to-work",
-          "sourceName": "CoreWeave Blog",
-          "publishedAt": "2026-12-22T19:15:18.000Z"
+          "title": "trunk/57660a49c847290a789cbf45666dc4a319216969",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F57660a49c847290a789cbf45666dc4a319216969",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2027-01-02T03:25:04.000Z"
         },
         {
-          "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
-          "sourceName": "NVIDIA Tech Blog",
-          "publishedAt": "2026-12-18T17:00:00.000Z"
+          "title": "trunk/83d2f50e1b4d964ea25f9209ae50964001af899c",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F83d2f50e1b4d964ea25f9209ae50964001af899c",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2027-01-02T03:25:04.000Z"
         },
         {
-          "title": "xAI&#8217;s Colossus 2 &#8211; First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
-          "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
-          "sourceName": "SemiAnalysis",
-          "publishedAt": "2025-09-16T17:38:01.000Z"
+          "title": "trunk/8de082dd0fe72d7420f8938d34bb86758b424610",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8de082dd0fe72d7420f8938d34bb86758b424610",
+          "sourceName": "PyTorch Releases",
+          "publishedAt": "2027-01-02T02:50:11.000Z"
         }
       ]
     },
@@ -301,72 +301,10 @@
   ],
   "items": [
     {
-      "title": "trunk/2732945ca229279061674d34b6baaa94db5c34c2: [Profiler] Compress native Perfetto traces with zstd (#210959)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F2732945ca229279061674d34b6baaa94db5c34c2",
-      "publishedAt": "2027-01-01T23:08:34.000Z",
-      "summary": "BC-breaking? No, the API call is the same, but .pftrace files are now compressed by default. Perfetto versions before v58 can't read them but v60 is the latest stable release so shouldn't be a problem. This is limited to the new .pftrace ou",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798818627: [inductor] fix symbolic scalars rounding like python scalars (#212146)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798818627",
-      "publishedAt": "2027-01-01T12:04:53.000Z",
-      "summary": "Linked issue or supporting maintainer Part of #212148 Supported by @jansel Summary (human written only) found here: #211823 (review) 64 of 96 checks of bf16 and fp16 tensors against x.shape[0] / 3 (six ops, both orders, four sizes) disagree",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks",
-        "topic-quantization"
-      ]
-    },
-    {
-      "title": "viable/strict/1798795344",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798795344",
-      "publishedAt": "2027-01-01T05:33:03.000Z",
-      "summary": "[docs] Note that FP32 atomic additions on NVIDIA GPUs flush denormals…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798793416: Fix remove_identity crash on keyword-form Identity call (#195693)",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798793416",
-      "publishedAt": "2027-01-01T04:51:30.000Z",
-      "summary": "Fixes #195569 . remove_identity assumed a single positional arg. TorchInductor can also call the module with input= as a kwarg, which hit the assert. Handled both forms and added a regression test for the kwarg case. Debugged and fixed by m",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798788099",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798788099",
-      "publishedAt": "2027-01-01T03:45:41.000Z",
-      "summary": "[inductor][cpu] Use launcher def_args and GridExpr in CPU Triton AOTI…",
-      "sourceId": "gh-pytorch",
-      "sourceName": "PyTorch Releases",
-      "kind": "release",
-      "topics": [
-        "topic-kernels",
-        "topic-frameworks"
-      ]
-    },
-    {
-      "title": "viable/strict/1798784978",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798784978",
-      "publishedAt": "2027-01-01T02:17:49.000Z",
-      "summary": "[dynamo] Deprecate torch.compile(...).aot_compile() and take torch.pr…",
+      "title": "trunk/91504c75a8208f18f9fe2464bdbb6caca0e08c28",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F91504c75a8208f18f9fe2464bdbb6caca0e08c28",
+      "publishedAt": "2027-01-02T04:32:17.000Z",
+      "summary": "[dynamo] Move the dict and OrderedDict tests from test_misc.py into t…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
@@ -376,16 +314,79 @@
       ]
     },
     {
-      "title": "viable/strict/1798780935",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798780935",
-      "publishedAt": "2027-01-01T01:23:02.000Z",
-      "summary": "[dynamo] Keep pytest from rewriting the asserts in test_repros_dynami…",
+      "title": "trunk/252ae3f3b23148ec0141efbce3d5467be5a45681",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F252ae3f3b23148ec0141efbce3d5467be5a45681",
+      "publishedAt": "2027-01-02T03:46:14.000Z",
+      "summary": "[dynamo] Move the remaining IsolateRecompilesTests tests into test_re…",
       "sourceId": "gh-pytorch",
       "sourceName": "PyTorch Releases",
       "kind": "release",
       "topics": [
         "topic-frameworks",
         "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/57660a49c847290a789cbf45666dc4a319216969",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F57660a49c847290a789cbf45666dc4a319216969",
+      "publishedAt": "2027-01-02T03:25:04.000Z",
+      "summary": "[dynamo] Move the tests for events recorded after an input mutation i…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/83d2f50e1b4d964ea25f9209ae50964001af899c",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F83d2f50e1b4d964ea25f9209ae50964001af899c",
+      "publishedAt": "2027-01-02T03:25:04.000Z",
+      "summary": "[dynamo] Remove the two streams tests whose body is only pass ( #212 …",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/8de082dd0fe72d7420f8938d34bb86758b424610",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F8de082dd0fe72d7420f8938d34bb86758b424610",
+      "publishedAt": "2027-01-02T02:50:11.000Z",
+      "summary": "[dynamo] Stop TagSafetyChecks from leaving use_recursive_dict_tags_fo…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-frameworks",
+        "topic-disagg"
+      ]
+    },
+    {
+      "title": "trunk/599d7561f1aa7d672d60199c43e3d558eccf9ee8",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F599d7561f1aa7d672d60199c43e3d558eccf9ee8",
+      "publishedAt": "2027-01-02T01:22:19.000Z",
+      "summary": "[sdpa] Make the _efficient_attention_backward meta kernel return cont…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
+      ]
+    },
+    {
+      "title": "trunk/0658d792bee34bfca5c662451c04901c9c08831e",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F0658d792bee34bfca5c662451c04901c9c08831e",
+      "publishedAt": "2027-01-02T01:16:22.000Z",
+      "summary": "[ATen] cuDNN/MIOpen convolution backward: produce grads in the backen…",
+      "sourceId": "gh-pytorch",
+      "sourceName": "PyTorch Releases",
+      "kind": "release",
+      "topics": [
+        "topic-kernels"
       ]
     },
     {
